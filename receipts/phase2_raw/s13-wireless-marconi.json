@@ -1,0 +1,92 @@
+{
+  "contradictions": [
+    {
+      "id": "californian-ice-reply",
+      "topic": "Californian-Titanic ice exchange",
+      "headline": "Titanic's reply to Californian ice report",
+      "claim_a": {
+        "witness_name": "Cyril Furstone Evans",
+        "witness_role": "Marconi operator, Californian",
+        "inquiry": "US",
+        "page": 735,
+        "question_num": null,
+        "quote": "I said, \"Say, old man, we are stopped and surrounded by ice.\" He turned around and said \"Shut up, shut up, I am busy. I am working Cape Race,\" and at that I jammed him."
+      },
+      "claim_b": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, Californian",
+        "inquiry": "UK",
+        "page": 377,
+        "question_num": 6742,
+        "quote": "That he told him to keep out - stand by; that he was busy with Cape Race. That is what I understood the message."
+      },
+      "context_note": "Both accounts concern the same 14 April ice report from the Californian, though one is the operator's direct recollection and the other the Master's relayed understanding of it."
+    },
+    {
+      "id": "first-cqd-responder",
+      "topic": "Order of CQD responses",
+      "headline": "Frankfurt or Carpathia answered first",
+      "claim_a": {
+        "witness_name": "Harold S. Bride",
+        "witness_role": "Assistant Marconi operator, Titanic",
+        "inquiry": "US",
+        "page": 780,
+        "question_num": null,
+        "quote": "The first reply we received was from the Frankfurt."
+      },
+      "claim_b": {
+        "witness_name": "John Durrant",
+        "witness_role": "Marconi operator, Mount Temple (procès-verbal)",
+        "inquiry": "US",
+        "page": 929,
+        "question_num": null,
+        "quote": "10.35 Carpathia answers M. G. Y."
+      },
+      "context_note": "Both statements relate to the first replies after the Titanic's opening CQD call, one from the Titanic's operator and one from the Mount Temple's contemporaneous log."
+    },
+    {
+      "id": "frankfurt-reply-content",
+      "topic": "Titanic-Frankfurt reply",
+      "headline": "Insult or distress message to Frankfurt",
+      "claim_a": {
+        "witness_name": "Harold S. Bride",
+        "witness_role": "Assistant Marconi operator, Titanic",
+        "inquiry": "US",
+        "page": 782,
+        "question_num": null,
+        "quote": "Senator SMITH. Just give it in his language. Mr. BRIDE. Well, he told him he was a fool, sir."
+      },
+      "claim_b": {
+        "witness_name": "John Durrant",
+        "witness_role": "Marconi operator, Mount Temple (procès-verbal)",
+        "inquiry": "US",
+        "page": 929,
+        "question_num": null,
+        "quote": "M. G. Y. replies: \"We have struck iceberg and sinking; please tell captain to come.\" \"O. K.; will tell the bridge right away.\" \"O. K.; yes; quick.\""
+      },
+      "context_note": "Both refer to the same Titanic-Frankfurt exchange shortly after the distress call, one recalling an insult and the other recording a substantive distress message."
+    },
+    {
+      "id": "first-cqd-time",
+      "topic": "Time of first CQD",
+      "headline": "First CQD logged at 10:25 or 10:45",
+      "claim_a": {
+        "witness_name": "Arthur Henry Rostron",
+        "witness_role": "Master, Carpathia",
+        "inquiry": "US",
+        "page": 19,
+        "question_num": null,
+        "quote": "The New York time at 12:35 was 10:45 p. m. Sunday night."
+      },
+      "claim_b": {
+        "witness_name": "John Durrant",
+        "witness_role": "Marconi operator, Mount Temple (procès-verbal)",
+        "inquiry": "US",
+        "page": 929,
+        "question_num": null,
+        "quote": "10.25 Titanic sending C. Q. D. Answer him, but he replies: \"Can not read you, old man, but here my position, 41.46 N., 50.14 W. Come at once. Have struck berg.\""
+      },
+      "context_note": "Both records concern the first distress call from the Titanic, but the Carpathia's clock reading and the Mount Temple's log entry differ by about twenty minutes."
+    }
+  ]
+}

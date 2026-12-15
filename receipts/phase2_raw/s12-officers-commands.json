@@ -1,0 +1,136 @@
+{
+  "contradictions": [
+    {
+      "id": "helm-port-vs-starboard",
+      "topic": "helm order at impact",
+      "headline": "Helm reported hard astarboard versus port",
+      "claim_a": {
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": 450,
+        "question_num": null,
+        "quote": "I heard the telegraph bell ring; also give the order \"Hard astarboard,\" with the sixth officer standing by me to see the duty carried out"
+      },
+      "claim_b": {
+        "witness_name": "Joseph Scarrott",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "UK",
+        "page": 59,
+        "question_num": 356,
+        "quote": "She was acting as if under port helm, her head going to starboard? - That is correct."
+      },
+      "context_note": "Both describe the helm at the moment of impact, Hichens from the wheelhouse and Scarrott from the deck."
+    },
+    {
+      "id": "no6-men-in-boat",
+      "topic": "men loaded into No. 6",
+      "headline": "No men in No. 6 versus male passengers present",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 76,
+        "question_num": null,
+        "quote": "In the first boat I put about 20 or 25. Twenty, sir. Senator SMITH. How many men? Mr. LIGHTOLLER. No men."
+      },
+      "claim_b": {
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": 451,
+        "question_num": null,
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers, 1 Italian boy and a Canadian major."
+      },
+      "context_note": "Both accounts concern the same No. 6 boat during its loading and lowering."
+    },
+    {
+      "id": "loading-rule-women-only-vs-men",
+      "topic": "loading rule for boats",
+      "headline": "Women-only line versus men admitted",
+      "claim_a": {
+        "witness_name": "Joseph Thomas Wheat",
+        "witness_role": "Assistant Second Steward, Titanic",
+        "inquiry": "UK",
+        "page": 708,
+        "question_num": 13204,
+        "quote": "Except the women and children? - Women and children only were allowed inside the line."
+      },
+      "claim_b": {
+        "witness_name": "Herbert John Pitman",
+        "witness_role": "Third Officer, Titanic",
+        "inquiry": "US",
+        "page": 277,
+        "question_num": null,
+        "quote": "We got the boat nearly full, and I shouted out for any more ladies. None were to be seen. So I allowed a few men to get into it."
+      },
+      "context_note": "Concurrent loading on adjacent boats: Wheat states a women-and-children-only line while Pitman states men were admitted after no women appeared."
+    },
+    {
+      "id": "who-ordered-no6-lowered",
+      "topic": "who ordered No. 6 lowered",
+      "headline": "Captain versus Lightoller as source of lowering order",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 70,
+        "question_num": null,
+        "quote": "When I asked him, \"Shall I put the women and children in the boats?\" he replied, \"Yes; and lower away.\" Those were the last orders he gave."
+      },
+      "claim_b": {
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "UK",
+        "page": 106,
+        "question_num": 1118,
+        "quote": "Who gave orders for her to be pushed off? - The Second Officer, Mr. Lightoller, ordered the boat to be lowered away."
+      },
+      "context_note": "Both accounts address the same No. 6 boat at the moment it was lowered."
+    },
+    {
+      "id": "ismay-directed-into-boat",
+      "topic": "Ismay's entry into collapsible boat",
+      "headline": "No one directed Ismay versus Wilde directed him",
+      "claim_a": {
+        "witness_name": "Joseph Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line; survivor",
+        "inquiry": "US",
+        "page": 960,
+        "question_num": null,
+        "quote": "Who, if any one, told you to enter that lifeboat? Mr. ISMAY. No one, sir."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 429,
+        "question_num": null,
+        "quote": "It is that Chief Officer Wilde was at the starboard collapsible boat in which Mr. Ismay went away, and that he told Mr. Ismay, \"There are no more women on board the ship.\""
+      },
+      "context_note": "Both accounts concern Ismay's departure in the same starboard collapsible boat."
+    },
+    {
+      "id": "watertight-door-bell",
+      "topic": "alarm bell before watertight doors closed",
+      "headline": "Bell heard versus no bell for watertight doors",
+      "claim_a": {
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Stoker, Titanic",
+        "inquiry": "UK",
+        "page": 257,
+        "question_num": 4219,
+        "quote": "Did you notice whether the watertight doors fore and aft of your stokehold had been closed? - I heard the bell go and I knew in a minute what it was for."
+      },
+      "claim_b": {
+        "witness_name": "Frederick Scott",
+        "witness_role": "Greaser, Titanic",
+        "inquiry": "UK",
+        "page": 312,
+        "question_num": 5547,
+        "quote": "Did you hear any bell ring first? - No, not for the watertight doors."
+      },
+      "context_note": "Both describe the same automatic closing sequence from different stations in the engine and boiler spaces."
+    }
+  ]
+}

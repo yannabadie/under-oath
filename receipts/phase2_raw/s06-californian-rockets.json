@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "lord-gill-distress-rockets",
+      "topic": "Distress rockets",
+      "headline": "Rockets seen versus dismissed",
+      "claim_a": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "US",
+        "page": 728,
+        "question_num": null,
+        "quote": "No sir; I did not. The officer on watch saw some signals, but he said they were not distress signals."
+      },
+      "claim_b": {
+        "witness_name": "Ernest Gill",
+        "witness_role": "Second Donkeyman, SS Californian",
+        "inquiry": "US",
+        "page": 710,
+        "question_num": null,
+        "quote": "In seven or eight minutes I saw distinctly a second rocket in the same place, and I said to myself, 'That must be a vessel in distress.'"
+      },
+      "context_note": "Gill observed the rockets from the Californian during the same night; Lord later described the signals reported to him as not distress signals."
+    },
+    {
+      "id": "lord-boxhall-masthead-count",
+      "topic": "Masthead lights",
+      "headline": "One masthead light or two",
+      "claim_a": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "UK",
+        "page": 381,
+        "question_num": 6805,
+        "quote": "Can you tell us whether you saw one or two masthead lights? - I only saw one."
+      },
+      "claim_b": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": 909,
+        "question_num": null,
+        "quote": "At first I saw two masthead lights of a steamer, just slightly opened, and later she got closer to us, until, eventually, I could see her side lights with my naked eye."
+      },
+      "context_note": "Lord describes the approaching steamer from the Californian; Boxhall describes the lights he observed from the Titanic."
+    },
+    {
+      "id": "lord-boxhall-distance",
+      "topic": "Distance to nearby vessel",
+      "headline": "Nineteen miles or five miles",
+      "claim_a": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "US",
+        "page": 717,
+        "question_num": null,
+        "quote": "From the position we stopped in to the position at which the Titanic is supposed to have hit the iceberg, 19 1/2 to 19 3/4 miles"
+      },
+      "claim_b": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": 909,
+        "question_num": null,
+        "quote": "I considered she was about 5 miles away."
+      },
+      "context_note": "Lord gives the distance between the Californian's stopped position and the Titanic's reported position; Boxhall estimates the nearby steamer's light at about five miles."
+    },
+    {
+      "id": "lord-gibson-rocket-count",
+      "topic": "Rocket count",
+      "headline": "One rocket or eight",
+      "claim_a": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "UK",
+        "page": 384,
+        "question_num": 6881,
+        "quote": "According to you did she fire only one rocket? - Only one rocket."
+      },
+      "claim_b": {
+        "witness_name": "James Gibson",
+        "witness_role": "Apprentice, SS Californian",
+        "inquiry": "UK",
+        "page": 415,
+        "question_num": 7552,
+        "quote": "Call the Captain and tell him that that ship has disappeared in the South-west; that we are heading West-south-west, and that she has fired altogether eight rockets."
+      },
+      "context_note": "Gibson relays the Second Officer's report to Lord at about 2 a.m.; Lord recalls only one rocket."
+    },
+    {
+      "id": "boxhall-stone-distress-meaning",
+      "topic": "Meaning of rockets",
+      "headline": "Distress signals or not",
+      "claim_a": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": 910,
+        "question_num": null,
+        "quote": "Just white stars, bright. I do not know whether they were stars or bright balls. I think they were balls. They were the regulation distress signals."
+      },
+      "claim_b": {
+        "witness_name": "Herbert Stone",
+        "witness_role": "Second Officer, SS Californian",
+        "inquiry": "UK",
+        "page": 434,
+        "question_num": 7993,
+        "quote": "I did not think the ship was in distress at the time."
+      },
+      "context_note": "Boxhall describes the rockets he fired from the Titanic; Stone gives his contemporaneous assessment from the Californian's bridge."
+    }
+  ]
+}

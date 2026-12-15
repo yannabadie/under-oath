@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "californian-distance-identity",
+      "topic": "Californian's distance from the lights",
+      "headline": "Californian placed 19 miles off or 5",
+      "claim_a": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master of SS Californian",
+        "inquiry": "US",
+        "page": 716,
+        "question_num": null,
+        "quote": "From the position we stopped in to the position at which the Titanic is supposed to have hit the iceberg, 19 1/2 to 19 3/4 miles; south 16 west, sir, was the course."
+      },
+      "claim_b": {
+        "witness_name": "Charles Victor Groves",
+        "witness_role": "Third Officer of SS Californian",
+        "inquiry": "UK",
+        "page": 458,
+        "question_num": 8443,
+        "quote": "Most decidedly I do, but I do not put myself as being an experienced man."
+      },
+      "context_note": "Both men describe the same stopped steamer showing rockets on the night of the sinking, but Lord fixes it about 19.5 miles away while Groves judged it to be the Titanic roughly 5 miles off."
+    },
+    {
+      "id": "titanic-cqd-position-accuracy",
+      "topic": "Accuracy of the CQD position",
+      "headline": "Was the distress position exact or eight miles east",
+      "claim_a": {
+        "witness_name": "Henry J. Moore",
+        "witness_role": "Master of SS Mount Temple",
+        "inquiry": "US",
+        "page": 777,
+        "question_num": null,
+        "quote": "Senator SMITH. How much farther away? Mr. MOORE. I should think at least 8 miles, sir, of longitude."
+      },
+      "claim_b": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 931,
+        "question_num": 20725,
+        "quote": "I know our position, because I worked the position out, and I know that it is correct."
+      },
+      "context_note": "Both refer to the same distress position transmitted by the Titanic, Boxhall defending his worked calculation while Moore's later sights placed the wreck about eight miles to the east."
+    },
+    {
+      "id": "titanic-broke-in-two",
+      "topic": "Whether the hull broke in two",
+      "headline": "Hull parted or remained whole",
+      "claim_a": {
+        "witness_name": "Frank Osman",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "US",
+        "page": 541,
+        "question_num": null,
+        "quote": "After she got to a certain angle she exploded, broke in halves"
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": 762,
+        "question_num": 14075,
+        "quote": "It is utterly untrue. The ship did not and could not have broken in two."
+      },
+      "context_note": "Both survivors describe the same foundering, but from different vantage points in the water, Osman reporting a parting of the hull and Lightoller denying it."
+    },
+    {
+      "id": "bride-watch-relief",
+      "topic": "Wireless watch hours",
+      "headline": "Bride's midnight relief or Phillips 8 to 2",
+      "claim_a": {
+        "witness_name": "Harold S. Bride",
+        "witness_role": "Assistant Wireless Operator, Titanic",
+        "inquiry": "US",
+        "page": 144,
+        "question_num": null,
+        "quote": "It must have been about a quarter to 12, sir; about 5 minutes to 12, ship's time."
+      },
+      "claim_b": {
+        "witness_name": "Harold S. Bride",
+        "witness_role": "Assistant Wireless Operator, Titanic",
+        "inquiry": "UK",
+        "page": 921,
+        "question_num": 16333,
+        "quote": "Mr. Phillips started the watch at eight o'clock at night, and he remained on watch until 2 o'clock in the morning."
+      },
+      "context_note": "The same surviving operator gives different accounts of the same night watch arrangement, one account putting his relief of Phillips near midnight and the other describing a continuous 8 to 2 watch by Phillips."
+    },
+    {
+      "id": "suction-at-sinking",
+      "topic": "Suction as the ship sank",
+      "headline": "No suction felt or held against blower",
+      "claim_a": {
+        "witness_name": "Harold S. Bride",
+        "witness_role": "Assistant Wireless Operator, Titanic",
+        "inquiry": "US",
+        "page": 165,
+        "question_num": null,
+        "quote": "I estimate I was within 150 feet of the Titanic; I was swimming when she went down, and I felt practically no suction at all."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": 760,
+        "question_num": 14058,
+        "quote": "Did it drag you against it? - It held me against the blower."
+      },
+      "context_note": "Bride speaks of the open water around him shortly after the ship went under, while Lightoller describes being held against a ventilator by water rushing down it during the final plunge; the accounts reflect different positions rather than the same moment."
+    }
+  ]
+}

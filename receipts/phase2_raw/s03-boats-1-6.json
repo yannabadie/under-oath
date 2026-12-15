@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "boat6-women-count",
+      "topic": "Lifeboat 6 - number of women aboard",
+      "headline": "Differing tallies of women in No. 6 boat",
+      "claim_a": {
+        "witness_name": "Harold Thomas Hichens",
+        "witness_role": "Quartermaster, SS Titanic",
+        "inquiry": "US",
+        "page": 451,
+        "question_num": null,
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers, 1 Italian boy and a Canadian major who testified here yesterday."
+      },
+      "claim_b": {
+        "witness_name": "Arthur Godfrey Peuchen",
+        "witness_role": "Major, Canadian militia; first-class passenger",
+        "inquiry": "US",
+        "page": 336,
+        "question_num": null,
+        "quote": "they were counted and there were exactly 20 women, 1 quartermaster, 1 sailor, and 1 stowaway that made his appearance after we had been out about an hour"
+      },
+      "context_note": "Both accounts concern the same boat No. 6 after it left the ship, the difference being between a steward's recollection of the number passed in at the rail and a passenger's count made later in the boat."
+    },
+    {
+      "id": "boat2-occupant-count",
+      "topic": "Lifeboat 2 - number of occupants",
+      "headline": "Officer and passenger differ on No. 2 loading",
+      "claim_a": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, SS Titanic",
+        "inquiry": "UK",
+        "page": 854,
+        "question_num": 15428,
+        "quote": "I endeavoured to count them, but I did not succeed very well. I judge between 25 and 30 were in her."
+      },
+      "claim_b": {
+        "witness_name": "Mahala D. Douglas",
+        "witness_role": "First-class passenger",
+        "inquiry": "US",
+        "page": 1101,
+        "question_num": null,
+        "quote": "he did not succeed in getting any higher than 10, as so many did not speak English - I think there were 18 or 20."
+      },
+      "context_note": "Both speak of the same emergency boat No. 2, but one figure is the officer's estimate at the rail and the other a passenger's impression formed while the count was being attempted."
+    },
+    {
+      "id": "boat1-fiver-promise",
+      "topic": "Lifeboat 1 - promise of a £5 payment",
+      "headline": "When the fiver offer was made",
+      "claim_a": {
+        "witness_name": "Sir Cosmo Duff-Gordon",
+        "witness_role": "First-class passenger",
+        "inquiry": "UK",
+        "page": 668,
+        "question_num": 12586,
+        "quote": "So I said to them: 'You fellows need not worry about that; I will give you a fiver each to start a new kit.' That is the whole of that £5 note story."
+      },
+      "claim_b": {
+        "witness_name": "George Symons",
+        "witness_role": "Able seaman and lookout, SS Titanic",
+        "inquiry": "UK",
+        "page": 1004,
+        "question_num": 11690,
+        "quote": "You mean you had never heard of any present? - No, Sir, I heard of nothing."
+      },
+      "context_note": "Sir Cosmo places the promise in the boat during the night, while the coxswain's account is that the money first came to his knowledge shortly before arrival in New York."
+    },
+    {
+      "id": "boat1-going-back",
+      "topic": "Lifeboat 1 - returning to the swimmers",
+      "headline": "Was there any call to go back",
+      "claim_a": {
+        "witness_name": "Charles Hendrickson",
+        "witness_role": "Leading fireman, SS Titanic",
+        "inquiry": "UK",
+        "page": 595,
+        "question_num": 11138,
+        "quote": "After we heard the cries, I sang out in the boat, 'It is up to us to go back and pick up anyone in the boat.'"
+      },
+      "claim_b": {
+        "witness_name": "George Symons",
+        "witness_role": "Able seaman and lookout, SS Titanic",
+        "inquiry": "UK",
+        "page": 1003,
+        "question_num": 11550,
+        "quote": "I never heard anybody of any description, passengers or crew, say anything as regards going back. Had there been anything said I was almost sure to have heard it."
+      },
+      "context_note": "The two men were in the same emergency boat at the same time, so this is a difference over what was said in their joint hearing during the minutes following the foundering."
+    },
+    {
+      "id": "starboard-launch-order",
+      "topic": "Launch order of starboard lifeboats",
+      "headline": "Which starboard boat went first",
+      "claim_a": {
+        "witness_name": "Archie Jewell",
+        "witness_role": "Able seaman and lookout, SS Titanic",
+        "inquiry": "UK",
+        "page": 48,
+        "question_num": 147,
+        "quote": "You think you were the first to get into the water? - I know we were the first on our side."
+      },
+      "claim_b": {
+        "witness_name": "Charles Donald Mackay",
+        "witness_role": "Bathroom steward, SS Titanic",
+        "inquiry": "UK",
+        "page": 1002,
+        "question_num": 10748,
+        "quote": "The order of events was that No. 3 was lowered first? - Yes."
+      },
+      "context_note": "Both were serving on the starboard side, but their recollections of the sequence of No. 7, No. 5 and No. 3 diverge, and other witnesses placed the order differently again."
+    }
+  ]
+}

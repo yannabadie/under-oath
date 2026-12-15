@@ -1,0 +1,250 @@
+{
+  "boats": [
+    {
+      "id": "11",
+      "summary_note": "Witness estimates range from about 60 to 74-78 occupants, the higher figures including 3 male passengers and 10 crew.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "J. T. Wheat",
+          "inquiry": "UK",
+          "page": 709,
+          "question_num": 13209,
+          "count_label": "~74 (51 women, 9 children, 10 crew, 3 male passengers)",
+          "phase": "launch",
+          "quote": "I counted them at daylight as best I could. There were fifty-one women, nine children, seven stewards, two sailors, one fireman, and myself."
+        },
+        {
+          "witness": "C. D. Mackay",
+          "inquiry": "UK",
+          "page": 570,
+          "question_num": 10769,
+          "count_label": "74 to 78",
+          "phase": "launch",
+          "quote": "That is counting men, women, and children, 74 to 78, counting nine children."
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "summary_note": "Poingdestre reports 42 in No. 12 at lowering, while Clench reports close to 60 after receiving passengers from Mr. Lowe's boat.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "J. Poingdestre",
+          "inquiry": "UK",
+          "page": 201,
+          "question_num": 3007,
+          "count_label": "42",
+          "phase": "launch",
+          "quote": "According to your numbers your boat had 42? - Yes."
+        },
+        {
+          "witness": "F. Clench",
+          "inquiry": "US",
+          "page": 639,
+          "question_num": null,
+          "count_label": "close to 60",
+          "phase": "transfer",
+          "quote": "I should say we had close to 60, then."
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "summary_note": "Barrett estimates about 70 all told, and Cavell says about 60 were taken in at the lower deck to make roughly 70.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "F. Barrett",
+          "inquiry": "UK",
+          "page": 163,
+          "question_num": 2178,
+          "count_label": "70 all told",
+          "phase": "launch",
+          "quote": "I could give a rough idea - 70 all told."
+        },
+        {
+          "witness": "G. Cavell",
+          "inquiry": "UK",
+          "page": 262,
+          "question_num": 4354,
+          "count_label": "~70 (about 60 from lower deck plus crew)",
+          "phase": "launch",
+          "quote": "That would make about 70? - Yes."
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "summary_note": "Scarrott counted 54 women and four children before the boat left, and Morris counted 53 women and children as it pulled away.",
+      "transfers_to": [
+        "10",
+        "12"
+      ],
+      "reported_counts": [
+        {
+          "witness": "J. Scarrott",
+          "inquiry": "UK",
+          "page": 61,
+          "question_num": 387,
+          "count_label": "54 women and 4 children",
+          "phase": "launch",
+          "quote": "I told him as far as I could count there were 54 women and four children"
+        },
+        {
+          "witness": "F. H. Morris",
+          "inquiry": "UK",
+          "page": 303,
+          "question_num": 5321,
+          "count_label": "53 women and children",
+          "phase": "launch",
+          "quote": "Well, I counted 53 when we pulled away from the “Titanic.”"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "summary_note": "Rule puts the total at 68 and Hart at about 70 after the boat left A deck.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "S. J. Rule",
+          "inquiry": "UK",
+          "page": 526,
+          "question_num": 9800,
+          "count_label": "68",
+          "phase": "launch",
+          "quote": "Now, what is the number? - Sixty-eight."
+        },
+        {
+          "witness": "J. E. Hart",
+          "inquiry": "UK",
+          "page": 536,
+          "question_num": 10009,
+          "count_label": "about 70",
+          "phase": "launch",
+          "quote": "I should say somewhere about 70 after we left A deck."
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "summary_note": "Archer and Andrews each report roughly 50 occupants, including five children according to Archer.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "E. Archer",
+          "inquiry": "UK",
+          "page": 1034,
+          "question_num": 18122,
+          "count_label": "about 50",
+          "phase": "launch",
+          "quote": "How many in all? - About 50."
+        },
+        {
+          "witness": "C. E. Andrews",
+          "inquiry": "US",
+          "page": 624,
+          "question_num": null,
+          "count_label": "about 50",
+          "phase": "launch",
+          "quote": "How many passengers were in the boat besides the six men manning the boat? Mr. ANDREWS. I should think about 50, sir."
+        }
+      ]
+    },
+    {
+      "id": "A",
+      "summary_note": "No letter designation appears in the transcripts; by position this is the forward starboard collapsible, washed off the officers' house and found nearly awash with some 20 men and 1 woman taken off by boat 14.",
+      "transfers_to": [
+        "14"
+      ],
+      "reported_counts": [
+        {
+          "witness": "H. G. Lowe",
+          "inquiry": "UK",
+          "page": 902,
+          "question_num": 15998,
+          "count_label": "about 20 men and 1 woman",
+          "phase": "rescue",
+          "quote": "I should say, roughly, about twenty men and one woman."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "summary_note": "No letter designation appears in the transcripts; by position this is the forward port collapsible that floated bottom up and carried Lightoller's group of about 28 to 30 until dawn.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "C. H. Lightoller",
+          "inquiry": "US",
+          "page": 72,
+          "question_num": null,
+          "count_label": "about 30",
+          "phase": "rescue",
+          "quote": "Eventually about 30 of us got in it."
+        },
+        {
+          "witness": "A. Gracie",
+          "inquiry": "US",
+          "page": 996,
+          "question_num": null,
+          "count_label": "30",
+          "phase": "rescue",
+          "quote": "I know that, because the second officer called out, “How many are there aboard here?” The reply came back, “Thirty.”"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "summary_note": "No letter designation appears in the transcripts; by position this is the after starboard collapsible from which Mr. Ismay left, with reported totals of 39 to 71.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "A. V. Pearcey",
+          "inquiry": "UK",
+          "page": 555,
+          "question_num": 10417,
+          "count_label": "71 (66 passengers + 5 crew)",
+          "phase": "launch",
+          "quote": "Sixty-six passengers and five of the crew - seventy-one."
+        },
+        {
+          "witness": "G. T. Rowe",
+          "inquiry": "US",
+          "page": 520,
+          "question_num": null,
+          "count_label": "39 all told",
+          "phase": "launch",
+          "quote": "Thirty-nine in the boat, all told."
+        },
+        {
+          "witness": "J. B. Ismay",
+          "inquiry": "US",
+          "page": 960,
+          "question_num": null,
+          "count_label": "~40 women plus children",
+          "phase": "launch",
+          "quote": "I should think there were about 40 women in it, and some children."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "summary_note": "No letter designation appears in the transcripts; by position this is the after port collapsible, in which Lucas reported roughly forty women.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "W. Lucas",
+          "inquiry": "UK",
+          "page": 125,
+          "question_num": 1538,
+          "count_label": "about 40 women",
+          "phase": "launch",
+          "quote": "Who got into her? - About forty women."
+        }
+      ]
+    }
+  ]
+}

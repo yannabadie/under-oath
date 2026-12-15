@@ -1,0 +1,92 @@
+{
+  "contradictions": [
+    {
+      "id": "boat6-women-count",
+      "topic": "Number of women in No. 6 lifeboat",
+      "headline": "No. 6 woman count 38 vs 20",
+      "claim_a": {
+        "witness_name": "Charles Herbert Hichens",
+        "witness_role": "Quartermaster, at the tiller of No. 6",
+        "inquiry": "US",
+        "page": 451,
+        "question_num": null,
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers, 1 Italian boy and a Canadian major who testified here yesterday."
+      },
+      "claim_b": {
+        "witness_name": "Arthur G. Peuchen",
+        "witness_role": "Canadian militia major, passenger, took an oar in No. 6",
+        "inquiry": "US",
+        "page": 336,
+        "question_num": null,
+        "quote": "they were counted and there were exactly 20 women, 1 quartermaster, 1 sailor, and 1 stowaway that made his appearance after we had been out about an hour."
+      },
+      "context_note": "Both accounts concern the same boat, No. 6, but Hichens gives the load as he recalls it at launch while Peuchen's count was made after roughly an hour in the water, so the counts diverge sharply though the moments of counting differ slightly."
+    },
+    {
+      "id": "boat1-return-proposal",
+      "topic": "Whether anyone proposed returning to the swimmers from No. 1",
+      "headline": "Proposal to return heard or not heard",
+      "claim_a": {
+        "witness_name": "Charles Hendrickson",
+        "witness_role": "Fireman in the starboard emergency boat (No. 1)",
+        "inquiry": "UK",
+        "page": 540,
+        "question_num": 5019,
+        "quote": "I proposed in the boat we should go back, and they would not listen to me."
+      },
+      "claim_b": {
+        "witness_name": "George Symons",
+        "witness_role": "Lookout, coxswain in charge of the starboard emergency boat (No. 1)",
+        "inquiry": "UK",
+        "page": 540,
+        "question_num": 11550,
+        "quote": "I never heard anybody of any description, passengers or crew, say anything as regards going back."
+      },
+      "context_note": "Both speak of the same boat on the water just after the \"Titanic\" foundered: one recalls voicing a proposal to return to the drowning people, the other recalls no such proposal being voiced by anyone."
+    },
+    {
+      "id": "collapsible-starboard-count",
+      "topic": "Number aboard the starboard collapsible when lowered",
+      "headline": "Collapsible load: 39 vs 71",
+      "claim_a": {
+        "witness_name": "George Thomas Rowe",
+        "witness_role": "Quartermaster in the starboard collapsible boat",
+        "inquiry": "UK",
+        "page": 563,
+        "question_num": 17643,
+        "quote": "When the boat got down to the water, how many people were in it? - 39."
+      },
+      "claim_b": {
+        "witness_name": "Albert Victor Pearcey",
+        "witness_role": "Third-class pantryman in the starboard collapsible boat",
+        "inquiry": "UK",
+        "page": 555,
+        "question_num": 10419,
+        "quote": "Sixty-six passengers and five of the crew - seventy-one."
+      },
+      "context_note": "Both men left the ship in the last collapsible lowered from the starboard forward davits and give sharply different totals for the same boat at the same stage."
+    },
+    {
+      "id": "boat14-passenger-count",
+      "topic": "Passenger count in No. 14 when it pulled away",
+      "headline": "No. 14 passenger total 58 vs 53",
+      "claim_a": {
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Fifth Officer in command of No. 14",
+        "inquiry": "UK",
+        "page": 542,
+        "question_num": 16013,
+        "quote": "I mustered them when I got away from the ship and there were 58 passengers - that would be 65 altogether."
+      },
+      "claim_b": {
+        "witness_name": "Frank Herbert Morris",
+        "witness_role": "Bathroom steward, passenger in No. 14",
+        "inquiry": "UK",
+        "page": 302,
+        "question_num": 2321,
+        "quote": "Well, I counted 53 when we pulled away from the \"Titanic.\""
+      },
+      "context_note": "Both counts were taken as No. 14 drew away from the ship; Morris's figure covers women and children apart from two men passengers and the crew, so the totals are close but do not agree."
+    }
+  ]
+}

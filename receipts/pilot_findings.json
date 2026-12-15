@@ -1,0 +1,1704 @@
+{
+  "meta": {
+    "project": "Under Oath",
+    "mode": "recorded_verified",
+    "corpus_tokens_measured": 2065525,
+    "pages_count": 2917,
+    "witnesses_count": 124,
+    "cold_latency_s": 267.75,
+    "warm_latency_s": 467.98,
+    "warm_cost_usd": 0.2254,
+    "cache_hit_pct": 0.0,
+    "verified_contradictions_count": 1,
+    "outside_128k_count": 1
+  },
+  "witnesses": [
+    {
+      "id": "us-ismay",
+      "name": "J. Bruce Ismay",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 2,
+      "page_end": 926,
+      "token_start": 806,
+      "token_end": 603085
+    },
+    {
+      "id": "us-lee",
+      "name": "John W. Lee",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 926,
+      "page_end": 1107,
+      "token_start": 603085,
+      "token_end": 736343
+    },
+    {
+      "id": "us-ryerson",
+      "name": "Emily Borie Ryerson",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1107,
+      "page_end": 1109,
+      "token_start": 736343,
+      "token_end": 738743
+    },
+    {
+      "id": "us-minahan",
+      "name": "Daisy Minahan",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1109,
+      "page_end": 1127,
+      "token_start": 738743,
+      "token_end": 753384
+    },
+    {
+      "id": "us-haddock",
+      "name": "HERBERT JAMES HADDOCK",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1127,
+      "page_end": 1132,
+      "token_start": 753384,
+      "token_end": 757355
+    },
+    {
+      "id": "us-moore",
+      "name": "E. J. MOORE",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1132,
+      "page_end": 1144,
+      "token_start": 757355,
+      "token_end": 766669
+    },
+    {
+      "id": "us-crosby",
+      "name": "CATHERINE E. CROSBY",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1144,
+      "page_end": 1151,
+      "token_start": 766669,
+      "token_end": 775011
+    },
+    {
+      "id": "us-widener",
+      "name": "George D. Widener",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1151,
+      "page_end": 1152,
+      "token_start": 775011,
+      "token_end": 776189
+    },
+    {
+      "id": "uk-jewell",
+      "name": "Archie Jewell",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 42,
+      "page_end": 57,
+      "token_start": 804657,
+      "token_end": 815093
+    },
+    {
+      "id": "uk-scarrott",
+      "name": "Joseph Scarrott",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 57,
+      "page_end": 82,
+      "token_start": 815093,
+      "token_end": 832245
+    },
+    {
+      "id": "uk-beauchamp",
+      "name": "George William Beauchamp",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 82,
+      "page_end": 95,
+      "token_start": 832245,
+      "token_end": 841053
+    },
+    {
+      "id": "uk-hichens",
+      "name": "Robert Hichens",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 95,
+      "page_end": 120,
+      "token_start": 841053,
+      "token_end": 858045
+    },
+    {
+      "id": "uk-lucas",
+      "name": "William Lucas",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 120,
+      "page_end": 139,
+      "token_start": 858045,
+      "token_end": 871093
+    },
+    {
+      "id": "uk-barrett",
+      "name": "Frederick Barrett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 139,
+      "page_end": 158,
+      "token_start": 871093,
+      "token_end": 884547
+    },
+    {
+      "id": "uk-barrett-2",
+      "name": "Frederick Barrett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 158,
+      "page_end": 172,
+      "token_start": 884547,
+      "token_end": 894006
+    },
+    {
+      "id": "uk-lee",
+      "name": "Reginald Robinson Lee",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 172,
+      "page_end": 193,
+      "token_start": 894006,
+      "token_end": 908843
+    },
+    {
+      "id": "uk-poingdestre",
+      "name": "John Poingdestre",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 193,
+      "page_end": 215,
+      "token_start": 908843,
+      "token_end": 923875
+    },
+    {
+      "id": "uk-johnson",
+      "name": "James Johnson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 215,
+      "page_end": 224,
+      "token_start": 923875,
+      "token_end": 930026
+    },
+    {
+      "id": "uk-johnson-2",
+      "name": "James Johnson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 224,
+      "page_end": 235,
+      "token_start": 930026,
+      "token_end": 937442
+    },
+    {
+      "id": "uk-dillon",
+      "name": "Thomas Patrick Dillon",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 235,
+      "page_end": 246,
+      "token_start": 937442,
+      "token_end": 945020
+    },
+    {
+      "id": "uk-ranger",
+      "name": "Thomas Ranger",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 246,
+      "page_end": 255,
+      "token_start": 945020,
+      "token_end": 951001
+    },
+    {
+      "id": "uk-cavell",
+      "name": "George Cavell",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 255,
+      "page_end": 268,
+      "token_start": 951001,
+      "token_end": 958858
+    },
+    {
+      "id": "uk-shiers",
+      "name": "Alfred Shiers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 268,
+      "page_end": 279,
+      "token_start": 958858,
+      "token_end": 966296
+    },
+    {
+      "id": "uk-hendrickson",
+      "name": "Charles Hendrickson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 279,
+      "page_end": 301,
+      "token_start": 966296,
+      "token_end": 980868
+    },
+    {
+      "id": "uk-morris",
+      "name": "Frank Herbert Morris",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 301,
+      "page_end": 311,
+      "token_start": 980868,
+      "token_end": 987230
+    },
+    {
+      "id": "uk-scott",
+      "name": "Frederick Scott",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 311,
+      "page_end": 333,
+      "token_start": 987230,
+      "token_end": 1003141
+    },
+    {
+      "id": "uk-joughin",
+      "name": "Charles Joughin",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 333,
+      "page_end": 356,
+      "token_start": 1003141,
+      "token_end": 1019234
+    },
+    {
+      "id": "uk-rule",
+      "name": "Samuel James Rule",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 356,
+      "page_end": 374,
+      "token_start": 1019234,
+      "token_end": 1030821
+    },
+    {
+      "id": "uk-lord",
+      "name": "Stanley Lord",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 374,
+      "page_end": 410,
+      "token_start": 1030821,
+      "token_end": 1056867
+    },
+    {
+      "id": "uk-gibson",
+      "name": "James Gibson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 410,
+      "page_end": 425,
+      "token_start": 1056867,
+      "token_end": 1066931
+    },
+    {
+      "id": "uk-stone",
+      "name": "Herbert Stone",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 425,
+      "page_end": 442,
+      "token_start": 1066931,
+      "token_end": 1078581
+    },
+    {
+      "id": "uk-groves",
+      "name": "Charles Victor Groves",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 442,
+      "page_end": 464,
+      "token_start": 1078581,
+      "token_end": 1093582
+    },
+    {
+      "id": "uk-stewart",
+      "name": "George Fredrick Stewart",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 464,
+      "page_end": 480,
+      "token_start": 1093582,
+      "token_end": 1105024
+    },
+    {
+      "id": "uk-groves-2",
+      "name": "Charles Victor Groves",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 480,
+      "page_end": 481,
+      "token_start": 1105024,
+      "token_end": 1105389
+    },
+    {
+      "id": "uk-evans",
+      "name": "Cyril F. Evans",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 481,
+      "page_end": 504,
+      "token_start": 1105389,
+      "token_end": 1121881
+    },
+    {
+      "id": "uk-durrant",
+      "name": "John Durrant",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 504,
+      "page_end": 515,
+      "token_start": 1121881,
+      "token_end": 1129080
+    },
+    {
+      "id": "uk-durrant-2",
+      "name": "John Durrant",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 515,
+      "page_end": 516,
+      "token_start": 1129080,
+      "token_end": 1129858
+    },
+    {
+      "id": "uk-rule-2",
+      "name": "Samuel Rule",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 516,
+      "page_end": 528,
+      "token_start": 1129858,
+      "token_end": 1137610
+    },
+    {
+      "id": "uk-hart",
+      "name": "John Edward Hart",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 528,
+      "page_end": 552,
+      "token_start": 1137610,
+      "token_end": 1154210
+    },
+    {
+      "id": "uk-pearcey",
+      "name": "Albert Victor Pearcey",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 552,
+      "page_end": 558,
+      "token_start": 1154210,
+      "token_end": 1158419
+    },
+    {
+      "id": "uk-brown",
+      "name": "Edward Brown",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 558,
+      "page_end": 566,
+      "token_start": 1158419,
+      "token_end": 1164125
+    },
+    {
+      "id": "uk-mackay",
+      "name": "Charles Donald Mackay",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 566,
+      "page_end": 574,
+      "token_start": 1164125,
+      "token_end": 1169414
+    },
+    {
+      "id": "uk-wheat",
+      "name": "Joseph Thomas Wheat",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 574,
+      "page_end": 592,
+      "token_start": 1169414,
+      "token_end": 1182034
+    },
+    {
+      "id": "uk-hendrickson-2",
+      "name": "Charles Hendrickson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 592,
+      "page_end": 603,
+      "token_start": 1182034,
+      "token_end": 1189366
+    },
+    {
+      "id": "uk-symons",
+      "name": "George Symons",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 603,
+      "page_end": 642,
+      "token_start": 1189366,
+      "token_end": 1217942
+    },
+    {
+      "id": "uk-taylor",
+      "name": "James Taylor",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 642,
+      "page_end": 655,
+      "token_start": 1217942,
+      "token_end": 1226130
+    },
+    {
+      "id": "uk-barr",
+      "name": "James Clayton Barr",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 655,
+      "page_end": 656,
+      "token_start": 1226130,
+      "token_end": 1226828
+    },
+    {
+      "id": "uk-horswill",
+      "name": "Albert Edward James Horswill",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 656,
+      "page_end": 661,
+      "token_start": 1226828,
+      "token_end": 1230526
+    },
+    {
+      "id": "uk-duff-gordon",
+      "name": "Sir Cosmo Duff-Gordon",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 661,
+      "page_end": 690,
+      "token_start": 1230526,
+      "token_end": 1251232
+    },
+    {
+      "id": "uk-duff-gordon-2",
+      "name": "Lady Duff-Gordon",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 690,
+      "page_end": 697,
+      "token_start": 1251232,
+      "token_end": 1255389
+    },
+    {
+      "id": "uk-collins",
+      "name": "Samuel Collins",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 697,
+      "page_end": 701,
+      "token_start": 1255389,
+      "token_end": 1258386
+    },
+    {
+      "id": "uk-sheath",
+      "name": "Frederick Sheath",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 701,
+      "page_end": 702,
+      "token_start": 1258386,
+      "token_end": 1259331
+    },
+    {
+      "id": "uk-pusey",
+      "name": "Robert William Pusey",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 702,
+      "page_end": 706,
+      "token_start": 1259331,
+      "token_end": 1261630
+    },
+    {
+      "id": "uk-leather",
+      "name": "Mrs. Elizabeth Leather",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 706,
+      "page_end": 707,
+      "token_start": 1261630,
+      "token_end": 1262412
+    },
+    {
+      "id": "uk-wheat-2",
+      "name": "Joseph Thomas Wheat",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 707,
+      "page_end": 712,
+      "token_start": 1262412,
+      "token_end": 1265330
+    },
+    {
+      "id": "uk-robinson",
+      "name": "Mrs. Annie Robinson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 712,
+      "page_end": 714,
+      "token_start": 1265330,
+      "token_end": 1266915
+    },
+    {
+      "id": "uk-wynn",
+      "name": "Walter Wynn",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 714,
+      "page_end": 719,
+      "token_start": 1266915,
+      "token_end": 1269932
+    },
+    {
+      "id": "uk-lightoller",
+      "name": "Charles Herbert Lightoller",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 719,
+      "page_end": 744,
+      "token_start": 1269932,
+      "token_end": 1288571
+    },
+    {
+      "id": "uk-witness",
+      "name": "Charles Herbert Lightoller -",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 744,
+      "page_end": 826,
+      "token_start": 1288571,
+      "token_end": 1351266
+    },
+    {
+      "id": "uk-pitman",
+      "name": "Herbert John Pitman",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 826,
+      "page_end": 847,
+      "token_start": 1351266,
+      "token_end": 1366382
+    },
+    {
+      "id": "uk-boxhall",
+      "name": "Joseph Groves Boxhall",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 847,
+      "page_end": 877,
+      "token_start": 1366382,
+      "token_end": 1388758
+    },
+    {
+      "id": "uk-lowe",
+      "name": "Harold Godfrey Lowe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 877,
+      "page_end": 890,
+      "token_start": 1388758,
+      "token_end": 1397739
+    },
+    {
+      "id": "uk-turnbull",
+      "name": "George Elliott Turnbull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 890,
+      "page_end": 897,
+      "token_start": 1397739,
+      "token_end": 1402098
+    },
+    {
+      "id": "uk-turnbull-2",
+      "name": "George Elliott Turnbull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 897,
+      "page_end": 917,
+      "token_start": 1402098,
+      "token_end": 1417565
+    },
+    {
+      "id": "uk-bride",
+      "name": "Harold Bride",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 917,
+      "page_end": 918,
+      "token_start": 1417565,
+      "token_end": 1417665
+    },
+    {
+      "id": "uk-turnbull-3",
+      "name": "George Elliott Turnbull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 918,
+      "page_end": 920,
+      "token_start": 1417665,
+      "token_end": 1419334
+    },
+    {
+      "id": "uk-bride-2",
+      "name": "Harold Bride",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 920,
+      "page_end": 947,
+      "token_start": 1419334,
+      "token_end": 1438309
+    },
+    {
+      "id": "uk-lightoller-2",
+      "name": "Charles Herbert Lightoller",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 947,
+      "page_end": 954,
+      "token_start": 1438309,
+      "token_end": 1444301
+    },
+    {
+      "id": "uk-boxall",
+      "name": "Joseph Grove Boxall",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 954,
+      "page_end": 961,
+      "token_start": 1444301,
+      "token_end": 1449325
+    },
+    {
+      "id": "uk-pitman-2",
+      "name": "Herbert John Pitman",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 961,
+      "page_end": 964,
+      "token_start": 1449325,
+      "token_end": 1451012
+    },
+    {
+      "id": "uk-lowe-2",
+      "name": "Harold Godfrey Lowe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 964,
+      "page_end": 966,
+      "token_start": 1451012,
+      "token_end": 1452280
+    },
+    {
+      "id": "uk-cottam",
+      "name": "Harold Thomas Cottam",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 966,
+      "page_end": 980,
+      "token_start": 1452280,
+      "token_end": 1462824
+    },
+    {
+      "id": "uk-fleet",
+      "name": "Frederick Fleet",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 980,
+      "page_end": 997,
+      "token_start": 1462824,
+      "token_end": 1474114
+    },
+    {
+      "id": "uk-hogg",
+      "name": "George Alfred Hogg",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 997,
+      "page_end": 1001,
+      "token_start": 1474114,
+      "token_end": 1477110
+    },
+    {
+      "id": "uk-rowe",
+      "name": "George Thomas Rowe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1001,
+      "page_end": 1010,
+      "token_start": 1477110,
+      "token_end": 1483788
+    },
+    {
+      "id": "uk-hemming",
+      "name": "Samuel Hemming",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1010,
+      "page_end": 1014,
+      "token_start": 1483788,
+      "token_end": 1486150
+    },
+    {
+      "id": "uk-seward",
+      "name": "Wilfrid Seward",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1014,
+      "page_end": 1017,
+      "token_start": 1486150,
+      "token_end": 1488211
+    },
+    {
+      "id": "uk-crawford",
+      "name": "Alfred Crawford",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1017,
+      "page_end": 1032,
+      "token_start": 1488211,
+      "token_end": 1497795
+    },
+    {
+      "id": "uk-buley",
+      "name": "Edward John Buley",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1032,
+      "page_end": 1033,
+      "token_start": 1497795,
+      "token_end": 1498642
+    },
+    {
+      "id": "uk-archer",
+      "name": "Ernest Archer",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1033,
+      "page_end": 1034,
+      "token_start": 1498642,
+      "token_end": 1499121
+    },
+    {
+      "id": "uk-gill",
+      "name": "Ernest Gill",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1034,
+      "page_end": 1039,
+      "token_start": 1499121,
+      "token_end": 1503019
+    },
+    {
+      "id": "uk-ismay",
+      "name": "Joseph Bruce Ismay",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1039,
+      "page_end": 1090,
+      "token_start": 1503019,
+      "token_end": 1540636
+    },
+    {
+      "id": "uk-ismay-2",
+      "name": "Joseph Bruce Ismay",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1090,
+      "page_end": 1116,
+      "token_start": 1540636,
+      "token_end": 1560878
+    },
+    {
+      "id": "uk-sanderson",
+      "name": "Harold Arthur Sanderson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1116,
+      "page_end": 1151,
+      "token_start": 1560878,
+      "token_end": 1588850
+    },
+    {
+      "id": "uk-sanderson-2",
+      "name": "Harold Arthur Sanderson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1151,
+      "page_end": 1193,
+      "token_start": 1588850,
+      "token_end": 1620680
+    },
+    {
+      "id": "uk-wilding",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1193,
+      "page_end": 1214,
+      "token_start": 1620680,
+      "token_end": 1636969
+    },
+    {
+      "id": "uk-mauge",
+      "name": "Paul Mauge",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1214,
+      "page_end": 1221,
+      "token_start": 1636969,
+      "token_end": 1641587
+    },
+    {
+      "id": "uk-wilding-2",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1221,
+      "page_end": 1275,
+      "token_start": 1641587,
+      "token_end": 1684273
+    },
+    {
+      "id": "uk-wilding-3",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1275,
+      "page_end": 1298,
+      "token_start": 1684273,
+      "token_end": 1701720
+    },
+    {
+      "id": "uk-peskett",
+      "name": "Leonard Peskett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1298,
+      "page_end": 1338,
+      "token_start": 1701720,
+      "token_end": 1731034
+    },
+    {
+      "id": "uk-bartlett",
+      "name": "Charles Alfred Bartlett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1338,
+      "page_end": 1358,
+      "token_start": 1731034,
+      "token_end": 1744812
+    },
+    {
+      "id": "uk-hayes",
+      "name": "Bertram Fox Hayes",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1358,
+      "page_end": 1363,
+      "token_start": 1744812,
+      "token_end": 1748883
+    },
+    {
+      "id": "uk-passow",
+      "name": "Captain Frederick Passow",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1363,
+      "page_end": 1366,
+      "token_start": 1748883,
+      "token_end": 1751023
+    },
+    {
+      "id": "uk-miller",
+      "name": "Captain Francis Spurstow Miller",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1366,
+      "page_end": 1372,
+      "token_start": 1751023,
+      "token_end": 1755451
+    },
+    {
+      "id": "uk-steel",
+      "name": "Captain Benjamin Steel",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1372,
+      "page_end": 1376,
+      "token_start": 1755451,
+      "token_end": 1758453
+    },
+    {
+      "id": "uk-adams",
+      "name": "Stanley Howard Adams",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1376,
+      "page_end": 1383,
+      "token_start": 1758453,
+      "token_end": 1762998
+    },
+    {
+      "id": "uk-howell",
+      "name": "Sir Walter J. Howell",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1383,
+      "page_end": 1498,
+      "token_start": 1762998,
+      "token_end": 1851539
+    },
+    {
+      "id": "uk-chalmers",
+      "name": "Sir Alfred Chalmers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1498,
+      "page_end": 1522,
+      "token_start": 1851539,
+      "token_end": 1870020
+    },
+    {
+      "id": "uk-young",
+      "name": "Alfred Young",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1522,
+      "page_end": 1548,
+      "token_start": 1870020,
+      "token_end": 1890499
+    },
+    {
+      "id": "uk-young-2",
+      "name": "Alfred Young",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1548,
+      "page_end": 1579,
+      "token_start": 1890499,
+      "token_end": 1915124
+    },
+    {
+      "id": "uk-jones",
+      "name": "Richard Owen Jones",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1579,
+      "page_end": 1585,
+      "token_start": 1915124,
+      "token_end": 1919078
+    },
+    {
+      "id": "uk-cannons",
+      "name": "Edwin Galton Cannons",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1585,
+      "page_end": 1595,
+      "token_start": 1919078,
+      "token_end": 1925884
+    },
+    {
+      "id": "uk-carruthers",
+      "name": "Francis Carruthers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1595,
+      "page_end": 1608,
+      "token_start": 1925884,
+      "token_end": 1935468
+    },
+    {
+      "id": "uk-carruthers-2",
+      "name": "Francis Carruthers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1608,
+      "page_end": 1609,
+      "token_start": 1935468,
+      "token_end": 1936038
+    },
+    {
+      "id": "uk-chantler",
+      "name": "William Henry Chantler",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1609,
+      "page_end": 1612,
+      "token_start": 1936038,
+      "token_end": 1937660
+    },
+    {
+      "id": "uk-peacock",
+      "name": "Alfred Peacock",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1612,
+      "page_end": 1612,
+      "token_start": 1937660,
+      "token_end": 1938031
+    },
+    {
+      "id": "uk-clarke",
+      "name": "Maurice Harvey Clarke",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1612,
+      "page_end": 1657,
+      "token_start": 1938031,
+      "token_end": 1970602
+    },
+    {
+      "id": "uk-boyle",
+      "name": "Alexander Boyle",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1657,
+      "page_end": 1659,
+      "token_start": 1970602,
+      "token_end": 1971695
+    },
+    {
+      "id": "uk-sharpe",
+      "name": "Eber Sharpe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1659,
+      "page_end": 1660,
+      "token_start": 1971695,
+      "token_end": 1972247
+    },
+    {
+      "id": "uk-harvey",
+      "name": "Joseph Massey Harvey",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1660,
+      "page_end": 1664,
+      "token_start": 1972247,
+      "token_end": 1975507
+    },
+    {
+      "id": "uk-hill",
+      "name": "Sir Norman Hill",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1664,
+      "page_end": 1694,
+      "token_start": 1975507,
+      "token_end": 1998941
+    },
+    {
+      "id": "uk-marconi",
+      "name": "Mr. Guglielmo Marconi",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1694,
+      "page_end": 1704,
+      "token_start": 1998941,
+      "token_end": 2006378
+    },
+    {
+      "id": "uk-ranson",
+      "name": "Joseph Barlow Ranson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1704,
+      "page_end": 1709,
+      "token_start": 2006378,
+      "token_end": 2009765
+    },
+    {
+      "id": "uk-shackleton",
+      "name": "Sir Ernest Shackleton",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1709,
+      "page_end": 1720,
+      "token_start": 2009765,
+      "token_end": 2018913
+    },
+    {
+      "id": "uk-french",
+      "name": "Dr. Riversdale Sampson French",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1720,
+      "page_end": 1738,
+      "token_start": 2018913,
+      "token_end": 2031744
+    },
+    {
+      "id": "uk-pritchard",
+      "name": "John Pritchard",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1738,
+      "page_end": 1740,
+      "token_start": 2031744,
+      "token_end": 2033155
+    },
+    {
+      "id": "uk-young-3",
+      "name": "Hugh Young",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1740,
+      "page_end": 1742,
+      "token_start": 2033155,
+      "token_end": 2034027
+    },
+    {
+      "id": "uk-stewart-2",
+      "name": "William Stewart",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1742,
+      "page_end": 1743,
+      "token_start": 2034027,
+      "token_end": 2034905
+    },
+    {
+      "id": "uk-fairfull",
+      "name": "John Alexander Fairfull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1743,
+      "page_end": 1744,
+      "token_start": 2034905,
+      "token_end": 2035449
+    },
+    {
+      "id": "uk-braes",
+      "name": "Andrew Braes",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1744,
+      "page_end": 1745,
+      "token_start": 2035449,
+      "token_end": 2035634
+    },
+    {
+      "id": "uk-wilding-4",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1745,
+      "page_end": 1755,
+      "token_start": 2035634,
+      "token_end": 2043637
+    },
+    {
+      "id": "uk-rostron",
+      "name": "Arthur Henry Rostron",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1755,
+      "page_end": 1772,
+      "token_start": 2043637,
+      "token_end": 2055954
+    },
+    {
+      "id": "uk-apfeld",
+      "name": "Gerhard Christofer Apfeld",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1772,
+      "page_end": 1775,
+      "token_start": 2055954,
+      "token_end": 2057980
+    },
+    {
+      "id": "uk-tride",
+      "name": "Arthur Ernest Tride",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1775,
+      "page_end": 1783,
+      "token_start": 2057980,
+      "token_end": 2065525
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "broken-in-two",
+      "topic": "Final foundering",
+      "headline": "Witnesses differ on whether Titanic broke in two",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 909199,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-buley",
+        "witness_name": "Edward John Buley",
+        "inquiry": "US",
+        "page": "US p.610",
+        "quote": "and she parted in two, and the afterpart settled down again",
+        "token_offset": 392747,
+        "source_url": "https://www.titanicinquiry.org/USInq/AmInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/610/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "inquiry": "UK",
+        "page": "UK p.761",
+        "quote": "It is utterly untrue. The ship did not and could not have broken in two.",
+        "token_offset": 1301946,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOTInq01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.965,
+        "temporal_shift": 0.005,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "smith-bridge-time",
+      "topic": "Captain Smith's whereabouts",
+      "headline": "Captain Smith's bridge time is placed differently",
+      "relation_type": "partial_discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 695611,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "inquiry": "US",
+        "page": "US p.67",
+        "quote": "He remained there until about 20 minutes past 9, or something like that.",
+        "token_offset": 44254,
+        "source_url": "https://www.titanicinquiry.org/USInq/AmInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/67/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-minahan",
+        "witness_name": "Daisy Minahan",
+        "inquiry": "US",
+        "page": "US p.1110",
+        "quote": "between 9:25 and 9:45, when he bid the women good night and left",
+        "token_offset": 739865,
+        "source_url": "https://www.titanicinquiry.org/USInq/AmInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1110/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.906,
+        "temporal_shift": 0.321,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "smith-dinner",
+      "topic": "Captain Smith's dinner",
+      "headline": "Captain Smith's dinner companions differ",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 121872,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-ismay",
+        "witness_name": "J. Bruce Ismay",
+        "inquiry": "US",
+        "page": "US p.948",
+        "quote": "I asked Dr. O'Loughlin to come and dine with me, and he dined with me in the restaurant at half-past 7.",
+        "token_offset": 617949,
+        "source_url": "https://www.titanicinquiry.org/USInq/AmInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/948/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-minahan",
+        "witness_name": "Daisy Minahan",
+        "inquiry": "US",
+        "page": "US p.1110",
+        "quote": "Capt. Smith was a guest, as also were Mr. and Mrs. Widener",
+        "token_offset": 739821,
+        "source_url": "https://www.titanicinquiry.org/USInq/AmInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1110/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.933,
+        "temporal_shift": 0.839,
+        "verdict": "not_a_contradiction"
+      }
+    },
+    {
+      "id": "max-speed",
+      "topic": "Titanic's maximum speed",
+      "headline": "Maximum speed estimated at 24–25 or 23¼ knots",
+      "relation_type": "partial_discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 1458347,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lowe",
+        "witness_name": "Harold Godfrey Lowe",
+        "inquiry": "US",
+        "page": "US p.372",
+        "quote": "I reckon she could easily do 24 or 25 knots.",
+        "token_offset": 235466,
+        "source_url": "https://www.titanicinquiry.org/USInq/AmInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/372/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-wilding",
+        "witness_name": "Edward Wilding",
+        "inquiry": "UK",
+        "page": "UK p.1289",
+        "quote": "I think she probably would have done about 23 1/4 knots.",
+        "token_offset": 1693813,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOTInq01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.976,
+        "temporal_shift": 0.027,
+        "verdict": "partial_discrepancy"
+      }
+    }
+  ],
+  "lifeboats": [
+    {
+      "id": "1",
+      "label": "Emergency Boat 1",
+      "side": "starboard",
+      "x_pct": 17,
+      "y_pct": 22,
+      "reported_counts": [],
+      "official_report_count": "12",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "2",
+      "label": "Emergency Boat 2",
+      "side": "port",
+      "x_pct": 17,
+      "y_pct": 78,
+      "reported_counts": [],
+      "official_report_count": "18",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "3",
+      "label": "Lifeboat 3",
+      "side": "starboard",
+      "x_pct": 28,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "32",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "4",
+      "label": "Lifeboat 4",
+      "side": "port",
+      "x_pct": 28,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "40",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "5",
+      "label": "Lifeboat 5",
+      "side": "starboard",
+      "x_pct": 34,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "41",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "6",
+      "label": "Lifeboat 6",
+      "side": "port",
+      "x_pct": 34,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "28",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "7",
+      "label": "Lifeboat 7",
+      "side": "starboard",
+      "x_pct": 40,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "28",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "8",
+      "label": "Lifeboat 8",
+      "side": "port",
+      "x_pct": 40,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "28",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "9",
+      "label": "Lifeboat 9",
+      "side": "starboard",
+      "x_pct": 60,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "56",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "10",
+      "label": "Lifeboat 10",
+      "side": "port",
+      "x_pct": 60,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "55",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "11",
+      "label": "Lifeboat 11",
+      "side": "starboard",
+      "x_pct": 66,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "70",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "12",
+      "label": "Lifeboat 12",
+      "side": "port",
+      "x_pct": 66,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "40",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "13",
+      "label": "Lifeboat 13",
+      "side": "starboard",
+      "x_pct": 72,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "64",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "14",
+      "label": "Lifeboat 14",
+      "side": "port",
+      "x_pct": 72,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "60",
+      "status": "consistent",
+      "transfers_to": [
+        "12"
+      ],
+      "contradiction_ids": []
+    },
+    {
+      "id": "15",
+      "label": "Lifeboat 15",
+      "side": "starboard",
+      "x_pct": 78,
+      "y_pct": 20,
+      "reported_counts": [],
+      "official_report_count": "70",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "16",
+      "label": "Lifeboat 16",
+      "side": "port",
+      "x_pct": 78,
+      "y_pct": 80,
+      "reported_counts": [],
+      "official_report_count": "50",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "A",
+      "label": "Collapsible A",
+      "side": "starboard",
+      "x_pct": 22,
+      "y_pct": 30,
+      "reported_counts": [],
+      "official_report_count": "13",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "B",
+      "label": "Collapsible B",
+      "side": "port",
+      "x_pct": 22,
+      "y_pct": 70,
+      "reported_counts": [],
+      "official_report_count": "30",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "C",
+      "label": "Collapsible C",
+      "side": "starboard",
+      "x_pct": 22,
+      "y_pct": 22,
+      "reported_counts": [],
+      "official_report_count": "71",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    },
+    {
+      "id": "D",
+      "label": "Collapsible D",
+      "side": "port",
+      "x_pct": 22,
+      "y_pct": 78,
+      "reported_counts": [],
+      "official_report_count": "44",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": []
+    }
+  ],
+  "benchmark": {
+    "task": "Rebuilding the held-out 1912 Senate Official Digest (no topic hints)",
+    "same_model": "subq-savant-1.4",
+    "arms": [
+      {
+        "id": "A",
+        "label": "Full Record (1 Call)",
+        "window_label": "2.07M tokens",
+        "recall_pct": 4.36,
+        "precision_pct": 20.0,
+        "verified_clashes": 1,
+        "calls": 1,
+        "median_s": 267.75,
+        "cost_usd": 0.0357
+      },
+      {
+        "id": "G",
+        "label": "128k Tool Agent",
+        "window_label": "128k + grep/read",
+        "recall_pct": 6.88,
+        "precision_pct": 21.95,
+        "verified_clashes": 17,
+        "calls": 11,
+        "median_s": 6.78,
+        "cost_usd": 0.0317
+      },
+      {
+        "id": "R",
+        "label": "128k Hybrid RAG",
+        "window_label": "128k + BM25/vec",
+        "recall_pct": 7.57,
+        "precision_pct": 30.84,
+        "verified_clashes": 18,
+        "calls": 1,
+        "median_s": 240.17,
+        "cost_usd": 0.0328
+      },
+      {
+        "id": "M",
+        "label": "64k Map-Reduce",
+        "window_label": "64k chunked",
+        "recall_pct": 14.22,
+        "precision_pct": 24.41,
+        "verified_clashes": 29,
+        "calls": 15,
+        "median_s": 86.03,
+        "cost_usd": 0.1652
+      },
+      {
+        "id": "Z",
+        "label": "No Corpus (Memory)",
+        "window_label": "0 tokens",
+        "recall_pct": 0.0,
+        "precision_pct": 0.0,
+        "verified_clashes": 0,
+        "calls": 1,
+        "median_s": 15.16,
+        "cost_usd": 0.0004
+      }
+    ]
+  }
+}

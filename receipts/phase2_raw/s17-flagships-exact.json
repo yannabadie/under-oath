@@ -1,0 +1,92 @@
+{
+  "contradictions": [
+    {
+      "id": "transfer-boat-14-to-12",
+      "topic": "Number of persons in Boat 12",
+      "headline": "Boat 12 count before and after transfer",
+      "claim_a": {
+        "witness_name": "F. Clench",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "US",
+        "page": 636,
+        "question_num": null,
+        "quote": "I could not tell you exactly, but I should say from 40 to 50 people."
+      },
+      "claim_b": {
+        "witness_name": "F. Clench",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "US",
+        "page": 640,
+        "question_num": null,
+        "quote": "So that you had about 60 at the time you rescued them, and you took on approximately 10 more? - Yes, sir; that made about 70 in my boat."
+      },
+      "context_note": "Same boat at different moments: the first figure was given as No. 12 left the ship, while the second followed Officer Lowe's transfer of passengers from Boat 14 into her at sea."
+    },
+    {
+      "id": "rostron-haddock-survivors",
+      "topic": "Number of survivors rescued by Carpathia",
+      "headline": "Survivor totals: 705 landed against 675 estimated",
+      "claim_a": {
+        "witness_name": "Arthur Henry Rostron",
+        "witness_role": "Captain, s.s. Carpathia",
+        "inquiry": "UK",
+        "page": 1765,
+        "question_num": null,
+        "quote": "It was reported to me that 705 was the number of survivors, and we took three dead bodies from one of the boats"
+      },
+      "claim_b": {
+        "witness_name": "Herbert James Haddock",
+        "witness_role": "Captain, s.s. Olympic",
+        "inquiry": "US",
+        "page": 179,
+        "question_num": null,
+        "quote": "About 675 souls saved, crew and passengers, latter nearly all women and children."
+      },
+      "context_note": "Both figures concern the same rescue: Haddock's cable of 15 April was an early estimate relayed from Carpathia, while Rostron's 705 is the final number landed at New York, later supplemented to 711."
+    },
+    {
+      "id": "boxhall-passow-iceberg",
+      "topic": "Appearance of the iceberg at night",
+      "headline": "Iceberg appearance: black mass against white only",
+      "claim_a": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 859,
+        "question_num": 15501,
+        "quote": "Yes, I said I fancied I saw a black mass, a low-lying black mass on the quarter."
+      },
+      "claim_b": {
+        "witness_name": "Frederick Passow",
+        "witness_role": "Master, s.s. St. Paul",
+        "inquiry": "UK",
+        "page": 1365,
+        "question_num": null,
+        "quote": "I cannot account for it at all. They say it looked like a black iceberg, but I have never seen a black iceberg."
+      },
+      "context_note": "These are not accounts of the same moment: Boxhall describes the berg seen from the Titanic's bridge, while Passow speaks generally from his long Atlantic experience and says he has never seen a black berg."
+    },
+    {
+      "id": "boat-c-39-vs-71-launch",
+      "topic": "Number of persons in the starboard collapsible at launching",
+      "headline": "Collapsible boatload counted as 39 or 71",
+      "claim_a": {
+        "witness_name": "George Thomas Rowe",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": 520,
+        "question_num": null,
+        "quote": "I don't know who the other was. Thirty-nine in the boat, all told."
+      },
+      "claim_b": {
+        "witness_name": "Albert Victor Pearcey",
+        "witness_role": "Third Class Pantryman, Titanic",
+        "inquiry": "UK",
+        "page": 555,
+        "question_num": 10417,
+        "quote": "About sixty-six passengers? - Sixty-six passengers and five of the crew - seventy-one."
+      },
+      "context_note": "Both witnesses describe the same launching of the starboard collapsible, but one gives a single total for the boatload while the other separates sixty-six passengers from five crew."
+    }
+  ]
+}

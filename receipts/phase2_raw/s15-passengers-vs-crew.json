@@ -1,0 +1,92 @@
+{
+  "contradictions": [
+    {
+      "id": "steerage-gate-restraint",
+      "topic": "locked gates or barriers blocking third-class passengers",
+      "headline": "Steerage gate: locked barrier or no restraint",
+      "claim_a": {
+        "witness_name": "Daniel Buckley",
+        "witness_role": "Third-class (steerage) passenger",
+        "inquiry": "US",
+        "page": 1021,
+        "question_num": null,
+        "quote": "They tried to keep us down at first on our steerage deck. They did not want us to go up to the first-class place at all."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 57,
+        "question_num": null,
+        "quote": "Senator SMITH. Did they on that occasion? Mr. LIGHTOLLER. Oh, yes. Senator SMITH. There was no restraint? Mr. LIGHTOLLER. Oh, absolutely none."
+      },
+      "context_note": "Both accounts address the movement of steerage passengers toward the upper decks after the impact, though they refer to different barrier points on the ship."
+    },
+    {
+      "id": "boat6-women-count",
+      "topic": "lifeboat seating refusal / empty seats at launch",
+      "headline": "No. 6 boat: twenty women or thirty-eight",
+      "claim_a": {
+        "witness_name": "Arthur G. Peuchen",
+        "witness_role": "First-class passenger",
+        "inquiry": "US",
+        "page": 336,
+        "question_num": null,
+        "quote": "they were counted and there were exactly 20 women, 1 quartermaster, 1 sailor, and a stowaway that made his appearance after we had been out about an hour."
+      },
+      "claim_b": {
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": 451,
+        "question_num": null,
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers, 1 Italian boy and a Canadian major who testified here yesterday."
+      },
+      "context_note": "Both tallies refer to the same lowering of No. 6 boat, so the diverging counts of women cannot be explained by a later transfer."
+    },
+    {
+      "id": "boat1-room-at-launch",
+      "topic": "lifeboat seating refusal / empty seats at launch",
+      "headline": "No. 1 boat: gear crowding or plenty of room",
+      "claim_a": {
+        "witness_name": "Cosmo Duff-Gordon",
+        "witness_role": "First-class passenger",
+        "inquiry": "UK",
+        "page": 664,
+        "question_num": 12515,
+        "quote": "There would have been more room if the oars and masts had been thrown away."
+      },
+      "claim_b": {
+        "witness_name": "G. Symons",
+        "witness_role": "Look-out man and able seaman, Titanic",
+        "inquiry": "UK",
+        "page": 612,
+        "question_num": 11459,
+        "quote": "Was there plenty of room in the boat for more persons when Mr. Murdoch ordered the boat to be lowered away? - Yes."
+      },
+      "context_note": "Both witnesses speak of No. 1 boat while she hung at the davits and during lowering."
+    },
+    {
+      "id": "boat1-conversation",
+      "topic": "panic or conversation about returning after the sinking",
+      "headline": "No. 1 boat: no talk of going back",
+      "claim_a": {
+        "witness_name": "Cosmo Duff-Gordon",
+        "witness_role": "First-class passenger",
+        "inquiry": "UK",
+        "page": 666,
+        "question_num": 12536,
+        "quote": "Do you mean that you never heard that at all? - I heard no suggestion of going back."
+      },
+      "claim_b": {
+        "witness_name": "James Taylor",
+        "witness_role": "Fireman, Titanic",
+        "inquiry": "UK",
+        "page": 644,
+        "question_num": 12057,
+        "quote": "The suggestion was made, there was a talk in the boat of going back, and there was a lady passenger who talked of the boat being swamped if we went back."
+      },
+      "context_note": "Both statements concern the same interval in No. 1 boat after the Titanic sank, while she lay on her oars."
+    }
+  ]
+}

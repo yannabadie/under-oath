@@ -1,0 +1,274 @@
+{
+  "boats": [
+    {
+      "id": "A",
+      "summary_note": "Emergency boat No. 1 went away with only a handful of people, sworn counts ranging from about 12 to an uncertain 14-20.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "G. Symons",
+          "inquiry": "UK",
+          "page": 617,
+          "question_num": 11538,
+          "count_label": "12 (all told, per question put)",
+          "phase": "launch",
+          "quote": "The boat's complement is 40, and you had 12? - If there were 40 in that boat there would not be room."
+        },
+        {
+          "witness": "A. Horswill",
+          "inquiry": "UK",
+          "page": 656,
+          "question_num": 12328,
+          "count_label": "12 (5 passengers + 7 crew)",
+          "phase": "launch",
+          "quote": "After you had got in, five passengers were in your boat and you were seven crew all told? - Yes."
+        },
+        {
+          "witness": "G. Symons",
+          "inquiry": "US",
+          "page": 574,
+          "question_num": null,
+          "count_label": "14-20 (uncertain)",
+          "phase": "launch",
+          "quote": "I would not say for certain. It was 14 or 20."
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "summary_note": "Emergency boat No. 2, in Boxhall's charge, carried an estimated 25-30 people.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "J. G. Boxhall",
+          "inquiry": "UK",
+          "page": 855,
+          "question_num": 15428,
+          "count_label": "25-30",
+          "phase": "launch",
+          "quote": "I endeavoured to count them, but I did not succeed very well. I judge between 25 and 30 were in her."
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "summary_note": "Lifeboat No. 3's sworn counts differ widely, from 32 all told to between 50 and 60.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "G. Moore",
+          "inquiry": "US",
+          "page": 561,
+          "question_num": null,
+          "count_label": "32 (all told)",
+          "phase": "launch",
+          "quote": "We had 32 in the boat, all told, and then we lowered away."
+        },
+        {
+          "witness": "H. G. Lowe",
+          "inquiry": "US",
+          "page": 402,
+          "question_num": null,
+          "count_label": "40 (40-45 estimated)",
+          "phase": "launch",
+          "quote": "She was not very heavily loaded. I should say 40 to 45, maybe. We will say 40."
+        },
+        {
+          "witness": "W. Seward",
+          "inquiry": "UK",
+          "page": 1014,
+          "question_num": 17799,
+          "count_label": "50-60",
+          "phase": "launch",
+          "quote": "Were there about 58 people in that boat - 60 people, say? - Between 50 and 60."
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "summary_note": "Lifeboat No. 4, on the port side, was reported as carrying roughly 40-42 people.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "W. J. Perkis",
+          "inquiry": "US",
+          "page": 581,
+          "question_num": null,
+          "count_label": "42 (approx.)",
+          "phase": "launch",
+          "quote": "How many passengers did you have in the boat at this time? Mr. PERKIS. I should say about 42."
+        },
+        {
+          "witness": "A. Cunningham",
+          "inquiry": "US",
+          "page": 795,
+          "question_num": null,
+          "count_label": "40 (ladies)",
+          "phase": "launch",
+          "quote": "I would say there were 40 ladies in that boat."
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "summary_note": "Lifeboat No. 5 was lowered with about 40-42 aboard, and later four of her occupants were transferred to No. 7.",
+      "transfers_to": [
+        "G"
+      ],
+      "reported_counts": [
+        {
+          "witness": "H. J. Pitman",
+          "inquiry": "US",
+          "page": 277,
+          "question_num": null,
+          "count_label": "40 (approx.)",
+          "phase": "launch",
+          "quote": "Senator SMITH. How many? Just go right ahead. Mr. PITMAN. About 40."
+        },
+        {
+          "witness": "H. S. Etches",
+          "inquiry": "US",
+          "page": 818,
+          "question_num": null,
+          "count_label": "42",
+          "phase": "at sea",
+          "quote": "When we had gone away from the ship we had 42, including the child."
+        },
+        {
+          "witness": "H. J. Pitman",
+          "inquiry": "US",
+          "page": 289,
+          "question_num": null,
+          "count_label": "4 transferred (1 woman, 1 child, 2 men)",
+          "phase": "transfer",
+          "quote": "I transferred a woman and child and two men from my boat into that boat."
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "summary_note": "Lifeboat No. 6 left with an estimated 42 all told, and Peuchen, who joined her while she was lowering, recalled only 23 in her at that time.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "R. Hichens",
+          "inquiry": "UK",
+          "page": 105,
+          "question_num": 1106,
+          "count_label": "42 (all told)",
+          "phase": "launch",
+          "quote": "How many people did you take on board? - Forty-two all told."
+        },
+        {
+          "witness": "R. Hichens",
+          "inquiry": "US",
+          "page": 451,
+          "question_num": null,
+          "count_label": "42 (38 women + seaman + self + 2 male passengers)",
+          "phase": "launch",
+          "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers."
+        },
+        {
+          "witness": "A. G. Peuchen",
+          "inquiry": "US",
+          "page": 336,
+          "question_num": null,
+          "count_label": "23 (before Peuchen entered)",
+          "phase": "launch",
+          "quote": "Twenty-three all together; before I was a passenger."
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "summary_note": "Lifeboat No. 7, among the first away on the starboard side, was put at 28 occupants and later observed by Pitman at 30-40.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "Mrs. H. W. Bishop",
+          "inquiry": "US",
+          "page": 999,
+          "question_num": null,
+          "count_label": "28",
+          "phase": "launch",
+          "quote": "My husband was pushed in with me, and we were lowered away with 28 people in the boat."
+        },
+        {
+          "witness": "H. J. Pitman",
+          "inquiry": "US",
+          "page": 289,
+          "question_num": null,
+          "count_label": "30-40 (observed at sea)",
+          "phase": "at sea",
+          "quote": "I would say there were over 30, between 30 and 40, in there."
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "summary_note": "Lifeboat No. 8, steered by the Countess of Rothes, was estimated at about 35 occupants.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "A. Crawford",
+          "inquiry": "UK",
+          "page": 1020,
+          "question_num": 17844,
+          "count_label": "35 (approx.)",
+          "phase": "launch",
+          "quote": "How many passengers were in it? - I should say about 35."
+        }
+      ]
+    },
+    {
+      "id": "I",
+      "summary_note": "Lifeboat No. 9 carried an estimated 56-60 people, the witnesses' figures differing somewhat.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "A. Haines",
+          "inquiry": "US",
+          "page": 658,
+          "question_num": null,
+          "count_label": "about 60",
+          "phase": "launch",
+          "quote": "I could not say within one or two, but around 60, I had."
+        },
+        {
+          "witness": "W. Wynn",
+          "inquiry": "UK",
+          "page": 715,
+          "question_num": 13330,
+          "count_label": "56 (42 women + 14 men)",
+          "phase": "launch",
+          "quote": "How many people were there in that boat? - Forty-two women, and I think about fourteen men."
+        }
+      ]
+    },
+    {
+      "id": "J",
+      "summary_note": "Lifeboat No. 10 was packed with roughly 60 people, including women and children.",
+      "transfers_to": [],
+      "reported_counts": [
+        {
+          "witness": "F. O. Evans",
+          "inquiry": "US",
+          "page": 676,
+          "question_num": null,
+          "count_label": "about 60",
+          "phase": "launch",
+          "quote": "How many people were put into that boat with you? Mr. EVANS. There were about 60 persons, women and children."
+        },
+        {
+          "witness": "W. Burke",
+          "inquiry": "US",
+          "page": 823,
+          "question_num": null,
+          "count_label": "close to 60 + 4 children",
+          "phase": "launch",
+          "quote": "I should say there would be close to 60 people and about four children."
+        }
+      ]
+    }
+  ]
+}

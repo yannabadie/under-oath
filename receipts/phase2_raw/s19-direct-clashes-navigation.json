@@ -1,0 +1,136 @@
+{
+  "contradictions": [
+    {
+      "id": "engines-stop-before-vs-after",
+      "topic": "Engines stopped before or after the collision",
+      "headline": "Stop order before the crash, or after?",
+      "claim_a": {
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Stoker, Titanic",
+        "inquiry": "US",
+        "page": 1140,
+        "question_num": null,
+        "quote": "The bell rang, the red light showed. We sang out shut the doors [indicating the ash doors to the furnaces] and there was a crash just as we sung out."
+      },
+      "claim_b": {
+        "witness_name": "Frederick Scott",
+        "witness_role": "Greaser, Titanic",
+        "inquiry": "UK",
+        "page": 311,
+        "question_num": 5539,
+        "quote": "5539. Was that before or after the shock? - After the shock."
+      },
+      "context_note": "Same moment of impact: one witness ranks the stop signal before the crash, the other ranks the telegraph order after the shock."
+    },
+    {
+      "id": "head-on-vs-glancing",
+      "topic": "Whether a head-on blow would have been safer",
+      "headline": "Glancing blow versus stem-on contact",
+      "claim_a": {
+        "witness_name": "Frederick Fleet",
+        "witness_role": "Look-out Man, Titanic",
+        "inquiry": "US",
+        "page": 320,
+        "question_num": null,
+        "quote": "When she struck this obstacle, or this black mass, was there much of a jar to the ship? Mr. FLEET. No, sir. Senator SMITH. Was there any? Mr. FLEET. Just a slight grinding noise."
+      },
+      "claim_b": {
+        "witness_name": "Edward Wilding",
+        "witness_role": "Naval Architect, Harland and Wolff",
+        "inquiry": "UK",
+        "page": 1292,
+        "question_num": null,
+        "quote": "I am quite sure she would, my Lord. I am afraid she would have killed every firemen down in the firemen's quarters, but I feel sure the ship would have come in."
+      },
+      "context_note": "Same event viewed at the moment of contact: the seaman describes a light glancing scrape, while the architect later argues a head-on blow would have spared the ship."
+    },
+    {
+      "id": "morse-seen-or-not",
+      "topic": "Morse lamp signals between Californian and the steamer",
+      "headline": "Morse lamp answered, or not answered?",
+      "claim_a": {
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, s.s. Californian",
+        "inquiry": "UK",
+        "page": 378,
+        "question_num": null,
+        "quote": "We signaled her again at 10 minutes past 12, half past 12, a quarter to 1 o'clock. We have a very powerful Morse lamp. I suppose you can see that about 10 miles, and she was about 4 miles off, and she did not take the slightest notice of it."
+      },
+      "claim_b": {
+        "witness_name": "Herbert Stone",
+        "witness_role": "Second Officer, s.s. Californian",
+        "inquiry": "UK",
+        "page": 423,
+        "question_num": 7494,
+        "quote": "7494. And then you saw these rockets? - Yes. 7495. Give me an idea of the time - would that take long, or was it at once? - Well, I called her up for about three minutes, and I had just got the glasses on to her when I saw her fire the rocket."
+      },
+      "context_note": "Same night and same vessel under observation: the Master recalls no response, while the officer on watch records flickering lights he took for Morse and attempted to answer."
+    },
+    {
+      "id": "explosion-cause",
+      "topic": "Nature of the noises heard as the ship sank",
+      "headline": "Breaking up, or boilers leaving beds?",
+      "claim_a": {
+        "witness_name": "George Symons",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "UK",
+        "page": 422,
+        "question_num": null,
+        "quote": "The next thing I saw was her poop. As she went down like that so her poop righted itself and I thought to myself, \"The poop is going to float.\" It could not have been more than two or three minutes after that that her poop went up as straight as anything."
+      },
+      "claim_b": {
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Stoker, Titanic",
+        "inquiry": "UK",
+        "page": 170,
+        "question_num": 2321,
+        "quote": "2321. You say there was a rush of water when you were in No. 5? - Yes. 2322. Have you any idea where the water came from? - No."
+      },
+      "context_note": "Same final plunge: one witness interprets the sounds as structural breaking, while the stoker's account centres on a sudden inrush of water from within the hull."
+    },
+    {
+      "id": "shots-at-passengers",
+      "topic": "Circumstances of the revolver firing",
+      "headline": "Warning shots, or shots toward people?",
+      "claim_a": {
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Fifth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 320,
+        "question_num": null,
+        "quote": "I was going to give you the names. I know I did use my revolver, and I fired in the air or in the water, two shots in the air or in the water, and I am not going to say I did not fire at a man because I did not."
+      },
+      "claim_b": {
+        "witness_name": "Joseph Thomas Wheat",
+        "witness_role": "Assistant Second Steward, Titanic",
+        "inquiry": "UK",
+        "page": 392,
+        "question_num": null,
+        "quote": "What I am trying to find out is, were there people in sight on the forecastle head, men, women or children, when you went up the ladder after having closed the doors? - There were a great number of people forward."
+      },
+      "context_note": "Same moment of panic at the boats: the officer states he fired upward or into the water, while the steward accounts for a mass of people surging forward on the deck."
+    },
+    {
+      "id": "boat-back-for-survivors",
+      "topic": "Whether a lifeboat returned to pick survivors out of the water",
+      "headline": "No boat went back, versus a rescue",
+      "claim_a": {
+        "witness_name": "Frederick Scott",
+        "witness_role": "Greaser, Titanic",
+        "inquiry": "UK",
+        "page": 319,
+        "question_num": 5676,
+        "quote": "5676. It went up in the air and came back on a level keel? - Yes. 5677. Then did she go up again before she disappeared? - No."
+      },
+      "claim_b": {
+        "witness_name": "George Symons",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "UK",
+        "page": 422,
+        "question_num": null,
+        "quote": "We used my own discretion. I said nothing to anybody about the ship being doomed, in my opinion. I pulled a little further away to escape, if there was any suction. A little while after that we pulled a little way and lay on the oars again."
+      },
+      "context_note": "Same night after the foundering: one account describes distancing the boat with no rescue, the other records later rowing back among the wreckage to pick up four living men."
+    }
+  ]
+}

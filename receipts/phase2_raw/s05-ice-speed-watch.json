@@ -1,0 +1,92 @@
+{
+  "contradictions": [
+    {
+      "id": "haze-horizon",
+      "topic": "Haze on the horizon",
+      "headline": "Clear sky versus haze ahead",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": 724,
+        "question_num": 13528,
+        "quote": "Could you see the stars? - Perfectly clear. There was not a cloud in the sky."
+      },
+      "claim_b": {
+        "witness_name": "Reginald Robinson Lee",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "UK",
+        "page": 173,
+        "question_num": 2401,
+        "quote": "What sort of a night was it? - A clear, starry night overhead, but at the time of the accident there was a haze right ahead."
+      },
+      "context_note": "The accounts come from different watches: Lightoller was on the bridge from 6 to 10 p.m., while Lee was in the crow's-nest later, approaching the collision."
+    },
+    {
+      "id": "speed-revolutions",
+      "topic": "Ship speed and revolutions",
+      "headline": "Twenty-two knots versus twenty-one and a half",
+      "claim_a": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 868,
+        "question_num": 15643,
+        "quote": "Can you tell me what speed you assumed as between the 7.30 position and the time you struck? - Twenty-two knots."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": 724,
+        "question_num": 13508,
+        "quote": "I believe they were 75 - and I think that works out at about 21 1/2 knots the ship was steaming."
+      },
+      "context_note": "Both estimates concern the same pre-collision run, but Boxhall's was a working assumption for the distress position, while Lightoller's was a recollection of revolutions."
+    },
+    {
+      "id": "mesaba-warning",
+      "topic": "Mesaba ice warning",
+      "headline": "Mesaba report acknowledged versus not remembered",
+      "claim_a": {
+        "witness_name": "Stanley Howard Adams",
+        "witness_role": "Wireless operator, Mesaba",
+        "inquiry": "UK",
+        "page": 1377,
+        "question_num": 22030,
+        "quote": "Do you recollect transmitting it to the 'Titanic'? - I do."
+      },
+      "claim_b": {
+        "witness_name": "Harold Bride",
+        "witness_role": "Assistant wireless operator, Titanic",
+        "inquiry": "UK",
+        "page": 945,
+        "question_num": 16764,
+        "quote": "there was no ice message received, except the 'Californian's'? - As far as I am concerned, that was the only one."
+      },
+      "context_note": "Adams speaks to transmission and acknowledgment from the Mesaba operator, while Bride recalls only the Californian ice message reaching the Titanic's wireless room."
+    },
+    {
+      "id": "caronia-warning",
+      "topic": "Caronia ice warning handling",
+      "headline": "Caronia ice plotted but not recalled by Ismay",
+      "claim_a": {
+        "witness_name": "Joseph Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line",
+        "inquiry": "UK",
+        "page": 1090,
+        "question_num": 18908,
+        "quote": "Were any other messages except the message from the 'Baltic' handed to you? - No."
+      },
+      "claim_b": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 955,
+        "question_num": 16913,
+        "quote": "Yes, and it is the position of the 'Caronia's' ice. I copied it off the notice board to save taking the telegram itself down."
+      },
+      "context_note": "These are different forms of receipt: Ismay recalls no other message personally handed to him, while Boxhall recalls copying the Caronia position from the chart-room notice board."
+    }
+  ]
+}

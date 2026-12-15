@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "alarm-bell",
+      "topic": "Alarm bells and notification of passengers",
+      "headline": "Was any alarm bell sounded after the impact?",
+      "claim_a": {
+        "witness_name": "Arthur G. Peuchen",
+        "witness_role": "Major, Canadian militia; first-class passenger",
+        "inquiry": "US",
+        "page": 343,
+        "question_num": null,
+        "quote": "Senator SMITH. Do you know of your own knowledge whether any alarm was sounded to arouse the passengers from their rooms after the impact? Maj. PEUCHEN. There was no alarm sounded whatever."
+      },
+      "claim_b": {
+        "witness_name": "W. H. Taylor",
+        "witness_role": "Fireman",
+        "inquiry": "US",
+        "page": 550,
+        "question_num": null,
+        "quote": "I was asleep, sir, when the accident occurred. The alarm bell for accidents rang outside of our door."
+      },
+      "context_note": "Both describe the minutes immediately after the impact, but from different parts of the ship: the passenger accommodation above and the firemen's forecastle below, where a separate accident bell operated."
+    },
+    {
+      "id": "steerage-gates",
+      "topic": "Third-class access to the boat deck",
+      "headline": "Was the steerage kept back or freely admitted?",
+      "claim_a": {
+        "witness_name": "Daniel Buckley",
+        "witness_role": "Third-class (steerage) passenger",
+        "inquiry": "US",
+        "page": 1021,
+        "question_num": null,
+        "quote": "Were you permitted to go on up to the top deck without any interference? Mr. BUCKLEY. Yes, sir. They tried to keep us down at first on our steerage deck."
+      },
+      "claim_b": {
+        "witness_name": "John Edward Hart",
+        "witness_role": "Third-class steward",
+        "inquiry": "UK",
+        "page": 546,
+        "question_num": 10230,
+        "quote": "Did you see anyone keeping the third class passengers back, so as to prevent them getting to the boat deck? - No, my Lord."
+      },
+      "context_note": "Both concern the night of the sinking, but Buckley speaks as a steerage passenger at the forward steerage deck, while Hart worked the after third-class sections and describes his own route with passengers up to the boat deck."
+    },
+    {
+      "id": "locked-gates",
+      "topic": "Watertight gates and doors on the route to the boats",
+      "headline": "Were the gates to the boat deck locked?",
+      "claim_a": {
+        "witness_name": "John Poingdestre",
+        "witness_role": "Able seaman",
+        "inquiry": "UK",
+        "page": 210,
+        "question_num": 3216,
+        "quote": "The doors were locked at the time; the second cabin doors, where they had entrance to go on to the boat deck, were locked."
+      },
+      "claim_b": {
+        "witness_name": "John Edward Hart",
+        "witness_role": "Third-class steward",
+        "inquiry": "UK",
+        "page": 543,
+        "question_num": 10154,
+        "quote": "Do I understand you to say that those gates are not locked at any time and the barrier is not fastened? - Not to my knowledge."
+      },
+      "context_note": "The accounts concern different barriers: Poingdestre the second-cabin doors giving onto the boat deck, Hart the hinged gates between third and second class further aft."
+    },
+    {
+      "id": "boat-list-posting",
+      "topic": "Boat station lists",
+      "headline": "When was the boat station list posted?",
+      "claim_a": {
+        "witness_name": "Alfred Shiers",
+        "witness_role": "Fireman",
+        "inquiry": "UK",
+        "page": 268,
+        "question_num": 4505,
+        "quote": "After you left Southampton did you see any boat’s crew list? - Yes, the Sunday afternoon."
+      },
+      "claim_b": {
+        "witness_name": "Harold Arthur Sanderson",
+        "witness_role": "Director and manager, White Star Line",
+        "inquiry": "UK",
+        "page": 1135,
+        "question_num": 19224,
+        "quote": "The Company’s requirements are that boat drill - a boat muster that is - shall be held once each passage."
+      },
+      "context_note": "One witness describes the actual posting of the list on board during the voyage, while the other states the company's standing requirement for a muster each passage."
+    },
+    {
+      "id": "sunday-muster",
+      "topic": "Boat drills and musters",
+      "headline": "Was the announced Sunday muster actually held?",
+      "claim_a": {
+        "witness_name": "George Frederick Crowe",
+        "witness_role": "Steward",
+        "inquiry": "US",
+        "page": 617,
+        "question_num": null,
+        "quote": "Senator BOURNE. Did they hold drill that day? Mr. CROWE. No, sir."
+      },
+      "claim_b": {
+        "witness_name": "Harold Arthur Sanderson",
+        "witness_role": "Director and manager, White Star Line",
+        "inquiry": "UK",
+        "page": 1135,
+        "question_num": 19224,
+        "quote": "The Company’s requirements are that boat drill - a boat muster that is - shall be held once each passage."
+      },
+      "context_note": "Crowe had just described seeing a station bill announcing a muster and fire drill for Sunday at 11.30, and says it did not take place; Sanderson states the company requirement rather than the specific event."
+    }
+  ]
+}

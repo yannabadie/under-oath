@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "breakup-lightoller-bright",
+      "topic": "hull break-up",
+      "headline": "Hull intact versus broken in two",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer",
+        "inquiry": "US",
+        "page": 69,
+        "question_num": null,
+        "quote": "Senator SMITH. Was the vessel broken in two in any manner, or intact? Mr. LIGHTOLLER. Absolutely intact."
+      },
+      "claim_b": {
+        "witness_name": "Arthur John Bright",
+        "witness_role": "Quartermaster",
+        "inquiry": "US",
+        "page": 839,
+        "question_num": null,
+        "quote": "She broke in two. All at once she seemed to go up on end, you know, and come down about half way"
+      },
+      "context_note": "Both accounts address the final plunge, but Lightoller was on the boat deck while Bright observed from a lifeboat."
+    },
+    {
+      "id": "breakup-lightoller-uk-osman",
+      "topic": "hull break-up",
+      "headline": "Lightoller denies any break-up",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer",
+        "inquiry": "UK",
+        "page": 761,
+        "question_num": 14075,
+        "quote": "It is utterly untrue. The ship did not and could not have broken in two."
+      },
+      "claim_b": {
+        "witness_name": "Frank Osman",
+        "witness_role": "Able Seaman",
+        "inquiry": "US",
+        "page": 541,
+        "question_num": null,
+        "quote": "After she got to a certain angle she exploded, broke in halves"
+      },
+      "context_note": "Lightoller spoke from the boat deck, while Osman described what he saw from lifeboat No. 2 as the vessel sank."
+    },
+    {
+      "id": "breakup-pitman-buley",
+      "topic": "hull break-up",
+      "headline": "Pitman denies parting; Buley saw it",
+      "claim_a": {
+        "witness_name": "Herbert John Pitman",
+        "witness_role": "Third Officer",
+        "inquiry": "US",
+        "page": 280,
+        "question_num": null,
+        "quote": "Senator SMITH. Did she seem to be broken in two. Mr. PITMAN. Oh, no."
+      },
+      "claim_b": {
+        "witness_name": "Edward John Buley",
+        "witness_role": "Able Seaman",
+        "inquiry": "US",
+        "page": 609,
+        "question_num": null,
+        "quote": "Senator FLETCHER. What do you mean by saying she snapped in two? Mr. BULEY. She parted in two."
+      },
+      "context_note": "Pitman was in lifeboat No. 5, whereas Buley escaped in No. 10 and described the hull parting."
+    },
+    {
+      "id": "breakup-peuchen-crowe",
+      "topic": "hull break-up",
+      "headline": "Intact last sight versus afterpart righting",
+      "claim_a": {
+        "witness_name": "Arthur G. Peuchen",
+        "witness_role": "Major, passenger",
+        "inquiry": "US",
+        "page": 339,
+        "question_num": null,
+        "quote": "Senator SMITH. From what you saw, do you think the boat was intact, or had it broken in two? Maj. PEUCHEN. It was intact at that time."
+      },
+      "claim_b": {
+        "witness_name": "George Frederick Crowe",
+        "witness_role": "Steward",
+        "inquiry": "US",
+        "page": 620,
+        "question_num": null,
+        "quote": "She broke, and the after part floated back."
+      },
+      "context_note": "Peuchen watched from lifeboat No. 6, while Crowe was in No. 15 and described the afterpart floating back."
+    },
+    {
+      "id": "breakup-poingdestre-evans",
+      "topic": "break location",
+      "headline": "Break at foremost versus third funnel",
+      "claim_a": {
+        "witness_name": "John Poingdestre",
+        "witness_role": "Able Seaman",
+        "inquiry": "UK",
+        "page": 205,
+        "question_num": 3108,
+        "quote": "Well, I thought when I looked that the ship broke at the foremost funnel."
+      },
+      "claim_b": {
+        "witness_name": "Frank Oliver Evans",
+        "witness_role": "Able Seaman",
+        "inquiry": "US",
+        "page": 753,
+        "question_num": null,
+        "quote": "She parted between the third and fourth funnels."
+      },
+      "context_note": "Both men observed from lifeboats, but they placed the apparent break at different points along the hull."
+    }
+  ]
+}

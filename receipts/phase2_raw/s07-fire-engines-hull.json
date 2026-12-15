@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "bunker-fire-bulkhead",
+      "topic": "Coal bunker fire and bulkhead damage",
+      "headline": "Bunker fire damage to bulkhead",
+      "claim_a": {
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Fireman, Titanic",
+        "inquiry": "UK",
+        "page": 169,
+        "question_num": 2307,
+        "quote": "Do you mean to say the firing of the coal would dinge the bulkhead? - Yes."
+      },
+      "claim_b": {
+        "witness_name": "Edward Wilding",
+        "witness_role": "Naval Architect, Harland & Wolff",
+        "inquiry": "UK",
+        "page": 1242,
+        "question_num": 20410,
+        "quote": "In your judgment would that injure the bulkhead as a watertight arrangement? - Not materially."
+      },
+      "context_note": "Barrett described the bunker fire's effect during the voyage, while Wilding assessed the bulkhead after the casualty from the construction records."
+    },
+    {
+      "id": "engine-orders-boxhall-olliver",
+      "topic": "Engine orders immediately after impact",
+      "headline": "Full astern versus half ahead",
+      "claim_a": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 849,
+        "question_num": 15350,
+        "quote": "Did you notice what the telegraphs indicated with regard to the engines? - “Full speed astern,” both."
+      },
+      "claim_b": {
+        "witness_name": "Alfred Olliver",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": 531,
+        "question_num": null,
+        "quote": "Not whilst I was on the bridge; but whilst on the bridge she went ahead, after she struck; she went half speed ahead."
+      },
+      "context_note": "These accounts concern successive engine orders immediately after the impact rather than a single identical telegraph indication."
+    },
+    {
+      "id": "telegraph-sequence",
+      "topic": "Telegraph order before or after impact",
+      "headline": "Red stop light and crash sequence",
+      "claim_a": {
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Stoker, Titanic",
+        "inquiry": "UK",
+        "page": 140,
+        "question_num": 1866,
+        "quote": "What was the next thing that happened? - The crash came before we had them all shut."
+      },
+      "claim_b": {
+        "witness_name": "Frederick Scott",
+        "witness_role": "Greaser, Titanic",
+        "inquiry": "UK",
+        "page": 326,
+        "question_num": 5821,
+        "quote": "When the shock came they rang down, “Stop the engines.”"
+      },
+      "context_note": "Both speak to the order sequence at the moment of impact from different working positions in the engine spaces."
+    },
+    {
+      "id": "two-compartment-design",
+      "topic": "Watertight subdivision and floatability",
+      "headline": "Two-compartment design versus actual loss",
+      "claim_a": {
+        "witness_name": "Joseph Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line",
+        "inquiry": "US",
+        "page": 15,
+        "question_num": null,
+        "quote": "The ship was especially constructed to float with two compartments full of water."
+      },
+      "claim_b": {
+        "witness_name": "Edward Wilding",
+        "witness_role": "Naval Architect, Harland & Wolff",
+        "inquiry": "UK",
+        "page": 1237,
+        "question_num": 20355,
+        "quote": "If No. 6 was flooded, the life of this ship, having regard to her construction, had gone? - Absolutely, my Lord"
+      },
+      "context_note": "Ismay states the design principle, while Wilding's calculation addresses the actual extent of flooding in the casualty."
+    },
+    {
+      "id": "boiler-explosion",
+      "topic": "Cause of final explosions",
+      "headline": "Boiler explosion or bulkhead collapse",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 91,
+        "question_num": null,
+        "quote": "Certainly, I think it was the boilers exploded. There was a terrific blast of air and water, and I was blown out clear."
+      },
+      "claim_b": {
+        "witness_name": "Herbert John Pitman",
+        "witness_role": "Third Officer, Titanic",
+        "inquiry": "US",
+        "page": 281,
+        "question_num": null,
+        "quote": "I do not see why the boilers should burst because there was no steam there."
+      },
+      "context_note": "Both describe the final foundering, from the water near the ship and from a lifeboat respectively."
+    }
+  ]
+}

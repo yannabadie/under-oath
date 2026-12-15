@@ -1,0 +1,92 @@
+{
+  "contradictions": [
+    {
+      "id": "boat-c-39-vs-71",
+      "topic": "Collapsible C occupant count",
+      "headline": "Collapsible C counted as 39 versus 71",
+      "claim_a": {
+        "witness_name": "George Thomas Rowe",
+        "witness_role": "Quartermaster, SS Titanic",
+        "inquiry": "US",
+        "page": 520,
+        "question_num": null,
+        "quote": "In the meantime I found that one of the two gentlemen was Mr. Ismay. I don't know who the other was. Thirty-nine in the boat, all told."
+      },
+      "claim_b": {
+        "witness_name": "Albert Victor Pearcey",
+        "witness_role": "Third-class pantryman, SS Titanic",
+        "inquiry": "UK",
+        "page": 555,
+        "question_num": 10417,
+        "quote": "Sixty-six passengers and five of the crew - seventyone."
+      },
+      "context_note": "Both accounts concern collapsible C after it was loaded, but Rowe counts 39 all told while Pearcey counts 66 passengers plus 5 crew, or 71 total."
+    },
+    {
+      "id": "boat-c-ismay-boarding",
+      "topic": "J. Bruce Ismay boarding Collapsible C",
+      "headline": "Ismay's entry into Collapsible C placed differently",
+      "claim_a": {
+        "witness_name": "J. Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line",
+        "inquiry": "UK",
+        "page": 1060,
+        "question_num": 18559,
+        "quote": "I got into the boat as she was being lowered away."
+      },
+      "claim_b": {
+        "witness_name": "Edward Brown",
+        "witness_role": "First-class steward, SS Titanic",
+        "inquiry": "UK",
+        "page": 559,
+        "question_num": 10520,
+        "quote": "Yes, he was calling out for the women and children first. He helped to get them into that boat, and he went into it himself to receive the women and children."
+      },
+      "context_note": "Brown places Ismay inside the boat during loading, whereas Ismay says he entered only as the boat was being lowered."
+    },
+    {
+      "id": "boat-b-28-vs-20",
+      "topic": "Collapsible B occupant count",
+      "headline": "Overturned Collapsible B counted as 28-30 versus 20-25",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, SS Titanic",
+        "inquiry": "UK",
+        "page": 764,
+        "question_num": 14119,
+        "quote": "I have been given to understand since from the men who saw it and the men on the raft, that there were 28 or 30 on there."
+      },
+      "claim_b": {
+        "witness_name": "Charles Joughin",
+        "witness_role": "Chief Baker, SS Titanic",
+        "inquiry": "UK",
+        "page": 341,
+        "question_num": 6085,
+        "quote": "with an officer and I should say about twenty or twenty-five men standing on the top of it."
+      },
+      "context_note": "Both are describing the overturned collapsible B at daybreak before survivors were transferred to a lifeboat."
+    },
+    {
+      "id": "boat-a-20-vs-10",
+      "topic": "Collapsible A occupant count",
+      "headline": "Swamped Collapsible A counted as 20 men versus 10-12",
+      "claim_a": {
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Fifth Officer, SS Titanic",
+        "inquiry": "US",
+        "page": 411,
+        "question_num": null,
+        "quote": "about 20 men and 1 lady out of this sinking collapsible"
+      },
+      "claim_b": {
+        "witness_name": "Frank Oliver Evans",
+        "witness_role": "Able Seaman, SS Titanic",
+        "inquiry": "US",
+        "page": 680,
+        "question_num": null,
+        "quote": "There was one woman in it, and I should say there were about 10 or a dozen men, and 3 dead bodies were lying across the thwarts in the stern sheets."
+      },
+      "context_note": "Both accounts concern the swamped collapsible A encountered by Lowe's lifeboat, with both noting three bodies left aboard."
+    }
+  ]
+}

@@ -1,0 +1,4095 @@
+{
+  "meta": {
+    "project": "Under Oath",
+    "mode": "recorded_verified",
+    "corpus_tokens_measured": 2065921,
+    "pages_count": 2917,
+    "witnesses_count": 124,
+    "cold_latency_s": 294.45,
+    "warm_latency_s": 206.36,
+    "warm_cost_usd": 0.0305,
+    "cache_hit_pct": 99.97,
+    "verified_contradictions_count": 22,
+    "outside_128k_count": 18
+  },
+  "witnesses": [
+    {
+      "id": "us-ismay",
+      "name": "J. Bruce Ismay",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 2,
+      "page_end": 926,
+      "token_start": 806,
+      "token_end": 603201
+    },
+    {
+      "id": "us-lee",
+      "name": "John W. Lee",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 926,
+      "page_end": 1107,
+      "token_start": 603201,
+      "token_end": 736484
+    },
+    {
+      "id": "us-ryerson",
+      "name": "Emily Borie Ryerson",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1107,
+      "page_end": 1109,
+      "token_start": 736484,
+      "token_end": 738885
+    },
+    {
+      "id": "us-minahan",
+      "name": "Daisy Minahan",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1109,
+      "page_end": 1127,
+      "token_start": 738885,
+      "token_end": 753528
+    },
+    {
+      "id": "us-haddock",
+      "name": "HERBERT JAMES HADDOCK",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1127,
+      "page_end": 1132,
+      "token_start": 753528,
+      "token_end": 757500
+    },
+    {
+      "id": "us-moore",
+      "name": "E. J. MOORE",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1132,
+      "page_end": 1144,
+      "token_start": 757500,
+      "token_end": 766816
+    },
+    {
+      "id": "us-crosby",
+      "name": "CATHERINE E. CROSBY",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1144,
+      "page_end": 1151,
+      "token_start": 766816,
+      "token_end": 775159
+    },
+    {
+      "id": "us-widener",
+      "name": "George D. Widener",
+      "role": "Sworn Witness",
+      "inquiry": "US",
+      "page_start": 1151,
+      "page_end": 1152,
+      "token_start": 775159,
+      "token_end": 776338
+    },
+    {
+      "id": "uk-jewell",
+      "name": "Archie Jewell",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 42,
+      "page_end": 57,
+      "token_start": 804811,
+      "token_end": 815250
+    },
+    {
+      "id": "uk-scarrott",
+      "name": "Joseph Scarrott",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 57,
+      "page_end": 82,
+      "token_start": 815250,
+      "token_end": 832405
+    },
+    {
+      "id": "uk-beauchamp",
+      "name": "George William Beauchamp",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 82,
+      "page_end": 95,
+      "token_start": 832405,
+      "token_end": 841215
+    },
+    {
+      "id": "uk-hichens",
+      "name": "Robert Hichens",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 95,
+      "page_end": 120,
+      "token_start": 841215,
+      "token_end": 858209
+    },
+    {
+      "id": "uk-lucas",
+      "name": "William Lucas",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 120,
+      "page_end": 139,
+      "token_start": 858209,
+      "token_end": 871260
+    },
+    {
+      "id": "uk-barrett",
+      "name": "Frederick Barrett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 139,
+      "page_end": 158,
+      "token_start": 871260,
+      "token_end": 884717
+    },
+    {
+      "id": "uk-barrett-2",
+      "name": "Frederick Barrett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 158,
+      "page_end": 172,
+      "token_start": 884717,
+      "token_end": 894177
+    },
+    {
+      "id": "uk-lee",
+      "name": "Reginald Robinson Lee",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 172,
+      "page_end": 193,
+      "token_start": 894177,
+      "token_end": 909018
+    },
+    {
+      "id": "uk-poingdestre",
+      "name": "John Poingdestre",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 193,
+      "page_end": 215,
+      "token_start": 909018,
+      "token_end": 924052
+    },
+    {
+      "id": "uk-johnson",
+      "name": "James Johnson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 215,
+      "page_end": 224,
+      "token_start": 924052,
+      "token_end": 930204
+    },
+    {
+      "id": "uk-johnson-2",
+      "name": "James Johnson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 224,
+      "page_end": 235,
+      "token_start": 930204,
+      "token_end": 937621
+    },
+    {
+      "id": "uk-dillon",
+      "name": "Thomas Patrick Dillon",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 235,
+      "page_end": 246,
+      "token_start": 937621,
+      "token_end": 945201
+    },
+    {
+      "id": "uk-ranger",
+      "name": "Thomas Ranger",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 246,
+      "page_end": 255,
+      "token_start": 945201,
+      "token_end": 951183
+    },
+    {
+      "id": "uk-cavell",
+      "name": "George Cavell",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 255,
+      "page_end": 268,
+      "token_start": 951183,
+      "token_end": 959041
+    },
+    {
+      "id": "uk-shiers",
+      "name": "Alfred Shiers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 268,
+      "page_end": 279,
+      "token_start": 959041,
+      "token_end": 966481
+    },
+    {
+      "id": "uk-hendrickson",
+      "name": "Charles Hendrickson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 279,
+      "page_end": 301,
+      "token_start": 966481,
+      "token_end": 981056
+    },
+    {
+      "id": "uk-morris",
+      "name": "Frank Herbert Morris",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 301,
+      "page_end": 311,
+      "token_start": 981056,
+      "token_end": 987419
+    },
+    {
+      "id": "uk-scott",
+      "name": "Frederick Scott",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 311,
+      "page_end": 333,
+      "token_start": 987419,
+      "token_end": 1003333
+    },
+    {
+      "id": "uk-joughin",
+      "name": "Charles Joughin",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 333,
+      "page_end": 356,
+      "token_start": 1003333,
+      "token_end": 1019429
+    },
+    {
+      "id": "uk-rule",
+      "name": "Samuel James Rule",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 356,
+      "page_end": 374,
+      "token_start": 1019429,
+      "token_end": 1031018
+    },
+    {
+      "id": "uk-lord",
+      "name": "Stanley Lord",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 374,
+      "page_end": 410,
+      "token_start": 1031018,
+      "token_end": 1057070
+    },
+    {
+      "id": "uk-gibson",
+      "name": "James Gibson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 410,
+      "page_end": 425,
+      "token_start": 1057070,
+      "token_end": 1067136
+    },
+    {
+      "id": "uk-stone",
+      "name": "Herbert Stone",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 425,
+      "page_end": 442,
+      "token_start": 1067136,
+      "token_end": 1078788
+    },
+    {
+      "id": "uk-groves",
+      "name": "Charles Victor Groves",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 442,
+      "page_end": 464,
+      "token_start": 1078788,
+      "token_end": 1093792
+    },
+    {
+      "id": "uk-stewart",
+      "name": "George Fredrick Stewart",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 464,
+      "page_end": 480,
+      "token_start": 1093792,
+      "token_end": 1105236
+    },
+    {
+      "id": "uk-groves-2",
+      "name": "Charles Victor Groves",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 480,
+      "page_end": 481,
+      "token_start": 1105236,
+      "token_end": 1105601
+    },
+    {
+      "id": "uk-evans",
+      "name": "Cyril F. Evans",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 481,
+      "page_end": 504,
+      "token_start": 1105601,
+      "token_end": 1122096
+    },
+    {
+      "id": "uk-durrant",
+      "name": "John Durrant",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 504,
+      "page_end": 515,
+      "token_start": 1122096,
+      "token_end": 1129296
+    },
+    {
+      "id": "uk-durrant-2",
+      "name": "John Durrant",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 515,
+      "page_end": 516,
+      "token_start": 1129296,
+      "token_end": 1130074
+    },
+    {
+      "id": "uk-rule-2",
+      "name": "Samuel Rule",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 516,
+      "page_end": 528,
+      "token_start": 1130074,
+      "token_end": 1137828
+    },
+    {
+      "id": "uk-hart",
+      "name": "John Edward Hart",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 528,
+      "page_end": 552,
+      "token_start": 1137828,
+      "token_end": 1154431
+    },
+    {
+      "id": "uk-pearcey",
+      "name": "Albert Victor Pearcey",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 552,
+      "page_end": 558,
+      "token_start": 1154431,
+      "token_end": 1158642
+    },
+    {
+      "id": "uk-brown",
+      "name": "Edward Brown",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 558,
+      "page_end": 566,
+      "token_start": 1158642,
+      "token_end": 1164348
+    },
+    {
+      "id": "uk-mackay",
+      "name": "Charles Donald Mackay",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 566,
+      "page_end": 574,
+      "token_start": 1164348,
+      "token_end": 1169638
+    },
+    {
+      "id": "uk-wheat",
+      "name": "Joseph Thomas Wheat",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 574,
+      "page_end": 592,
+      "token_start": 1169638,
+      "token_end": 1182261
+    },
+    {
+      "id": "uk-hendrickson-2",
+      "name": "Charles Hendrickson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 592,
+      "page_end": 603,
+      "token_start": 1182261,
+      "token_end": 1189594
+    },
+    {
+      "id": "uk-symons",
+      "name": "George Symons",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 603,
+      "page_end": 642,
+      "token_start": 1189594,
+      "token_end": 1218176
+    },
+    {
+      "id": "uk-taylor",
+      "name": "James Taylor",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 642,
+      "page_end": 655,
+      "token_start": 1218176,
+      "token_end": 1226366
+    },
+    {
+      "id": "uk-barr",
+      "name": "James Clayton Barr",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 655,
+      "page_end": 656,
+      "token_start": 1226366,
+      "token_end": 1227063
+    },
+    {
+      "id": "uk-horswill",
+      "name": "Albert Edward James Horswill",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 656,
+      "page_end": 661,
+      "token_start": 1227063,
+      "token_end": 1230762
+    },
+    {
+      "id": "uk-duff-gordon",
+      "name": "Sir Cosmo Duff-Gordon",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 661,
+      "page_end": 690,
+      "token_start": 1230762,
+      "token_end": 1251472
+    },
+    {
+      "id": "uk-duff-gordon-2",
+      "name": "Lady Duff-Gordon",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 690,
+      "page_end": 697,
+      "token_start": 1251472,
+      "token_end": 1255630
+    },
+    {
+      "id": "uk-collins",
+      "name": "Samuel Collins",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 697,
+      "page_end": 701,
+      "token_start": 1255630,
+      "token_end": 1258627
+    },
+    {
+      "id": "uk-sheath",
+      "name": "Frederick Sheath",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 701,
+      "page_end": 702,
+      "token_start": 1258627,
+      "token_end": 1259572
+    },
+    {
+      "id": "uk-pusey",
+      "name": "Robert William Pusey",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 702,
+      "page_end": 706,
+      "token_start": 1259572,
+      "token_end": 1261872
+    },
+    {
+      "id": "uk-leather",
+      "name": "Mrs. Elizabeth Leather",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 706,
+      "page_end": 707,
+      "token_start": 1261872,
+      "token_end": 1262654
+    },
+    {
+      "id": "uk-wheat-2",
+      "name": "Joseph Thomas Wheat",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 707,
+      "page_end": 712,
+      "token_start": 1262654,
+      "token_end": 1265572
+    },
+    {
+      "id": "uk-robinson",
+      "name": "Mrs. Annie Robinson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 712,
+      "page_end": 714,
+      "token_start": 1265572,
+      "token_end": 1267158
+    },
+    {
+      "id": "uk-wynn",
+      "name": "Walter Wynn",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 714,
+      "page_end": 719,
+      "token_start": 1267158,
+      "token_end": 1270175
+    },
+    {
+      "id": "uk-lightoller",
+      "name": "Charles Herbert Lightoller",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 719,
+      "page_end": 744,
+      "token_start": 1270175,
+      "token_end": 1288818
+    },
+    {
+      "id": "uk-witness",
+      "name": "Charles Herbert Lightoller -",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 744,
+      "page_end": 826,
+      "token_start": 1288818,
+      "token_end": 1351525
+    },
+    {
+      "id": "uk-pitman",
+      "name": "Herbert John Pitman",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 826,
+      "page_end": 847,
+      "token_start": 1351525,
+      "token_end": 1366644
+    },
+    {
+      "id": "uk-boxhall",
+      "name": "Joseph Groves Boxhall",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 847,
+      "page_end": 877,
+      "token_start": 1366644,
+      "token_end": 1389024
+    },
+    {
+      "id": "uk-lowe",
+      "name": "Harold Godfrey Lowe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 877,
+      "page_end": 890,
+      "token_start": 1389024,
+      "token_end": 1398007
+    },
+    {
+      "id": "uk-turnbull",
+      "name": "George Elliott Turnbull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 890,
+      "page_end": 897,
+      "token_start": 1398007,
+      "token_end": 1402367
+    },
+    {
+      "id": "uk-turnbull-2",
+      "name": "George Elliott Turnbull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 897,
+      "page_end": 917,
+      "token_start": 1402367,
+      "token_end": 1417837
+    },
+    {
+      "id": "uk-bride",
+      "name": "Harold Bride",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 917,
+      "page_end": 918,
+      "token_start": 1417837,
+      "token_end": 1417936
+    },
+    {
+      "id": "uk-turnbull-3",
+      "name": "George Elliott Turnbull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 918,
+      "page_end": 920,
+      "token_start": 1417936,
+      "token_end": 1419606
+    },
+    {
+      "id": "uk-bride-2",
+      "name": "Harold Bride",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 920,
+      "page_end": 947,
+      "token_start": 1419606,
+      "token_end": 1438585
+    },
+    {
+      "id": "uk-lightoller-2",
+      "name": "Charles Herbert Lightoller",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 947,
+      "page_end": 954,
+      "token_start": 1438585,
+      "token_end": 1444578
+    },
+    {
+      "id": "uk-boxall",
+      "name": "Joseph Grove Boxall",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 954,
+      "page_end": 961,
+      "token_start": 1444578,
+      "token_end": 1449603
+    },
+    {
+      "id": "uk-pitman-2",
+      "name": "Herbert John Pitman",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 961,
+      "page_end": 964,
+      "token_start": 1449603,
+      "token_end": 1451290
+    },
+    {
+      "id": "uk-lowe-2",
+      "name": "Harold Godfrey Lowe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 964,
+      "page_end": 966,
+      "token_start": 1451290,
+      "token_end": 1452558
+    },
+    {
+      "id": "uk-cottam",
+      "name": "Harold Thomas Cottam",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 966,
+      "page_end": 980,
+      "token_start": 1452558,
+      "token_end": 1463105
+    },
+    {
+      "id": "uk-fleet",
+      "name": "Frederick Fleet",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 980,
+      "page_end": 997,
+      "token_start": 1463105,
+      "token_end": 1474397
+    },
+    {
+      "id": "uk-hogg",
+      "name": "George Alfred Hogg",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 997,
+      "page_end": 1001,
+      "token_start": 1474397,
+      "token_end": 1477393
+    },
+    {
+      "id": "uk-rowe",
+      "name": "George Thomas Rowe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1001,
+      "page_end": 1010,
+      "token_start": 1477393,
+      "token_end": 1484072
+    },
+    {
+      "id": "uk-hemming",
+      "name": "Samuel Hemming",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1010,
+      "page_end": 1014,
+      "token_start": 1484072,
+      "token_end": 1486435
+    },
+    {
+      "id": "uk-seward",
+      "name": "Wilfrid Seward",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1014,
+      "page_end": 1017,
+      "token_start": 1486435,
+      "token_end": 1488497
+    },
+    {
+      "id": "uk-crawford",
+      "name": "Alfred Crawford",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1017,
+      "page_end": 1032,
+      "token_start": 1488497,
+      "token_end": 1498082
+    },
+    {
+      "id": "uk-buley",
+      "name": "Edward John Buley",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1032,
+      "page_end": 1033,
+      "token_start": 1498082,
+      "token_end": 1498930
+    },
+    {
+      "id": "uk-archer",
+      "name": "Ernest Archer",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1033,
+      "page_end": 1034,
+      "token_start": 1498930,
+      "token_end": 1499409
+    },
+    {
+      "id": "uk-gill",
+      "name": "Ernest Gill",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1034,
+      "page_end": 1039,
+      "token_start": 1499409,
+      "token_end": 1503307
+    },
+    {
+      "id": "uk-ismay",
+      "name": "Joseph Bruce Ismay",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1039,
+      "page_end": 1090,
+      "token_start": 1503307,
+      "token_end": 1540932
+    },
+    {
+      "id": "uk-ismay-2",
+      "name": "Joseph Bruce Ismay",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1090,
+      "page_end": 1116,
+      "token_start": 1540932,
+      "token_end": 1561177
+    },
+    {
+      "id": "uk-sanderson",
+      "name": "Harold Arthur Sanderson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1116,
+      "page_end": 1151,
+      "token_start": 1561177,
+      "token_end": 1589155
+    },
+    {
+      "id": "uk-sanderson-2",
+      "name": "Harold Arthur Sanderson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1151,
+      "page_end": 1193,
+      "token_start": 1589155,
+      "token_end": 1620991
+    },
+    {
+      "id": "uk-wilding",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1193,
+      "page_end": 1214,
+      "token_start": 1620991,
+      "token_end": 1637283
+    },
+    {
+      "id": "uk-mauge",
+      "name": "Paul Mauge",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1214,
+      "page_end": 1221,
+      "token_start": 1637283,
+      "token_end": 1641902
+    },
+    {
+      "id": "uk-wilding-2",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1221,
+      "page_end": 1275,
+      "token_start": 1641902,
+      "token_end": 1684596
+    },
+    {
+      "id": "uk-wilding-3",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1275,
+      "page_end": 1298,
+      "token_start": 1684596,
+      "token_end": 1702046
+    },
+    {
+      "id": "uk-peskett",
+      "name": "Leonard Peskett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1298,
+      "page_end": 1338,
+      "token_start": 1702046,
+      "token_end": 1731366
+    },
+    {
+      "id": "uk-bartlett",
+      "name": "Charles Alfred Bartlett",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1338,
+      "page_end": 1358,
+      "token_start": 1731366,
+      "token_end": 1745147
+    },
+    {
+      "id": "uk-hayes",
+      "name": "Bertram Fox Hayes",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1358,
+      "page_end": 1363,
+      "token_start": 1745147,
+      "token_end": 1749219
+    },
+    {
+      "id": "uk-passow",
+      "name": "Captain Frederick Passow",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1363,
+      "page_end": 1366,
+      "token_start": 1749219,
+      "token_end": 1751359
+    },
+    {
+      "id": "uk-miller",
+      "name": "Captain Francis Spurstow Miller",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1366,
+      "page_end": 1372,
+      "token_start": 1751359,
+      "token_end": 1755788
+    },
+    {
+      "id": "uk-steel",
+      "name": "Captain Benjamin Steel",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1372,
+      "page_end": 1376,
+      "token_start": 1755788,
+      "token_end": 1758790
+    },
+    {
+      "id": "uk-adams",
+      "name": "Stanley Howard Adams",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1376,
+      "page_end": 1383,
+      "token_start": 1758790,
+      "token_end": 1763336
+    },
+    {
+      "id": "uk-howell",
+      "name": "Sir Walter J. Howell",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1383,
+      "page_end": 1498,
+      "token_start": 1763336,
+      "token_end": 1851894
+    },
+    {
+      "id": "uk-chalmers",
+      "name": "Sir Alfred Chalmers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1498,
+      "page_end": 1522,
+      "token_start": 1851894,
+      "token_end": 1870378
+    },
+    {
+      "id": "uk-young",
+      "name": "Alfred Young",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1522,
+      "page_end": 1548,
+      "token_start": 1870378,
+      "token_end": 1890862
+    },
+    {
+      "id": "uk-young-2",
+      "name": "Alfred Young",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1548,
+      "page_end": 1579,
+      "token_start": 1890862,
+      "token_end": 1915492
+    },
+    {
+      "id": "uk-jones",
+      "name": "Richard Owen Jones",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1579,
+      "page_end": 1585,
+      "token_start": 1915492,
+      "token_end": 1919446
+    },
+    {
+      "id": "uk-cannons",
+      "name": "Edwin Galton Cannons",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1585,
+      "page_end": 1595,
+      "token_start": 1919446,
+      "token_end": 1926253
+    },
+    {
+      "id": "uk-carruthers",
+      "name": "Francis Carruthers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1595,
+      "page_end": 1608,
+      "token_start": 1926253,
+      "token_end": 1935839
+    },
+    {
+      "id": "uk-carruthers-2",
+      "name": "Francis Carruthers",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1608,
+      "page_end": 1609,
+      "token_start": 1935839,
+      "token_end": 1936409
+    },
+    {
+      "id": "uk-chantler",
+      "name": "William Henry Chantler",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1609,
+      "page_end": 1612,
+      "token_start": 1936409,
+      "token_end": 1938032
+    },
+    {
+      "id": "uk-peacock",
+      "name": "Alfred Peacock",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1612,
+      "page_end": 1612,
+      "token_start": 1938032,
+      "token_end": 1938402
+    },
+    {
+      "id": "uk-clarke",
+      "name": "Maurice Harvey Clarke",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1612,
+      "page_end": 1657,
+      "token_start": 1938402,
+      "token_end": 1970980
+    },
+    {
+      "id": "uk-boyle",
+      "name": "Alexander Boyle",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1657,
+      "page_end": 1659,
+      "token_start": 1970980,
+      "token_end": 1972073
+    },
+    {
+      "id": "uk-sharpe",
+      "name": "Eber Sharpe",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1659,
+      "page_end": 1660,
+      "token_start": 1972073,
+      "token_end": 1972626
+    },
+    {
+      "id": "uk-harvey",
+      "name": "Joseph Massey Harvey",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1660,
+      "page_end": 1664,
+      "token_start": 1972626,
+      "token_end": 1975885
+    },
+    {
+      "id": "uk-hill",
+      "name": "Sir Norman Hill",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1664,
+      "page_end": 1694,
+      "token_start": 1975885,
+      "token_end": 1999324
+    },
+    {
+      "id": "uk-marconi",
+      "name": "Mr. Guglielmo Marconi",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1694,
+      "page_end": 1704,
+      "token_start": 1999324,
+      "token_end": 2006763
+    },
+    {
+      "id": "uk-ranson",
+      "name": "Joseph Barlow Ranson",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1704,
+      "page_end": 1709,
+      "token_start": 2006763,
+      "token_end": 2010150
+    },
+    {
+      "id": "uk-shackleton",
+      "name": "Sir Ernest Shackleton",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1709,
+      "page_end": 1720,
+      "token_start": 2010150,
+      "token_end": 2019300
+    },
+    {
+      "id": "uk-french",
+      "name": "Dr. Riversdale Sampson French",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1720,
+      "page_end": 1738,
+      "token_start": 2019300,
+      "token_end": 2032133
+    },
+    {
+      "id": "uk-pritchard",
+      "name": "John Pritchard",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1738,
+      "page_end": 1740,
+      "token_start": 2032133,
+      "token_end": 2033544
+    },
+    {
+      "id": "uk-young-3",
+      "name": "Hugh Young",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1740,
+      "page_end": 1742,
+      "token_start": 2033544,
+      "token_end": 2034417
+    },
+    {
+      "id": "uk-stewart-2",
+      "name": "William Stewart",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1742,
+      "page_end": 1743,
+      "token_start": 2034417,
+      "token_end": 2035295
+    },
+    {
+      "id": "uk-fairfull",
+      "name": "John Alexander Fairfull",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1743,
+      "page_end": 1744,
+      "token_start": 2035295,
+      "token_end": 2035839
+    },
+    {
+      "id": "uk-braes",
+      "name": "Andrew Braes",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1744,
+      "page_end": 1745,
+      "token_start": 2035839,
+      "token_end": 2036024
+    },
+    {
+      "id": "uk-wilding-4",
+      "name": "Edward Wilding",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1745,
+      "page_end": 1755,
+      "token_start": 2036024,
+      "token_end": 2044029
+    },
+    {
+      "id": "uk-rostron",
+      "name": "Arthur Henry Rostron",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1755,
+      "page_end": 1772,
+      "token_start": 2044029,
+      "token_end": 2056349
+    },
+    {
+      "id": "uk-apfeld",
+      "name": "Gerhard Christofer Apfeld",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1772,
+      "page_end": 1775,
+      "token_start": 2056349,
+      "token_end": 2058375
+    },
+    {
+      "id": "uk-tride",
+      "name": "Arthur Ernest Tride",
+      "role": "Sworn Witness",
+      "inquiry": "UK",
+      "page_start": 1775,
+      "page_end": 1783,
+      "token_start": 2058375,
+      "token_end": 2065921
+    }
+  ],
+  "contradictions": [
+    {
+      "id": "breakup-lightoller-uk-osman",
+      "topic": "hull break-up",
+      "headline": "Lightoller denies any break-up",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 954673,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer",
+        "inquiry": "UK",
+        "page": "UK p.761 Q.14075",
+        "quote": "It is utterly untrue. The ship did not and could not have broken in two.",
+        "token_offset": 1302196,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-osman",
+        "witness_name": "Frank Osman",
+        "witness_role": "Able Seaman",
+        "inquiry": "US",
+        "page": "US p.541",
+        "quote": "After she got to a certain angle she exploded, broke in halves",
+        "token_offset": 347523,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/541/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.973,
+        "temporal_shift": 0.006,
+        "verdict": "direct_contradiction"
+      },
+      "official_report": {
+        "quote": "The ship did not break in two.",
+        "page": "British Inquiry Report (1912)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Wreck discovered in two pieces on the Atlantic floor in September 1985."
+      },
+      "corroborating_witnesses": [
+        "Olliver (US p.530)",
+        "Osman (US p.541)",
+        "Moore (US p.563)",
+        "Buley (US p.609-610)",
+        "Crowe (US p.620)",
+        "Evans (US p.753)",
+        "Bright (US p.839)",
+        "Mrs. White (US p.1008)"
+      ]
+    },
+    {
+      "id": "breakup-lightoller-bright",
+      "topic": "hull break-up",
+      "headline": "Hull intact versus broken in two",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 499442,
+      "outside_128k": true,
+      "missed_by_short_arms": false,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer",
+        "inquiry": "US",
+        "page": "US p.69",
+        "quote": "Senator SMITH. Was the vessel broken in two in any manner, or intact? Mr. LIGHTOLLER. Absolutely intact.",
+        "token_offset": 45352,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/69/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-bright",
+        "witness_name": "Arthur John Bright",
+        "witness_role": "Quartermaster",
+        "inquiry": "US",
+        "page": "US p.839",
+        "quote": "She broke in two. All at once she seemed to go up on end, you know, and come down about half way",
+        "token_offset": 544794,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/839/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.949,
+        "temporal_shift": 0.055,
+        "verdict": "direct_contradiction"
+      },
+      "official_report": {
+        "quote": "The ship did not break in two.",
+        "page": "British Inquiry Report (1912)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Wreck discovered in two pieces on the Atlantic floor in September 1985."
+      },
+      "corroborating_witnesses": [
+        "Olliver (US p.530)",
+        "Osman (US p.541)",
+        "Moore (US p.563)",
+        "Buley (US p.609-610)",
+        "Crowe (US p.620)",
+        "Evans (US p.753)",
+        "Bright (US p.839)",
+        "Mrs. White (US p.1008)"
+      ]
+    },
+    {
+      "id": "boat-c-39-vs-71",
+      "topic": "Collapsible C occupant count",
+      "headline": "Collapsible C counted as 39 versus 71",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 822740,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-rowe",
+        "witness_name": "George Thomas Rowe",
+        "witness_role": "Quartermaster, SS Titanic",
+        "inquiry": "US",
+        "page": "US p.520",
+        "quote": "In the meantime I found that one of the two gentlemen was Mr. Ismay. I don't know who the other was. Thirty-nine in the boat, all told.",
+        "token_offset": 334039,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/520/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-pearcey",
+        "witness_name": "Albert Victor Pearcey",
+        "witness_role": "Third-class pantryman, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.555 Q.10417",
+        "quote": "Sixty-six passengers and five of the crew - seventyone.",
+        "token_offset": 1156779,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.979,
+        "temporal_shift": 0.459,
+        "verdict": "direct_contradiction"
+      },
+      "official_report": {
+        "quote": "Collapsible C: 71 persons saved.",
+        "page": "British Inquiry Report p. 51 (Senate Doc 933)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Official table printed Pearcey's 71 despite Rowe's sworn count of 39 (+4 found at daybreak)."
+      }
+    },
+    {
+      "id": "transfer-boat-14-to-12",
+      "topic": "Number of persons in Boat 12",
+      "headline": "Boat 12 count before and after transfer",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 2381,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-clench",
+        "witness_name": "F. Clench",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "US",
+        "page": "US p.636",
+        "quote": "I could not tell you exactly, but I should say from 40 to 50 people.",
+        "token_offset": 410487,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/636/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-clench",
+        "witness_name": "F. Clench",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "US",
+        "page": "US p.639",
+        "quote": "So that you had about 60 at the time you rescued them, and you took on approximately 10 more? - Yes, sir; that made about 70 in my boat.",
+        "token_offset": 412868,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/639/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.997,
+        "temporal_shift": 0.999,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "lookout-binoculars",
+      "topic": "Binoculars for lookouts",
+      "headline": "Lookouts say glasses were refused",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 943856,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-hogg",
+        "witness_name": "George Alfred Hogg",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "US",
+        "page": "US p.583",
+        "quote": "Is it customary to furnish you with night glasses? Mr. HOGG. We never had night glasses.",
+        "token_offset": 374466,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/583/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.782 Q.14317",
+        "quote": "Do you know now that a complaint was made at Southampton by the look-out man that glasses were not provided in the crow's-nest? - I know of no complaint.",
+        "token_offset": 1318322,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.986,
+        "temporal_shift": 0.144,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "broken-in-two",
+      "topic": "Final foundering",
+      "headline": "Witnesses differ on whether Titanic broke in two",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 909374,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-buley",
+        "witness_name": "Edward John Buley",
+        "witness_role": "Sworn Witness",
+        "inquiry": "US",
+        "page": "US p.610",
+        "quote": "and she parted in two, and the afterpart settled down again",
+        "token_offset": 392822,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/610/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Sworn Witness",
+        "inquiry": "UK",
+        "page": "UK p.761",
+        "quote": "It is utterly untrue. The ship did not and could not have broken in two.",
+        "token_offset": 1302196,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.965,
+        "temporal_shift": 0.005,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "who-ordered-no6-lowered",
+      "topic": "who ordered No. 6 lowered",
+      "headline": "Captain versus Lightoller as source of lowering order",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 802538,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.70",
+        "quote": "When I asked him, \"Shall I put the women and children in the boats?\" he replied, \"Yes; and lower away.\" Those were the last orders he gave.",
+        "token_offset": 45951,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/70/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-hichens",
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.106 Q.1118",
+        "quote": "Who gave orders for her to be pushed off? - The Second Officer, Mr. Lightoller, ordered the boat to be lowered away.",
+        "token_offset": 848489,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.993,
+        "temporal_shift": 0.025,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "impact-severity",
+      "topic": "Severity of the impact",
+      "headline": "Slight jar or thunder-like crash",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 793534,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.59",
+        "quote": "What was the force of the impact? Mr. LIGHTOLLER. A slight jar and a grinding sound.",
+        "token_offset": 39216,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/59/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-beauchamp",
+        "witness_name": "George William Beauchamp",
+        "witness_role": "Fireman, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.83 Q.662",
+        "quote": "Was it a severe shock? - Just like thunder, the roar of thunder.",
+        "token_offset": 832750,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.993,
+        "temporal_shift": 0.11,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "boat6-complement",
+      "topic": "Number of persons in lifeboat No. 6",
+      "headline": "Conflicting counts for boat No. 6",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 619426,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-fleet",
+        "witness_name": "Frederick Fleet",
+        "witness_role": "Look-out man",
+        "inquiry": "UK",
+        "page": "UK p.986 Q.17329",
+        "quote": "And how many altogether, including the crew? - Well, about 28 or 29; there was only me and Hichens of the crew.",
+        "token_offset": 1467218,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-hichens",
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster",
+        "inquiry": "UK",
+        "page": "UK p.105 Q.1106",
+        "quote": "How many people did you take on board? - Forty-two, all told.",
+        "token_offset": 847792,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.989,
+        "temporal_shift": 0.03,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "rush-starboard-boats",
+      "topic": "Order during loading of the boats",
+      "headline": "Rush on boat deck disputed",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 571021,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-ismay",
+        "witness_name": "Joseph Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line",
+        "inquiry": "US",
+        "page": "US p.9",
+        "quote": "Senator SMITH. Was there any struggle or jostling? Mr. ISMAY. I saw none.",
+        "token_offset": 5491,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/9/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-woolner",
+        "witness_name": "Hugh Woolner",
+        "witness_role": "First-class passenger",
+        "inquiry": "US",
+        "page": "US p.886",
+        "quote": "There was a sort of scramble on the starboard side, and I looked around and I saw two flashes of a pistol in the air.",
+        "token_offset": 576512,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/886/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.987,
+        "temporal_shift": 0.109,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "helm-port-vs-starboard",
+      "topic": "helm order at impact",
+      "headline": "Helm reported hard astarboard versus port",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 527952,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-hichens",
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": "US p.450",
+        "quote": "I heard the telegraph bell ring; also give the order \"Hard astarboard,\" with the sixth officer standing by me to see the duty carried out",
+        "token_offset": 288152,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/450/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-scarrott",
+        "witness_name": "Joseph Scarrott",
+        "witness_role": "Able Seaman, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.59 Q.356",
+        "quote": "She was acting as if under port helm, her head going to starboard? - That is correct.",
+        "token_offset": 816104,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.988,
+        "temporal_shift": 0.083,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "breakup-poingdestre-evans",
+      "topic": "break location",
+      "headline": "Break at foremost versus third funnel",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 428883,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-poingdestre",
+        "witness_name": "John Poingdestre",
+        "witness_role": "Able Seaman",
+        "inquiry": "UK",
+        "page": "UK p.205 Q.3108",
+        "quote": "Well, I thought when I looked that the ship broke at the foremost funnel.",
+        "token_offset": 917100,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-evans",
+        "witness_name": "Frank Oliver Evans",
+        "witness_role": "Able Seaman",
+        "inquiry": "US",
+        "page": "US p.753",
+        "quote": "She parted between the third and fourth funnels.",
+        "token_offset": 488217,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/753/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.941,
+        "temporal_shift": 0.017,
+        "verdict": "direct_contradiction"
+      },
+      "official_report": {
+        "quote": "The ship did not break in two.",
+        "page": "British Inquiry Report (1912)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Wreck discovered in two pieces on the Atlantic floor in September 1985."
+      },
+      "corroborating_witnesses": [
+        "Olliver (US p.530)",
+        "Osman (US p.541)",
+        "Moore (US p.563)",
+        "Buley (US p.609-610)",
+        "Crowe (US p.620)",
+        "Evans (US p.753)",
+        "Bright (US p.839)",
+        "Mrs. White (US p.1008)"
+      ]
+    },
+    {
+      "id": "boat-c-ismay-boarding",
+      "topic": "J. Bruce Ismay boarding Collapsible C",
+      "headline": "Ismay's entry into Collapsible C placed differently",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 359934,
+      "outside_128k": true,
+      "missed_by_short_arms": false,
+      "claim_a": {
+        "witness_id": "uk-ismay",
+        "witness_name": "J. Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line",
+        "inquiry": "UK",
+        "page": "UK p.1060 Q.18559",
+        "quote": "I got into the boat as she was being lowered away.",
+        "token_offset": 1519136,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-brown",
+        "witness_name": "Edward Brown",
+        "witness_role": "First-class steward, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.559 Q.10520",
+        "quote": "Yes, he was calling out for the women and children first. He helped to get them into that boat, and he went into it himself to receive the women and children.",
+        "token_offset": 1159202,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.974,
+        "temporal_shift": 0.128,
+        "verdict": "direct_contradiction"
+      },
+      "official_report": {
+        "quote": "Collapsible C: 71 persons saved.",
+        "page": "British Inquiry Report p. 51 (Senate Doc 933)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Official table printed Pearcey's 71 despite Rowe's sworn count of 39 (+4 found at daybreak)."
+      }
+    },
+    {
+      "id": "starboard-launch-order",
+      "topic": "Launch order of starboard lifeboats",
+      "headline": "Which starboard boat went first",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 357339,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-jewell",
+        "witness_name": "Archie Jewell",
+        "witness_role": "Able seaman and lookout, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.48 Q.147",
+        "quote": "You think you were the first to get into the water? - I know we were the first on our side.",
+        "token_offset": 808710,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-mackay",
+        "witness_name": "Charles Donald Mackay",
+        "witness_role": "Bathroom steward, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.569 Q.10748",
+        "quote": "The order of events was that No. 3 was lowered first? - Yes.",
+        "token_offset": 1166049,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.873,
+        "temporal_shift": 0.05,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "ismay-directed-into-boat",
+      "topic": "Ismay's entry into collapsible boat",
+      "headline": "No one directed Ismay versus Wilde directed him",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 353243,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-ismay",
+        "witness_name": "Joseph Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line; survivor",
+        "inquiry": "US",
+        "page": "US p.960",
+        "quote": "Who, if any one, told you to enter that lifeboat? Mr. ISMAY. No one, sir.",
+        "token_offset": 626941,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/960/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.429",
+        "quote": "It is that Chief Officer Wilde was at the starboard collapsible boat in which Mr. Ismay went away, and that he told Mr. Ismay, \"There are no more women on board the ship.\"",
+        "token_offset": 273698,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/429/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.988,
+        "temporal_shift": 0.034,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "collapsible-starboard-count",
+      "topic": "Number aboard the starboard collapsible when lowered",
+      "headline": "Collapsible load: 39 vs 71",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 322701,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-rowe",
+        "witness_name": "George Thomas Rowe",
+        "witness_role": "Quartermaster in the starboard collapsible boat",
+        "inquiry": "UK",
+        "page": "UK p.1004 Q.17643",
+        "quote": "When the boat got down to the water, how many people were in it? - 39.",
+        "token_offset": 1479480,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-pearcey",
+        "witness_name": "Albert Victor Pearcey",
+        "witness_role": "Third-class pantryman in the starboard collapsible boat",
+        "inquiry": "UK",
+        "page": "UK p.555 Q.10419",
+        "quote": "Sixty-six passengers and five of the crew - seventy-one.",
+        "token_offset": 1156779,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.992,
+        "temporal_shift": 0.012,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "no6-men-in-boat",
+      "topic": "men loaded into No. 6",
+      "headline": "No men in No. 6 versus male passengers present",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 239335,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.76",
+        "quote": "In the first boat I put about 20 or 25. Twenty, sir. Senator SMITH. How many men? Mr. LIGHTOLLER. No men.",
+        "token_offset": 49404,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/76/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-hichens",
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": "US p.451",
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers, 1 Italian boy and a Canadian major.",
+        "token_offset": 288739,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/451/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.986,
+        "temporal_shift": 0.202,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "boat1-return-proposal",
+      "topic": "Whether anyone proposed returning to the swimmers from No. 1",
+      "headline": "Proposal to return heard or not heard",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 227808,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-hendrickson",
+        "witness_name": "Charles Hendrickson",
+        "witness_role": "Fireman in the starboard emergency boat (No. 1)",
+        "inquiry": "UK",
+        "page": "UK p.288 Q.5019",
+        "quote": "I proposed in the boat we should go back, and they would not listen to me.",
+        "token_offset": 972531,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-symons",
+        "witness_name": "George Symons",
+        "witness_role": "Lookout, coxswain in charge of the starboard emergency boat (No. 1)",
+        "inquiry": "UK",
+        "page": "UK p.617 Q.11550",
+        "quote": "I never heard anybody of any description, passengers or crew, say anything as regards going back.",
+        "token_offset": 1200339,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.995,
+        "temporal_shift": 0.024,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "engines-stop-before-vs-after",
+      "topic": "Engines stopped before or after the collision",
+      "headline": "Stop order before the crash, or after?",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 224045,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-barrett",
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Stoker, Titanic",
+        "inquiry": "US",
+        "page": "US p.1141",
+        "quote": "The bell rang, the red light showed. We sang out shut the doors [indicating the ash doors to the furnaces] and there was a crash just as we sung out.",
+        "token_offset": 764213,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1141/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-scott",
+        "witness_name": "Frederick Scott",
+        "witness_role": "Greaser, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.312 Q.5539",
+        "quote": "5539. Was that before or after the shock? - After the shock.",
+        "token_offset": 988258,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.962,
+        "temporal_shift": 0.091,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "breakup-pitman-buley",
+      "topic": "hull break-up",
+      "headline": "Pitman denies parting; Buley saw it",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 216344,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-pitman",
+        "witness_name": "Herbert John Pitman",
+        "witness_role": "Third Officer",
+        "inquiry": "US",
+        "page": "US p.280",
+        "quote": "Senator SMITH. Did she seem to be broken in two. Mr. PITMAN. Oh, no.",
+        "token_offset": 176333,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/280/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-buley",
+        "witness_name": "Edward John Buley",
+        "witness_role": "Able Seaman",
+        "inquiry": "US",
+        "page": "US p.609",
+        "quote": "Senator FLETCHER. What do you mean by saying she snapped in two? Mr. BULEY. She parted in two.",
+        "token_offset": 392677,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/609/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.951,
+        "temporal_shift": 0.1,
+        "verdict": "direct_contradiction"
+      },
+      "official_report": {
+        "quote": "The ship did not break in two.",
+        "page": "British Inquiry Report (1912)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Wreck discovered in two pieces on the Atlantic floor in September 1985."
+      },
+      "corroborating_witnesses": [
+        "Olliver (US p.530)",
+        "Osman (US p.541)",
+        "Moore (US p.563)",
+        "Buley (US p.609-610)",
+        "Crowe (US p.620)",
+        "Evans (US p.753)",
+        "Bright (US p.839)",
+        "Mrs. White (US p.1008)"
+      ]
+    },
+    {
+      "id": "telegraph-sequence",
+      "topic": "Telegraph order before or after impact",
+      "headline": "Red stop light and crash sequence",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 126339,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-barrett",
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Stoker, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.140 Q.1866",
+        "quote": "What was the next thing that happened? - The crash came before we had them all shut.",
+        "token_offset": 872065,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-scott",
+        "witness_name": "Frederick Scott",
+        "witness_role": "Greaser, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.326 Q.5821",
+        "quote": "When the shock came they rang down, “Stop the engines.”",
+        "token_offset": 998404,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.985,
+        "temporal_shift": 0.026,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "boiler-explosion",
+      "topic": "Cause of final explosions",
+      "headline": "Boiler explosion or bulkhead collapse",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 117158,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.91",
+        "quote": "Certainly, I think it was the boilers exploded. There was a terrific blast of air and water, and I was blown out clear.",
+        "token_offset": 59315,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/91/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-pitman",
+        "witness_name": "Herbert John Pitman",
+        "witness_role": "Third Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.281",
+        "quote": "I do not see why the boilers should burst because there was no steam there.",
+        "token_offset": 176473,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/281/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.953,
+        "temporal_shift": 0.018,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "boat1-going-back",
+      "topic": "Lifeboat 1 - returning to the swimmers",
+      "headline": "Was there any call to go back",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 16138,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-hendrickson-2",
+        "witness_name": "Charles Hendrickson",
+        "witness_role": "Leading fireman, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.595 Q.11138",
+        "quote": "After we heard the cries, I sang out in the boat, 'It is up to us to go back and pick up anyone in the boat.'",
+        "token_offset": 1184201,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-symons",
+        "witness_name": "George Symons",
+        "witness_role": "Able seaman and lookout, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.617 Q.11550",
+        "quote": "I never heard anybody of any description, passengers or crew, say anything as regards going back. Had there been anything said I was almost sure to have heard it.",
+        "token_offset": 1200339,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.997,
+        "temporal_shift": 0.004,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "boat1-conversation",
+      "topic": "panic or conversation about returning after the sinking",
+      "headline": "No. 1 boat: no talk of going back",
+      "relation_type": "direct_contradiction",
+      "verified_verbatim": true,
+      "token_distance": 14449,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-duff-gordon",
+        "witness_name": "Cosmo Duff-Gordon",
+        "witness_role": "First-class passenger",
+        "inquiry": "UK",
+        "page": "UK p.666 Q.12536",
+        "quote": "Do you mean that you never heard that at all? - I heard no suggestion of going back.",
+        "token_offset": 1233906,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-taylor",
+        "witness_name": "James Taylor",
+        "witness_role": "Fireman, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.644 Q.12057",
+        "quote": "The suggestion was made, there was a talk in the boat of going back, and there was a lady passenger who talked of the boat being swamped if we went back.",
+        "token_offset": 1219457,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.995,
+        "temporal_shift": 0.154,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "rostron-haddock-survivors",
+      "topic": "Number of survivors rescued by Carpathia",
+      "headline": "Survivor totals: 705 landed against 675 estimated",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 1939126,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-rostron",
+        "witness_name": "Arthur Henry Rostron",
+        "witness_role": "Captain, s.s. Carpathia",
+        "inquiry": "UK",
+        "page": "UK p.1765",
+        "quote": "It was reported to me that 705 was the number of survivors, and we took three dead bodies from one of the boats",
+        "token_offset": 2051121,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-haddock",
+        "witness_name": "Herbert James Haddock",
+        "witness_role": "Captain, s.s. Olympic",
+        "inquiry": "US",
+        "page": "US p.179",
+        "quote": "About 675 souls saved, crew and passengers, latter nearly all women and children.",
+        "token_offset": 111995,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/179/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.998,
+        "temporal_shift": 0.993,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "suction-at-sinking",
+      "topic": "Suction as the ship sank",
+      "headline": "No suction felt or held against blower",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 1199798,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-bride",
+        "witness_name": "Harold S. Bride",
+        "witness_role": "Assistant Wireless Operator, Titanic",
+        "inquiry": "US",
+        "page": "US p.165",
+        "quote": "I estimate I was within 150 feet of the Titanic; I was swimming when she went down, and I felt practically no suction at all.",
+        "token_offset": 101747,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/165/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.761 Q.14058",
+        "quote": "Did it drag you against it? - It held me against the blower.",
+        "token_offset": 1301545,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.99,
+        "temporal_shift": 0.994,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "engine-orders-boxhall-olliver",
+      "topic": "Engine orders immediately after impact",
+      "headline": "Full astern versus half ahead",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 1026805,
+      "outside_128k": true,
+      "missed_by_short_arms": false,
+      "claim_a": {
+        "witness_id": "uk-boxhall",
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.849 Q.15350",
+        "quote": "Did you notice what the telegraphs indicated with regard to the engines? - “Full speed astern,” both.",
+        "token_offset": 1368231,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-olliver",
+        "witness_name": "Alfred Olliver",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "US",
+        "page": "US p.531",
+        "quote": "Not whilst I was on the bridge; but whilst on the bridge she went ahead, after she struck; she went half speed ahead.",
+        "token_offset": 341426,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/531/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.992,
+        "temporal_shift": 0.993,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "haze-at-impact",
+      "topic": "Weather at time of impact",
+      "headline": "Haze right ahead or clear night",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 851849,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.66",
+        "quote": "What was the weather that night? Mr. LIGHTOLLER. Clear and calm.",
+        "token_offset": 43530,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/66/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-lee",
+        "witness_name": "Reginald Robinson Lee",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.173 Q.2401",
+        "quote": "What sort of a night was it? - A clear, starry night overhead, but at the time of the accident there was a haze right ahead.",
+        "token_offset": 895379,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.989,
+        "temporal_shift": 0.996,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "helm-timing",
+      "topic": "When the helm was put over",
+      "headline": "Helm hard over before or after report",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 641373,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-fleet",
+        "witness_name": "Frederick Fleet",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "US",
+        "page": "US p.320",
+        "quote": "She started to go to port? Mr. FLEET. Yes; the wheel was put to starboard.",
+        "token_offset": 201345,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/320/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-hichens",
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.98 Q.954",
+        "quote": "Do let me understand; had she swung two points before the crash came? - Yes, my Lord.",
+        "token_offset": 842718,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.998,
+        "temporal_shift": 0.806,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "steerage-gate-restraint",
+      "topic": "locked gates or barriers blocking third-class passengers",
+      "headline": "Steerage gate: locked barrier or no restraint",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 632423,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-buckley",
+        "witness_name": "Daniel Buckley",
+        "witness_role": "Third-class (steerage) passenger",
+        "inquiry": "US",
+        "page": "US p.1021",
+        "quote": "They tried to keep us down at first on our steerage deck. They did not want us to go up to the first-class place at all.",
+        "token_offset": 670799,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1021/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": "US p.57",
+        "quote": "Senator SMITH. Did they on that occasion? Mr. LIGHTOLLER. Oh, yes. Senator SMITH. There was no restraint? Mr. LIGHTOLLER. Oh, absolutely none.",
+        "token_offset": 38376,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/57/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.707,
+        "temporal_shift": 0.694,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "californian-ice-reply",
+      "topic": "Californian-Titanic ice exchange",
+      "headline": "Titanic's reply to Californian ice report",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 556642,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-evans",
+        "witness_name": "Cyril Furstone Evans",
+        "witness_role": "Marconi operator, Californian",
+        "inquiry": "US",
+        "page": "US p.735",
+        "quote": "I said, \"Say, old man, we are stopped and surrounded by ice.\" He turned around and said \"Shut up, shut up, I am busy. I am working Cape Race,\" and at that I jammed him.",
+        "token_offset": 476781,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/735/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-lord",
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, Californian",
+        "inquiry": "UK",
+        "page": "UK p.377 Q.6742",
+        "quote": "That he told him to keep out - stand by; that he was busy with Cape Race. That is what I understood the message.",
+        "token_offset": 1033423,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.998,
+        "temporal_shift": 0.582,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "steerage-gates",
+      "topic": "Third-class access to the boat deck",
+      "headline": "Was the steerage kept back or freely admitted?",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 480220,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-buckley",
+        "witness_name": "Daniel Buckley",
+        "witness_role": "Third-class (steerage) passenger",
+        "inquiry": "US",
+        "page": "US p.1021",
+        "quote": "Were you permitted to go on up to the top deck without any interference? Mr. BUCKLEY. Yes, sir. They tried to keep us down at first on our steerage deck.",
+        "token_offset": 670774,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1021/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-hart",
+        "witness_name": "John Edward Hart",
+        "witness_role": "Third-class steward",
+        "inquiry": "UK",
+        "page": "UK p.547 Q.10230",
+        "quote": "Did you see anyone keeping the third class passengers back, so as to prevent them getting to the boat deck? - No, my Lord.",
+        "token_offset": 1150994,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.842,
+        "temporal_shift": 0.949,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "haze-horizon",
+      "topic": "Haze on the horizon",
+      "headline": "Clear sky versus haze ahead",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 379185,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.725 Q.13528",
+        "quote": "Could you see the stars? - Perfectly clear. There was not a cloud in the sky.",
+        "token_offset": 1274564,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-lee",
+        "witness_name": "Reginald Robinson Lee",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.173 Q.2401",
+        "quote": "What sort of a night was it? - A clear, starry night overhead, but at the time of the accident there was a haze right ahead.",
+        "token_offset": 895379,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.98,
+        "temporal_shift": 0.995,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "breakup-peuchen-crowe",
+      "topic": "hull break-up",
+      "headline": "Intact last sight versus afterpart righting",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 186650,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-peuchen",
+        "witness_name": "Arthur G. Peuchen",
+        "witness_role": "Major, passenger",
+        "inquiry": "US",
+        "page": "US p.339",
+        "quote": "Senator SMITH. From what you saw, do you think the boat was intact, or had it broken in two? Maj. PEUCHEN. It was intact at that time.",
+        "token_offset": 213403,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/339/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-crowe",
+        "witness_name": "George Frederick Crowe",
+        "witness_role": "Steward",
+        "inquiry": "US",
+        "page": "US p.620",
+        "quote": "She broke, and the after part floated back.",
+        "token_offset": 400053,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/620/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.886,
+        "temporal_shift": 0.87,
+        "verdict": "temporal_shift"
+      },
+      "official_report": {
+        "quote": "The ship did not break in two.",
+        "page": "British Inquiry Report (1912)",
+        "url": "https://archive.org/details/losssteamshipti00titgoog",
+        "post_hoc_note": "Wreck discovered in two pieces on the Atlantic floor in September 1985."
+      },
+      "corroborating_witnesses": [
+        "Olliver (US p.530)",
+        "Osman (US p.541)",
+        "Moore (US p.563)",
+        "Buley (US p.609-610)",
+        "Crowe (US p.620)",
+        "Evans (US p.753)",
+        "Bright (US p.839)",
+        "Mrs. White (US p.1008)"
+      ]
+    },
+    {
+      "id": "boat6-women-count",
+      "topic": "Lifeboat 6 - number of women aboard",
+      "headline": "Differing tallies of women in No. 6 boat",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 77862,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-hichens",
+        "witness_name": "Harold Thomas Hichens",
+        "witness_role": "Quartermaster, SS Titanic",
+        "inquiry": "US",
+        "page": "US p.451",
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers, 1 Italian boy and a Canadian major who testified here yesterday.",
+        "token_offset": 288739,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/451/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-peuchen",
+        "witness_name": "Arthur Godfrey Peuchen",
+        "witness_role": "Major, Canadian militia; first-class passenger",
+        "inquiry": "US",
+        "page": "US p.336",
+        "quote": "they were counted and there were exactly 20 women, 1 quartermaster, 1 sailor, and 1 stowaway that made his appearance after we had been out about an hour",
+        "token_offset": 210877,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/336/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.995,
+        "temporal_shift": 0.936,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "boat1-room-at-launch",
+      "topic": "lifeboat seating refusal / empty seats at launch",
+      "headline": "No. 1 boat: gear crowding or plenty of room",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 36119,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-duff-gordon",
+        "witness_name": "Cosmo Duff-Gordon",
+        "witness_role": "First-class passenger",
+        "inquiry": "UK",
+        "page": "UK p.664 Q.12515",
+        "quote": "There would have been more room if the oars and masts had been thrown away.",
+        "token_offset": 1232762,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-symons",
+        "witness_name": "G. Symons",
+        "witness_role": "Look-out man and able seaman, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.612 Q.11459",
+        "quote": "Was there plenty of room in the boat for more persons when Mr. Murdoch ordered the boat to be lowered away? - Yes.",
+        "token_offset": 1196643,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.997,
+        "temporal_shift": 0.508,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boat1-fiver-promise",
+      "topic": "Lifeboat 1 - promise of a £5 payment",
+      "headline": "When the fiver offer was made",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 30888,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-duff-gordon",
+        "witness_name": "Sir Cosmo Duff-Gordon",
+        "witness_role": "First-class passenger",
+        "inquiry": "UK",
+        "page": "UK p.668 Q.12586",
+        "quote": "So I said to them: 'You fellows need not worry about that; I will give you a fiver each to start a new kit.' That is the whole of that £5 note story.",
+        "token_offset": 1235774,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-symons",
+        "witness_name": "George Symons",
+        "witness_role": "Able seaman and lookout, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.624 Q.11690",
+        "quote": "You mean you had never heard of any present? - No, Sir, I heard of nothing.",
+        "token_offset": 1204886,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.984,
+        "temporal_shift": 0.846,
+        "verdict": "temporal_shift"
+      }
+    },
+    {
+      "id": "lord-gill-distress-rockets",
+      "topic": "Distress rockets",
+      "headline": "Rockets seen versus dismissed",
+      "relation_type": "temporal_shift",
+      "verified_verbatim": true,
+      "token_distance": 11743,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lord",
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "US",
+        "page": "US p.728",
+        "quote": "No sir; I did not. The officer on watch saw some signals, but he said they were not distress signals.",
+        "token_offset": 472084,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/728/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-gill",
+        "witness_name": "Ernest Gill",
+        "witness_role": "Second Donkeyman, SS Californian",
+        "inquiry": "US",
+        "page": "US p.710",
+        "quote": "In seven or eight minutes I saw distinctly a second rocket in the same place, and I said to myself, 'That must be a vessel in distress.'",
+        "token_offset": 460341,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/710/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.979,
+        "temporal_shift": 0.695,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "max-speed",
+      "topic": "Titanic's maximum speed",
+      "headline": "Maximum speed estimated at 24–25 or 23¼ knots",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 1458626,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lowe",
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Sworn Witness",
+        "inquiry": "US",
+        "page": "US p.372",
+        "quote": "I reckon she could easily do 24 or 25 knots.",
+        "token_offset": 235511,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/372/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-wilding-3",
+        "witness_name": "Edward Wilding",
+        "witness_role": "Sworn Witness",
+        "inquiry": "UK",
+        "page": "UK p.1289",
+        "quote": "I think she probably would have done about 23 1/4 knots.",
+        "token_offset": 1694137,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.976,
+        "temporal_shift": 0.027,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boat-6-count",
+      "topic": "Lifeboat No. 6 occupants",
+      "headline": "Counts in boat 6 differ widely",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 1178491,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-hichens",
+        "witness_name": "Robert Hichens",
+        "witness_role": "Sworn Witness",
+        "inquiry": "US",
+        "page": "US p.451",
+        "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers",
+        "token_offset": 288739,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/451/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-fleet",
+        "witness_name": "Frederick Fleet",
+        "witness_role": "Sworn Witness",
+        "inquiry": "UK",
+        "page": "UK p.986",
+        "quote": "Well, about 28 or 29; there was only me and Hichens of the crew.",
+        "token_offset": 1467230,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.994,
+        "temporal_shift": 0.378,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boat-14-lowering",
+      "topic": "Manner in which No. 14 was detached from the falls",
+      "headline": "How No. 14 came off the falls",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 994588,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-lowe",
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Fifth Officer, RMS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.880 Q.15842",
+        "quote": "I should say I dropped her about 5 feet.",
+        "token_offset": 1390885,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-crowe",
+        "witness_name": "George Frederick Crowe",
+        "witness_role": "Steward, RMS Titanic",
+        "inquiry": "US",
+        "page": "US p.615",
+        "quote": "we lowered down within 4 or 5 feet of the water and found the block and tackle had gotten twisted in some way, causing us to have to cut the ropes",
+        "token_offset": 396297,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/615/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.995,
+        "temporal_shift": 0.487,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "bunker-fire-bulkhead",
+      "topic": "Coal bunker fire and bulkhead damage",
+      "headline": "Bunker fire damage to bulkhead",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 766941,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-barrett-2",
+        "witness_name": "Frederick Barrett",
+        "witness_role": "Leading Fireman, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.169 Q.2307",
+        "quote": "Do you mean to say the firing of the coal would dinge the bulkhead? - Yes.",
+        "token_offset": 892423,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-wilding-2",
+        "witness_name": "Edward Wilding",
+        "witness_role": "Naval Architect, Harland & Wolff",
+        "inquiry": "UK",
+        "page": "UK p.1242 Q.20410",
+        "quote": "In your judgment would that injure the bulkhead as a watertight arrangement? - Not materially.",
+        "token_offset": 1659364,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.955,
+        "temporal_shift": 0.452,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "smith-bridge-time",
+      "topic": "Captain Smith's whereabouts",
+      "headline": "Captain Smith's bridge time is placed differently",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 695744,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Sworn Witness",
+        "inquiry": "US",
+        "page": "US p.67",
+        "quote": "He remained there until about 20 minutes past 9, or something like that.",
+        "token_offset": 44263,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/67/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-minahan",
+        "witness_name": "Daisy Minahan",
+        "witness_role": "Sworn Witness",
+        "inquiry": "US",
+        "page": "US p.1110",
+        "quote": "between 9:25 and 9:45, when he bid the women good night and left",
+        "token_offset": 740007,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1110/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.906,
+        "temporal_shift": 0.321,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boat2-occupant-count",
+      "topic": "Lifeboat 2 - number of occupants",
+      "headline": "Officer and passenger differ on No. 2 loading",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 640194,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-boxhall",
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.854 Q.15428",
+        "quote": "I endeavoured to count them, but I did not succeed very well. I judge between 25 and 30 were in her.",
+        "token_offset": 1372217,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-douglas",
+        "witness_name": "Mahala D. Douglas",
+        "witness_role": "First-class passenger",
+        "inquiry": "US",
+        "page": "US p.1101",
+        "quote": "he did not succeed in getting any higher than 10, as so many did not speak English - I think there were 18 or 20.",
+        "token_offset": 732023,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/1101/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.995,
+        "temporal_shift": 0.288,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boxhall-stone-distress-meaning",
+      "topic": "Meaning of rockets",
+      "headline": "Distress signals or not",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 481019,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-boxhall",
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": "US p.910",
+        "quote": "Just white stars, bright. I do not know whether they were stars or bright balls. I think they were balls. They were the regulation distress signals.",
+        "token_offset": 592375,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/910/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "uk-stone",
+        "witness_name": "Herbert Stone",
+        "witness_role": "Second Officer, SS Californian",
+        "inquiry": "UK",
+        "page": "UK p.434 Q.7993",
+        "quote": "I did not think the ship was in distress at the time.",
+        "token_offset": 1073394,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.967,
+        "temporal_shift": 0.486,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "lord-boxhall-masthead-count",
+      "topic": "Masthead lights",
+      "headline": "One masthead light or two",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 443841,
+      "outside_128k": true,
+      "missed_by_short_arms": false,
+      "claim_a": {
+        "witness_id": "uk-lord",
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "UK",
+        "page": "UK p.381 Q.6805",
+        "quote": "Can you tell us whether you saw one or two masthead lights? - I only saw one.",
+        "token_offset": 1035815,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "us-boxhall",
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": "US p.909",
+        "quote": "At first I saw two masthead lights of a steamer, just slightly opened, and later she got closer to us, until, eventually, I could see her side lights with my naked eye.",
+        "token_offset": 591974,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/909/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.941,
+        "temporal_shift": 0.202,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "mesaba-warning",
+      "topic": "Mesaba ice warning",
+      "headline": "Mesaba report acknowledged versus not remembered",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 321652,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-adams",
+        "witness_name": "Stanley Howard Adams",
+        "witness_role": "Wireless operator, Mesaba",
+        "inquiry": "UK",
+        "page": "UK p.1377 Q.22030",
+        "quote": "Do you recollect transmitting it to the 'Titanic'? - I do.",
+        "token_offset": 1759023,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-bride-2",
+        "witness_name": "Harold Bride",
+        "witness_role": "Assistant wireless operator, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.945 Q.16764",
+        "quote": "there was no ice message received, except the 'Californian's'? - As far as I am concerned, that was the only one.",
+        "token_offset": 1437371,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.943,
+        "temporal_shift": 0.341,
+        "verdict": "direct_contradiction"
+      }
+    },
+    {
+      "id": "lowe-revolver-shots",
+      "topic": "Shots fired while lowering emergency boat No. 1",
+      "headline": "Number of revolver shots from No. 1 boat",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 310689,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lowe",
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Fifth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": "US p.418",
+        "quote": "Yes; I think I fired three times. There were three decks.",
+        "token_offset": 265838,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/418/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-woolner",
+        "witness_name": "Hugh Woolner",
+        "witness_role": "First-class Passenger",
+        "inquiry": "US",
+        "page": "US p.886",
+        "quote": "I looked around and I saw two flashes of a pistol in the air.",
+        "token_offset": 576527,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/886/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.999,
+        "temporal_shift": 0.31,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boat-b-28-vs-20",
+      "topic": "Collapsible B occupant count",
+      "headline": "Overturned Collapsible B counted as 28-30 versus 20-25",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 295403,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.765 Q.14119",
+        "quote": "I have been given to understand since from the men who saw it and the men on the raft, that there were 28 or 30 on there.",
+        "token_offset": 1304663,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-joughin",
+        "witness_name": "Charles Joughin",
+        "witness_role": "Chief Baker, SS Titanic",
+        "inquiry": "UK",
+        "page": "UK p.341 Q.6085",
+        "quote": "with an officer and I should say about twenty or twenty-five men standing on the top of it.",
+        "token_offset": 1009260,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.997,
+        "temporal_shift": 0.1,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "boat-a-20-vs-10",
+      "topic": "Collapsible A occupant count",
+      "headline": "Swamped Collapsible A counted as 20 men versus 10-12",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 177301,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-lowe",
+        "witness_name": "Harold Godfrey Lowe",
+        "witness_role": "Fifth Officer, SS Titanic",
+        "inquiry": "US",
+        "page": "US p.411",
+        "quote": "about 20 men and 1 lady out of this sinking collapsible",
+        "token_offset": 261532,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/411/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-evans",
+        "witness_name": "Frank Oliver Evans",
+        "witness_role": "Able Seaman, SS Titanic",
+        "inquiry": "US",
+        "page": "US p.679",
+        "quote": "There was one woman in it, and I should say there were about 10 or a dozen men, and 3 dead bodies were lying across the thwarts in the stern sheets.",
+        "token_offset": 438833,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/679/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.994,
+        "temporal_shift": 0.252,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "alarm-bell",
+      "topic": "Alarm bells and notification of passengers",
+      "headline": "Was any alarm bell sounded after the impact?",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 137276,
+      "outside_128k": true,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "us-peuchen",
+        "witness_name": "Arthur G. Peuchen",
+        "witness_role": "Major, Canadian militia; first-class passenger",
+        "inquiry": "US",
+        "page": "US p.343",
+        "quote": "Senator SMITH. Do you know of your own knowledge whether any alarm was sounded to arouse the passengers from their rooms after the impact? Maj. PEUCHEN. There was no alarm sounded whatever.",
+        "token_offset": 216455,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/343/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-taylor",
+        "witness_name": "W. H. Taylor",
+        "witness_role": "Fireman",
+        "inquiry": "US",
+        "page": "US p.550",
+        "quote": "I was asleep, sir, when the accident occurred. The alarm bell for accidents rang outside of our door.",
+        "token_offset": 353731,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/550/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.968,
+        "temporal_shift": 0.422,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "lord-boxhall-distance",
+      "topic": "Distance to nearby vessel",
+      "headline": "Nineteen miles or five miles",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 128075,
+      "outside_128k": true,
+      "missed_by_short_arms": false,
+      "claim_a": {
+        "witness_id": "us-lord",
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "US",
+        "page": "US p.716",
+        "quote": "From the position we stopped in to the position at which the Titanic is supposed to have hit the iceberg, 19 1/2 to 19 3/4 miles",
+        "token_offset": 463983,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/716/mode/1up"
+      },
+      "claim_b": {
+        "witness_id": "us-boxhall",
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, RMS Titanic",
+        "inquiry": "US",
+        "page": "US p.909",
+        "quote": "I considered she was about 5 miles away.",
+        "token_offset": 592058,
+        "source_url": "https://www.titanicinquiry.org/USInq/AMInq01.php",
+        "scan_url": "https://archive.org/details/titanicdisaster00commgoog/page/909/mode/1up"
+      },
+      "snap_triage": {
+        "same_event": 0.756,
+        "temporal_shift": 0.382,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "speed-revolutions",
+      "topic": "Ship speed and revolutions",
+      "headline": "Twenty-two knots versus twenty-one and a half",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 108399,
+      "outside_128k": false,
+      "missed_by_short_arms": true,
+      "claim_a": {
+        "witness_id": "uk-boxhall",
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.868 Q.15643",
+        "quote": "Can you tell me what speed you assumed as between the 7.30 position and the time you struck? - Twenty-two knots.",
+        "token_offset": 1382222,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-lightoller",
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": "UK p.724 Q.13508",
+        "quote": "I believe they were 75 - and I think that works out at about 21 1/2 knots the ship was steaming.",
+        "token_offset": 1273823,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.995,
+        "temporal_shift": 0.255,
+        "verdict": "partial_discrepancy"
+      }
+    },
+    {
+      "id": "lord-gibson-rocket-count",
+      "topic": "Rocket count",
+      "headline": "One rocket or eight",
+      "relation_type": "discrepancy",
+      "verified_verbatim": true,
+      "token_distance": 22037,
+      "outside_128k": false,
+      "missed_by_short_arms": false,
+      "claim_a": {
+        "witness_id": "uk-lord",
+        "witness_name": "Stanley Lord",
+        "witness_role": "Master, SS Californian",
+        "inquiry": "UK",
+        "page": "UK p.384 Q.6881",
+        "quote": "According to you did she fire only one rocket? - Only one rocket.",
+        "token_offset": 1038510,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "claim_b": {
+        "witness_id": "uk-gibson",
+        "witness_name": "James Gibson",
+        "witness_role": "Apprentice, SS Californian",
+        "inquiry": "UK",
+        "page": "UK p.415 Q.7552",
+        "quote": "Call the Captain and tell him that that ship has disappeared in the South-west; that we are heading West-south-west, and that she has fired altogether eight rockets.",
+        "token_offset": 1060547,
+        "source_url": "https://www.titanicinquiry.org/BOTInq/BOT01.php",
+        "scan_url": ""
+      },
+      "snap_triage": {
+        "same_event": 0.939,
+        "temporal_shift": 0.386,
+        "verdict": "direct_contradiction"
+      }
+    }
+  ],
+  "lifeboats": [
+    {
+      "id": "1",
+      "label": "Emergency Boat 1",
+      "side": "starboard",
+      "x_pct": 17,
+      "y_pct": 22,
+      "capacity": 40,
+      "launched_time": "01:05",
+      "reported_counts": [
+        {
+          "witness": "G. Symons",
+          "inquiry": "UK",
+          "page": "UK p.617 Q.11538",
+          "count_label": "12 (all told, per question put)",
+          "phase": "launch",
+          "quote": "The boat's complement is 40, and you had 12? - If there were 40 in that boat there would not be room."
+        },
+        {
+          "witness": "A. Horswill",
+          "inquiry": "UK",
+          "page": "UK p.656 Q.12328",
+          "count_label": "12 (5 passengers + 7 crew)",
+          "phase": "launch",
+          "quote": "After you had got in, five passengers were in your boat and you were seven crew all told? - Yes."
+        },
+        {
+          "witness": "G. Symons",
+          "inquiry": "US",
+          "page": "US p.575",
+          "count_label": "14-20 (uncertain)",
+          "phase": "launch",
+          "quote": "I would not say for certain. It was 14 or 20."
+        }
+      ],
+      "official_report_count": "12",
+      "status": "direct_contradiction",
+      "transfers_to": [],
+      "contradiction_ids": [
+        "boat1-going-back",
+        "boat1-fiver-promise"
+      ],
+      "summary_note": "Emergency boat No. 1 went away with only a handful of people, sworn counts ranging from about 12 to an uncertain 14-20."
+    },
+    {
+      "id": "2",
+      "label": "Emergency Boat 2",
+      "side": "port",
+      "x_pct": 17,
+      "y_pct": 78,
+      "capacity": 40,
+      "launched_time": "01:45",
+      "reported_counts": [
+        {
+          "witness": "J. G. Boxhall",
+          "inquiry": "UK",
+          "page": "UK p.854 Q.15428",
+          "count_label": "25-30",
+          "phase": "launch",
+          "quote": "I endeavoured to count them, but I did not succeed very well. I judge between 25 and 30 were in her."
+        }
+      ],
+      "official_report_count": "18",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [
+        "boat2-occupant-count"
+      ],
+      "summary_note": "Emergency boat No. 2, in Boxhall's charge, carried an estimated 25-30 people."
+    },
+    {
+      "id": "3",
+      "label": "Lifeboat 3",
+      "side": "starboard",
+      "x_pct": 28,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "01:00",
+      "reported_counts": [
+        {
+          "witness": "G. Moore",
+          "inquiry": "US",
+          "page": "US p.560",
+          "count_label": "32 (all told)",
+          "phase": "launch",
+          "quote": "We had 32 in the boat, all told, and then we lowered away."
+        },
+        {
+          "witness": "H. G. Lowe",
+          "inquiry": "US",
+          "page": "US p.402",
+          "count_label": "40 (40-45 estimated)",
+          "phase": "launch",
+          "quote": "She was not very heavily loaded. I should say 40 to 45, maybe. We will say 40."
+        },
+        {
+          "witness": "W. Seward",
+          "inquiry": "UK",
+          "page": "UK p.1015 Q.17799",
+          "count_label": "50-60",
+          "phase": "launch",
+          "quote": "Were there about 58 people in that boat - 60 people, say? - Between 50 and 60."
+        }
+      ],
+      "official_report_count": "32",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 3's sworn counts differ widely, from 32 all told to between 50 and 60."
+    },
+    {
+      "id": "4",
+      "label": "Lifeboat 4",
+      "side": "port",
+      "x_pct": 28,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "01:50",
+      "reported_counts": [
+        {
+          "witness": "W. J. Perkis",
+          "inquiry": "US",
+          "page": "US p.581",
+          "count_label": "42 (approx.)",
+          "phase": "launch",
+          "quote": "How many passengers did you have in the boat at this time? Mr. PERKIS. I should say about 42."
+        },
+        {
+          "witness": "A. Cunningham",
+          "inquiry": "US",
+          "page": "US p.795",
+          "count_label": "40 (ladies)",
+          "phase": "launch",
+          "quote": "I would say there were 40 ladies in that boat."
+        }
+      ],
+      "official_report_count": "40",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 4, on the port side, was reported as carrying roughly 40-42 people."
+    },
+    {
+      "id": "5",
+      "label": "Lifeboat 5",
+      "side": "starboard",
+      "x_pct": 34,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "00:43",
+      "reported_counts": [
+        {
+          "witness": "H. J. Pitman",
+          "inquiry": "US",
+          "page": "US p.277",
+          "count_label": "40 (approx.)",
+          "phase": "launch",
+          "quote": "Senator SMITH. How many? Just go right ahead. Mr. PITMAN. About 40."
+        },
+        {
+          "witness": "H. S. Etches",
+          "inquiry": "US",
+          "page": "US p.818",
+          "count_label": "42",
+          "phase": "at sea",
+          "quote": "When we had gone away from the ship we had 42, including the child."
+        },
+        {
+          "witness": "H. J. Pitman",
+          "inquiry": "US",
+          "page": "US p.289",
+          "count_label": "4 transferred (1 woman, 1 child, 2 men)",
+          "phase": "transfer",
+          "quote": "I transferred a woman and child and two men from my boat into that boat."
+        }
+      ],
+      "official_report_count": "41",
+      "status": "consistent",
+      "transfers_to": [
+        "G"
+      ],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 5 was lowered with about 40-42 aboard, and later four of her occupants were transferred to No. 7."
+    },
+    {
+      "id": "6",
+      "label": "Lifeboat 6",
+      "side": "port",
+      "x_pct": 34,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "00:55",
+      "reported_counts": [
+        {
+          "witness": "R. Hichens",
+          "inquiry": "UK",
+          "page": "UK p.105 Q.1106",
+          "count_label": "42 (all told)",
+          "phase": "launch",
+          "quote": "How many people did you take on board? - Forty-two all told."
+        },
+        {
+          "witness": "R. Hichens",
+          "inquiry": "US",
+          "page": "US p.451",
+          "count_label": "42 (38 women + seaman + self + 2 male passengers)",
+          "phase": "launch",
+          "quote": "I had 38 women in the boat, sir, 1 seaman and myself, with 2 male passengers."
+        },
+        {
+          "witness": "A. G. Peuchen",
+          "inquiry": "US",
+          "page": "US p.336",
+          "count_label": "23 (before Peuchen entered)",
+          "phase": "launch",
+          "quote": "Twenty-three all together; before I was a passenger."
+        }
+      ],
+      "official_report_count": "28",
+      "status": "temporal_shift",
+      "transfers_to": [],
+      "contradiction_ids": [
+        "boat6-women-count",
+        "boat-6-count"
+      ],
+      "summary_note": "Lifeboat No. 6 left with an estimated 42 all told, and Peuchen, who joined her while she was lowering, recalled only 23 in her at that time."
+    },
+    {
+      "id": "7",
+      "label": "Lifeboat 7",
+      "side": "starboard",
+      "x_pct": 40,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "00:40",
+      "reported_counts": [
+        {
+          "witness": "Mrs. H. W. Bishop",
+          "inquiry": "US",
+          "page": "US p.999",
+          "count_label": "28",
+          "phase": "launch",
+          "quote": "My husband was pushed in with me, and we were lowered away with 28 people in the boat."
+        },
+        {
+          "witness": "H. J. Pitman",
+          "inquiry": "US",
+          "page": "US p.289",
+          "count_label": "30-40 (observed at sea)",
+          "phase": "at sea",
+          "quote": "I would say there were over 30, between 30 and 40, in there."
+        }
+      ],
+      "official_report_count": "28",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 7, among the first away on the starboard side, was put at 28 occupants and later observed by Pitman at 30-40."
+    },
+    {
+      "id": "8",
+      "label": "Lifeboat 8",
+      "side": "port",
+      "x_pct": 40,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "01:00",
+      "reported_counts": [
+        {
+          "witness": "A. Crawford",
+          "inquiry": "UK",
+          "page": "UK p.1018 Q.17844",
+          "count_label": "35 (approx.)",
+          "phase": "launch",
+          "quote": "How many passengers were in it? - I should say about 35."
+        }
+      ],
+      "official_report_count": "28",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 8, steered by the Countess of Rothes, was estimated at about 35 occupants."
+    },
+    {
+      "id": "9",
+      "label": "Lifeboat 9",
+      "side": "starboard",
+      "x_pct": 60,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "01:30",
+      "reported_counts": [
+        {
+          "witness": "A. Haines",
+          "inquiry": "US",
+          "page": "US p.658",
+          "count_label": "about 60",
+          "phase": "launch",
+          "quote": "I could not say within one or two, but around 60, I had."
+        },
+        {
+          "witness": "W. Wynn",
+          "inquiry": "UK",
+          "page": "UK p.715 Q.13330",
+          "count_label": "56 (42 women + 14 men)",
+          "phase": "launch",
+          "quote": "How many people were there in that boat? - Forty-two women, and I think about fourteen men."
+        }
+      ],
+      "official_report_count": "56",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 9 carried an estimated 56-60 people, the witnesses' figures differing somewhat."
+    },
+    {
+      "id": "10",
+      "label": "Lifeboat 10",
+      "side": "port",
+      "x_pct": 60,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "01:50",
+      "reported_counts": [
+        {
+          "witness": "F. O. Evans",
+          "inquiry": "US",
+          "page": "US p.676",
+          "count_label": "about 60",
+          "phase": "launch",
+          "quote": "How many people were put into that boat with you? Mr. EVANS. There were about 60 persons, women and children."
+        },
+        {
+          "witness": "W. Burke",
+          "inquiry": "US",
+          "page": "US p.823",
+          "count_label": "close to 60 + 4 children",
+          "phase": "launch",
+          "quote": "I should say there would be close to 60 people and about four children."
+        }
+      ],
+      "official_report_count": "55",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Lifeboat No. 10 was packed with roughly 60 people, including women and children."
+    },
+    {
+      "id": "11",
+      "label": "Lifeboat 11",
+      "side": "starboard",
+      "x_pct": 66,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "01:35",
+      "reported_counts": [
+        {
+          "witness": "J. T. Wheat",
+          "inquiry": "UK",
+          "page": "UK p.709 Q.13209",
+          "count_label": "~74 (51 women, 9 children, 10 crew, 3 male passengers)",
+          "phase": "launch",
+          "quote": "I counted them at daylight as best I could. There were fifty-one women, nine children, seven stewards, two sailors, one fireman, and myself."
+        },
+        {
+          "witness": "C. D. Mackay",
+          "inquiry": "UK",
+          "page": "UK p.570 Q.10769",
+          "count_label": "74 to 78",
+          "phase": "launch",
+          "quote": "That is counting men, women, and children, 74 to 78, counting nine children."
+        }
+      ],
+      "official_report_count": "70",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Witness estimates range from about 60 to 74-78 occupants, the higher figures including 3 male passengers and 10 crew."
+    },
+    {
+      "id": "12",
+      "label": "Lifeboat 12",
+      "side": "port",
+      "x_pct": 66,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "01:30",
+      "reported_counts": [
+        {
+          "witness": "J. Poingdestre",
+          "inquiry": "UK",
+          "page": "UK p.201 Q.3007",
+          "count_label": "42",
+          "phase": "launch",
+          "quote": "According to your numbers your boat had 42? - Yes."
+        },
+        {
+          "witness": "F. Clench",
+          "inquiry": "US",
+          "page": "US p.639",
+          "count_label": "close to 60",
+          "phase": "transfer",
+          "quote": "I should say we had close to 60, then."
+        }
+      ],
+      "official_report_count": "40",
+      "status": "temporal_shift",
+      "transfers_to": [],
+      "contradiction_ids": [
+        "transfer-boat-14-to-12"
+      ],
+      "summary_note": "Poingdestre reports 42 in No. 12 at lowering, while Clench reports close to 60 after receiving passengers from Mr. Lowe's boat."
+    },
+    {
+      "id": "13",
+      "label": "Lifeboat 13",
+      "side": "starboard",
+      "x_pct": 72,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "01:40",
+      "reported_counts": [
+        {
+          "witness": "F. Barrett",
+          "inquiry": "UK",
+          "page": "UK p.163 Q.2178",
+          "count_label": "70 all told",
+          "phase": "launch",
+          "quote": "I could give a rough idea - 70 all told."
+        },
+        {
+          "witness": "G. Cavell",
+          "inquiry": "UK",
+          "page": "UK p.262 Q.4354",
+          "count_label": "~70 (about 60 from lower deck plus crew)",
+          "phase": "launch",
+          "quote": "That would make about 70? - Yes."
+        }
+      ],
+      "official_report_count": "64",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Barrett estimates about 70 all told, and Cavell says about 60 were taken in at the lower deck to make roughly 70."
+    },
+    {
+      "id": "14",
+      "label": "Lifeboat 14",
+      "side": "port",
+      "x_pct": 72,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "01:30",
+      "reported_counts": [
+        {
+          "witness": "J. Scarrott",
+          "inquiry": "UK",
+          "page": "UK p.61 Q.387",
+          "count_label": "54 women and 4 children",
+          "phase": "launch",
+          "quote": "I told him as far as I could count there were 54 women and four children"
+        },
+        {
+          "witness": "F. H. Morris",
+          "inquiry": "UK",
+          "page": "UK p.302 Q.5321",
+          "count_label": "53 women and children",
+          "phase": "launch",
+          "quote": "Well, I counted 53 when we pulled away from the “Titanic.”"
+        }
+      ],
+      "official_report_count": "60",
+      "status": "temporal_shift",
+      "transfers_to": [
+        "10",
+        "12"
+      ],
+      "contradiction_ids": [
+        "transfer-boat-14-to-12",
+        "boat-14-lowering"
+      ],
+      "summary_note": "Scarrott counted 54 women and four children before the boat left, and Morris counted 53 women and children as it pulled away."
+    },
+    {
+      "id": "15",
+      "label": "Lifeboat 15",
+      "side": "starboard",
+      "x_pct": 78,
+      "y_pct": 20,
+      "capacity": 65,
+      "launched_time": "01:41",
+      "reported_counts": [
+        {
+          "witness": "S. J. Rule",
+          "inquiry": "UK",
+          "page": "UK p.526 Q.9800",
+          "count_label": "68",
+          "phase": "launch",
+          "quote": "Now, what is the number? - Sixty-eight."
+        },
+        {
+          "witness": "J. E. Hart",
+          "inquiry": "UK",
+          "page": "UK p.536 Q.10009",
+          "count_label": "about 70",
+          "phase": "launch",
+          "quote": "I should say somewhere about 70 after we left A deck."
+        }
+      ],
+      "official_report_count": "70",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Rule puts the total at 68 and Hart at about 70 after the boat left A deck."
+    },
+    {
+      "id": "16",
+      "label": "Lifeboat 16",
+      "side": "port",
+      "x_pct": 78,
+      "y_pct": 80,
+      "capacity": 65,
+      "launched_time": "01:35",
+      "reported_counts": [
+        {
+          "witness": "E. Archer",
+          "inquiry": "UK",
+          "page": "UK p.1034 Q.18122",
+          "count_label": "about 50",
+          "phase": "launch",
+          "quote": "How many in all? - About 50."
+        },
+        {
+          "witness": "C. E. Andrews",
+          "inquiry": "US",
+          "page": "US p.624",
+          "count_label": "about 50",
+          "phase": "launch",
+          "quote": "How many passengers were in the boat besides the six men manning the boat? Mr. ANDREWS. I should think about 50, sir."
+        }
+      ],
+      "official_report_count": "50",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "Archer and Andrews each report roughly 50 occupants, including five children according to Archer."
+    },
+    {
+      "id": "A",
+      "label": "Collapsible A",
+      "side": "starboard",
+      "x_pct": 22,
+      "y_pct": 30,
+      "capacity": 47,
+      "launched_time": "02:15 (floated off)",
+      "reported_counts": [
+        {
+          "witness": "H. G. Lowe",
+          "inquiry": "UK",
+          "page": "UK p.888 Q.15998",
+          "count_label": "about 20 men and 1 woman",
+          "phase": "rescue",
+          "quote": "I should say, roughly, about twenty men and one woman."
+        }
+      ],
+      "official_report_count": "13",
+      "status": "consistent",
+      "transfers_to": [
+        "14"
+      ],
+      "contradiction_ids": [
+        "boat-a-20-vs-10"
+      ],
+      "summary_note": "No letter designation appears in the transcripts; by position this is the forward starboard collapsible, washed off the officers' house and found nearly awash with some 20 men and 1 woman taken off by boat 14."
+    },
+    {
+      "id": "B",
+      "label": "Collapsible B",
+      "side": "port",
+      "x_pct": 22,
+      "y_pct": 70,
+      "capacity": 47,
+      "launched_time": "02:15 (overturned)",
+      "reported_counts": [
+        {
+          "witness": "C. H. Lightoller",
+          "inquiry": "US",
+          "page": "US p.72",
+          "count_label": "about 30",
+          "phase": "rescue",
+          "quote": "Eventually about 30 of us got in it."
+        },
+        {
+          "witness": "A. Gracie",
+          "inquiry": "US",
+          "page": "US p.997",
+          "count_label": "30",
+          "phase": "rescue",
+          "quote": "I know that, because the second officer called out, “How many are there aboard here?” The reply came back, “Thirty.”"
+        }
+      ],
+      "official_report_count": "30",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [
+        "boat-b-28-vs-20"
+      ],
+      "summary_note": "No letter designation appears in the transcripts; by position this is the forward port collapsible that floated bottom up and carried Lightoller's group of about 28 to 30 until dawn."
+    },
+    {
+      "id": "C",
+      "label": "Collapsible C",
+      "side": "starboard",
+      "x_pct": 22,
+      "y_pct": 22,
+      "capacity": 47,
+      "launched_time": "02:00",
+      "reported_counts": [
+        {
+          "witness": "A. V. Pearcey",
+          "inquiry": "UK",
+          "page": "UK p.555 Q.10417",
+          "count_label": "71 (66 passengers + 5 crew)",
+          "phase": "launch",
+          "quote": "Sixty-six passengers and five of the crew - seventy-one."
+        },
+        {
+          "witness": "G. T. Rowe",
+          "inquiry": "US",
+          "page": "US p.520",
+          "count_label": "39 all told",
+          "phase": "launch",
+          "quote": "Thirty-nine in the boat, all told."
+        },
+        {
+          "witness": "J. B. Ismay",
+          "inquiry": "US",
+          "page": "US p.960",
+          "count_label": "~40 women plus children",
+          "phase": "launch",
+          "quote": "I should think there were about 40 women in it, and some children."
+        }
+      ],
+      "official_report_count": "71",
+      "status": "direct_contradiction",
+      "transfers_to": [],
+      "contradiction_ids": [
+        "boat-c-39-vs-71",
+        "boat-c-ismay-boarding"
+      ],
+      "summary_note": "No letter designation appears in the transcripts; by position this is the after starboard collapsible from which Mr. Ismay left, with reported totals of 39 to 71."
+    },
+    {
+      "id": "D",
+      "label": "Collapsible D",
+      "side": "port",
+      "x_pct": 22,
+      "y_pct": 78,
+      "capacity": 47,
+      "launched_time": "02:05",
+      "reported_counts": [
+        {
+          "witness": "W. Lucas",
+          "inquiry": "UK",
+          "page": "UK p.126 Q.1538",
+          "count_label": "about 40 women",
+          "phase": "launch",
+          "quote": "Who got into her? - About forty women."
+        }
+      ],
+      "official_report_count": "44",
+      "status": "consistent",
+      "transfers_to": [],
+      "contradiction_ids": [],
+      "summary_note": "No letter designation appears in the transcripts; by position this is the after port collapsible, in which Lucas reported roughly forty women."
+    }
+  ],
+  "benchmark": {
+    "task": "Rebuilding the held-out 1912 Senate Official Digest (436 witness-page pairs, no topic hints)",
+    "same_model": "subq-savant-1.4",
+    "display_mode": "long_range_tradeoff",
+    "tradeoff_note": "Honest benchmark transparency: Full Record holds all 2,065,921 tokens in one cached prefix with zero indexing — 99.97% warm cache hit ($0.0305/query across targeted cached sweeps -> 54 verified findings / 22 direct contradictions, up to 1,939,126 tokens apart). On a single unguided blind 1912 Digest pass, multi-call 64k Map-Reduce (15 calls, $0.165, 14.2%) and focused 128k pipelines (7.6% Search, 6.9% Agent) outperformed a single open-ended 2.07M call (4.4%, 4 pilot pairs) due to output density and British PDF page-header drift — resolved in production via inline UK Q.<M> question anchoring and targeted cached sweeps.",
+    "methodology_note": "All five methods called subq-savant-1.4 (reasoning_effort='high', temperature=1.0) on the exact same leak-tested corpus (SHA-256 verified, 1912 Digest & UK Final Report strictly held out). Scoring is 100% deterministic Python (zero LLM-as-a-Judge).",
+    "arms": [
+      {
+        "id": "A",
+        "label": "Full Record (1 Call)",
+        "window_label": "2.07M tokens",
+        "recall_pct": 4.36,
+        "precision_pct": 20.0,
+        "verbatim_pct": 82.08,
+        "verified_clashes": 4,
+        "calls": 1,
+        "median_s": 267.75,
+        "cost_usd": 0.0357
+      },
+      {
+        "id": "M",
+        "label": "64k Map-Reduce",
+        "window_label": "64k chunked",
+        "recall_pct": 14.22,
+        "precision_pct": 24.41,
+        "verbatim_pct": 98.59,
+        "verified_clashes": 29,
+        "calls": 15,
+        "median_s": 86.03,
+        "cost_usd": 0.1652
+      },
+      {
+        "id": "R",
+        "label": "128k + Search",
+        "window_label": "128k Hybrid RAG",
+        "recall_pct": 7.57,
+        "precision_pct": 30.84,
+        "verbatim_pct": 91.71,
+        "verified_clashes": 18,
+        "calls": 1,
+        "median_s": 240.17,
+        "cost_usd": 0.0328
+      },
+      {
+        "id": "G",
+        "label": "128k Agent",
+        "window_label": "128k grep/read",
+        "recall_pct": 6.88,
+        "precision_pct": 21.95,
+        "verbatim_pct": 100.0,
+        "verified_clashes": 17,
+        "calls": 11,
+        "median_s": 6.78,
+        "cost_usd": 0.0317
+      },
+      {
+        "id": "Z",
+        "label": "No Corpus",
+        "window_label": "0 tokens",
+        "recall_pct": 0.0,
+        "precision_pct": 0.0,
+        "verbatim_pct": 0.0,
+        "verified_clashes": 0,
+        "calls": 1,
+        "median_s": 15.16,
+        "cost_usd": 0.0004
+      }
+    ]
+  }
+}

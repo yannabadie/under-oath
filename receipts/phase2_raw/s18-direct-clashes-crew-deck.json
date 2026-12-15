@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "megaphone-orders",
+      "topic": "Captain's orders to the boats",
+      "headline": "Megaphone hails to boats disputed",
+      "claim_a": {
+        "witness_name": "Herbert John Pitman",
+        "witness_role": "Third Officer",
+        "inquiry": "US",
+        "page": 834,
+        "question_num": null,
+        "quote": "Did you hear anybody on the 'Titanic' using a megaphone? Mr. PITMAN. I did not."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer",
+        "inquiry": "UK",
+        "page": 351,
+        "question_num": 14186,
+        "quote": "I heard the Commander two or three times hail through the megaphone to bring the boats alongside."
+      },
+      "context_note": "Both accounts concern the same period after the boats had been launched and were lying off the ship's side."
+    },
+    {
+      "id": "boat6-complement",
+      "topic": "Number of persons in lifeboat No. 6",
+      "headline": "Conflicting counts for boat No. 6",
+      "claim_a": {
+        "witness_name": "Frederick Fleet",
+        "witness_role": "Look-out man",
+        "inquiry": "UK",
+        "page": 986,
+        "question_num": 17329,
+        "quote": "And how many altogether, including the crew? - Well, about 28 or 29; there was only me and Hichens of the crew."
+      },
+      "claim_b": {
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster",
+        "inquiry": "UK",
+        "page": 104,
+        "question_num": 1106,
+        "quote": "How many people did you take on board? - Forty-two, all told."
+      },
+      "context_note": "Both witnesses were occupants of the same boat on the same night, so the discrepancy concerns the same loading."
+    },
+    {
+      "id": "rush-starboard-boats",
+      "topic": "Order during loading of the boats",
+      "headline": "Rush on boat deck disputed",
+      "claim_a": {
+        "witness_name": "Joseph Bruce Ismay",
+        "witness_role": "Managing Director, White Star Line",
+        "inquiry": "US",
+        "page": 9,
+        "question_num": null,
+        "quote": "Senator SMITH. Was there any struggle or jostling? Mr. ISMAY. I saw none."
+      },
+      "claim_b": {
+        "witness_name": "Hugh Woolner",
+        "witness_role": "First-class passenger",
+        "inquiry": "US",
+        "page": 886,
+        "question_num": null,
+        "quote": "There was a sort of scramble on the starboard side, and I looked around and I saw two flashes of a pistol in the air."
+      },
+      "context_note": "Both accounts relate to the same stage of loading on the starboard side of the boat deck."
+    },
+    {
+      "id": "lights-final-minutes",
+      "topic": "Ship's lights at the final sinking",
+      "headline": "Lights burning or out at the end",
+      "claim_a": {
+        "witness_name": "Edward John Buley",
+        "witness_role": "Able seaman",
+        "inquiry": "US",
+        "page": 610,
+        "question_num": null,
+        "quote": "The lights were all out. The lights went out gradually before she disappeared."
+      },
+      "claim_b": {
+        "witness_name": "Thomas Ranger",
+        "witness_role": "Greaser",
+        "inquiry": "UK",
+        "page": 355,
+        "question_num": 6359,
+        "quote": "The electric lights were burning right to the very last. I saw the time by my watch at a quarter-past two."
+      },
+      "context_note": "Both observations were made from lifeboats within a short distance during the final minutes before the ship disappeared."
+    },
+    {
+      "id": "list-direction-forward-boats",
+      "topic": "Direction of the ship's list",
+      "headline": "Port or starboard list while lowering",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer",
+        "inquiry": "UK",
+        "page": 353,
+        "question_num": 13865,
+        "quote": "13864. Then turning your attention to No. 6 you then noticed the ship had got a list? - Yes, I think it was No. 6. 13865. (The Commissioner.) And it was a list to port? - Yes."
+      },
+      "claim_b": {
+        "witness_name": "George Symons",
+        "witness_role": "Look-out man",
+        "inquiry": "UK",
+        "page": 612,
+        "question_num": 11467,
+        "quote": "The list was to starboard at the time the boat was lowered. That was everything in our favour going down."
+      },
+      "context_note": "Both statements come from the same brief interval while the forward boats were being lowered, though the witnesses were on opposite sides of the ship."
+    }
+  ]
+}

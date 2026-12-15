@@ -1,0 +1,16 @@
+{
+  "measured_tokens": 2065921,
+  "warm_cache_hit_pct": 99.97,
+  "warm_cost_usd": 0.0305,
+  "phase2_spend_usd": 0.7764,
+  "claims_checked": 202,
+  "claims_verified": 164,
+  "claim_verbatim_pct": 81.19,
+  "verified_total": 54,
+  "direct_contradictions": 22,
+  "direct_outside_128k": 18,
+  "temporal_shifts": 15,
+  "max_token_distance": 1939126,
+  "lifeboats_with_verified_quotes": 20,
+  "findings_path": "apps/web/public/data/findings.json"
+}

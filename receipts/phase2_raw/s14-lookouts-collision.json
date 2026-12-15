@@ -1,0 +1,114 @@
+{
+  "contradictions": [
+    {
+      "id": "lookout-binoculars",
+      "topic": "Binoculars for lookouts",
+      "headline": "Lookouts say glasses were refused",
+      "claim_a": {
+        "witness_name": "George Alfred Hogg",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "US",
+        "page": 583,
+        "question_num": null,
+        "quote": "Is it customary to furnish you with night glasses? Mr. HOGG. We never had night glasses."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": 594,
+        "question_num": 14317,
+        "quote": "Do you know now that a complaint was made at Southampton by the look-out man that glasses were not provided in the crow's-nest? - I know of no complaint."
+      },
+      "context_note": "Both accounts concern the fitting-out period at Southampton before sailing, and are direct recollections of whether the crow's-nest glasses were reported missing."
+    },
+    {
+      "id": "haze-at-impact",
+      "topic": "Weather at time of impact",
+      "headline": "Haze right ahead or clear night",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 66,
+        "question_num": null,
+        "quote": "What was the weather that night? Mr. LIGHTOLLER. Clear and calm."
+      },
+      "claim_b": {
+        "witness_name": "Reginald Robinson Lee",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "UK",
+        "page": 173,
+        "question_num": 2401,
+        "quote": "What sort of a night was it? - A clear, starry night overhead, but at the time of the accident there was a haze right ahead."
+      },
+      "context_note": "Lightoller is describing the 6-10 p.m. bridge watch; Lee is describing the 10-12 crow's-nest watch at the moment the berg was sighted, so the accounts are of the same night but from different vantage points."
+    },
+    {
+      "id": "berg-colour",
+      "topic": "Appearance of the iceberg",
+      "headline": "Black mass or white edge",
+      "claim_a": {
+        "witness_name": "Joseph Groves Boxhall",
+        "witness_role": "Fourth Officer, Titanic",
+        "inquiry": "UK",
+        "page": 859,
+        "question_num": 15501,
+        "quote": "Would you give your impression of it to my Lord? - Yes, I said I fancied I saw a black mass, a low-lying black mass on the quarter."
+      },
+      "claim_b": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "UK",
+        "page": 735,
+        "question_num": 13673,
+        "quote": "Whereas an iceberg that is more out of the water, on a fine night you thought would probably show you some white side or white edge? - Yes."
+      },
+      "context_note": "Both are recollections of the same moonless night: Boxhall observed from near the bridge shortly after impact, while Lightoller observed from the water after the ship foundered."
+    },
+    {
+      "id": "helm-timing",
+      "topic": "When the helm was put over",
+      "headline": "Helm hard over before or after report",
+      "claim_a": {
+        "witness_name": "Frederick Fleet",
+        "witness_role": "Look-out man, Titanic",
+        "inquiry": "US",
+        "page": 320,
+        "question_num": null,
+        "quote": "She started to go to port? Mr. FLEET. Yes; the wheel was put to starboard."
+      },
+      "claim_b": {
+        "witness_name": "Robert Hichens",
+        "witness_role": "Quartermaster, Titanic",
+        "inquiry": "UK",
+        "page": 98,
+        "question_num": 954,
+        "quote": "Do let me understand; had she swung two points before the crash came? - Yes, my Lord."
+      },
+      "context_note": "Both describe the seconds immediately following the three-bell warning, Fleet from the crow's-nest and Hichens at the wheel, but they diverge as to how much turning had already taken place."
+    },
+    {
+      "id": "impact-severity",
+      "topic": "Severity of the impact",
+      "headline": "Slight jar or thunder-like crash",
+      "claim_a": {
+        "witness_name": "Charles Herbert Lightoller",
+        "witness_role": "Second Officer, Titanic",
+        "inquiry": "US",
+        "page": 59,
+        "question_num": null,
+        "quote": "What was the force of the impact? Mr. LIGHTOLLER. A slight jar and a grinding sound."
+      },
+      "claim_b": {
+        "witness_name": "George William Beauchamp",
+        "witness_role": "Fireman, Titanic",
+        "inquiry": "UK",
+        "page": 83,
+        "question_num": 662,
+        "quote": "Was it a severe shock? - Just like thunder, the roar of thunder."
+      },
+      "context_note": "Lightoller felt the collision while in his berth, whereas Beauchamp was on watch in No. 10 stokehold; both describe the same impact but from very different positions in the hull."
+    }
+  ]
+}
